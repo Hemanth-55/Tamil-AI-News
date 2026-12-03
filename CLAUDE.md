@@ -6,7 +6,7 @@ Claude: read this file, then `notes/`, at the start of every session.
 ## The project
 - `src/digest.py daily|breaking` collects free RSS feeds (`src/sources.py`), keeps verified stories (official source, or 2+ trusted newsrooms for AI; trusted sports/business newsrooms for the sports section), formats the WhatsApp message and front page (`src/frontpage.py`), and sends it (`src/send.py`).
 - **Anthropic India watch** (`src/watch.py`, since 3 Dec 2026): every 30-minute run checks Anthropic's public job board (Greenhouse API) for new India or sports roles and sends a WhatsApp alert at once; the daily briefing carries an ANTHROPIC INDIA WATCH section (new roles + verified Anthropic-India news). Known roles live in `state/anthropic_jobs.json`.
-- Sections: Anthropic India Watch · **Sports Business · US · India · Europe** · From the Source · Career Edge · Tools to Try · **Advisor's Lens** (a daily consultant question) · Prompt of the Day.
+- Sections: What's News (AI) · Anthropic India Watch · **Sports Business · US · India · Europe** · From the Source · Career Edge · Tools to Try · **Advisor's Lens** (a daily consultant question) · Prompt of the Day.
 - Tune the sports section in `src/sources.py`: `SPORTS_BIZ` (searches), `BIZ_WORDS` (what counts as business), `SPORTS_TRUSTED` (publishers).
 - Timing: `.github/workflows/news.yml` (UTC). Resend today: edit `send-now` and push. Briefings are saved in `digests/`.
 
