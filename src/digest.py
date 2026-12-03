@@ -18,7 +18,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).parent))
 from sources import (AGGREGATE, AI_WORDS, BIZ_WORDS, COMPANIES, HF_TRENDING, HN, LEARN, OFFICIAL, OUTLETS, SPORTS_AI,
                      SPORTS_BIZ, SPORTS_TRUSTED, TRUSTED, YOUTUBE)
-import astro, frontpage, send
+import astro, frontpage, send, watch
 
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "state" / "seen.json"
@@ -384,7 +384,8 @@ def main(mode):
         stories = diverse(ranked, 5)
         energy = astro.today(NOW, boston_now().weekday())
         sn = {} if fresh else state["seen"]
-        extras = [("SPORTS BUSINESS · US · INDIA · EUROPE", sports_business(sn)), ("FROM THE SOURCE", youtube(sn)),
+        roles, save_roles = watch.new_jobs()
+        extras = [("ANTHROPIC INDIA WATCH", watch.jobs_rows(roles) + watch.news_rows(sn, clean)),("SPORTS BUSINESS · US · INDIA · EUROPE", sports_business(sn)), ("FROM THE SOURCE", youtube(sn)),
                   ("CAREER EDGE", career(sn) + learn(sn)), ("TOOLS TO TRY", tools(sn))]
         msg = daily_message(stories, energy, extras)
         image = str(out_dir / f"{today}-front-page.png")
@@ -392,6 +393,15 @@ def main(mode):
                          energy, stories, company_counts(items))
         keys = [s["key"] for s in stories] + [r["key"] for _, rows in extras for r in rows]
     else:
+        roles, save_roles = watch.new_jobs()
+        if roles:   # a new Anthropic India (or sports) role goes out at once, outside the breaking-news cap
+            msg = watch.jobs_alert(roles)
+            (out_dir / f"{boston_now().strftime('%Y-%m-%d-%H%M')}-anthropic-role.md").write_text(msg + "\n")
+            ok, _ = send.whatsapp(msg)
+            if ok:
+                save_roles()
+            print(msg)
+        save_roles = lambda: None
         sent_today = state["breaking"].get(today, 0)
         big = [s for s in cluster(collect(3)) if s["verified"] and s["company"] and not is_seen(s, state["seen"])
                and ((s["official"] and s["strong"]) or len(s["pubs"]) >= 3)]
@@ -406,6 +416,7 @@ def main(mode):
     STATE.parent.mkdir(exist_ok=True)
     (STATE.parent / "last_send.json").write_text(json.dumps({"at": NOW.isoformat(), "mode": mode, "delivered_by": how, "ok": ok}, indent=1))
     if ok:
+        save_roles()
         for k in keys:
             state["seen"][k] = today
         STATE.write_text(json.dumps(state, indent=1))
