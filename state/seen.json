@@ -88,9 +88,10 @@
   "sb:https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXdiYnlQTGNtSHFrUW9SVHloTllxZGRLVU9pSWZMMndyUEdzXzlPOW1NZ19DOTFCR1diYll6VmpyRFlQeU5SSkZ5VWxNcXkxX1lnZGQ5WHFYeExsU2ZmNDFLQ2d0QjEzYVFaRDhCN0txLXFnbWcteUV5eVFUeV8xYjlBWjRPMWViekItdFBIa0V0VE85?oc=5": "2026-12-03",
   "yt:https://www.youtube.com/shorts/QJC_-z-UkeU": "2026-12-03",
   "yt:https://www.youtube.com/watch?v=hAIsY_z8Z28": "2026-12-03",
-  "hf:thinkingmachines/Inkling-2-Mini": "2026-12-03"
+  "hf:thinkingmachines/Inkling-2-Mini": "2026-12-03",
+  "api gemini instructions introducing mid-conversation": "2026-12-03"
  },
  "breaking": {
-  "2026-12-02": 1
+  "2026-12-03": 1
  }
 }
