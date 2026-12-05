@@ -385,7 +385,7 @@ def main(mode):
         energy = astro.today(NOW, boston_now().weekday())
         sn = {} if fresh else state["seen"]
         roles, save_roles = watch.new_jobs()
-        extras = [("ANTHROPIC INDIA WATCH", watch.jobs_rows(roles) + watch.news_rows(sn, clean)),("SPORTS BUSINESS · US · INDIA · EUROPE", sports_business(sn)), ("FROM THE SOURCE", youtube(sn)),
+        extras = [("ANTHROPIC INDIA WATCH", watch.jobs_rows(roles) + watch.news_rows(sn, clean))] + watch.topic_sections(sn, clean) + [("SPORTS BUSINESS · US · INDIA · EUROPE", sports_business(sn)), ("FROM THE SOURCE", youtube(sn)),
                   ("CAREER EDGE", career(sn) + learn(sn)), ("TOOLS TO TRY", tools(sn))]
         msg = daily_message(stories, energy, extras)
         image = str(out_dir / f"{today}-front-page.png")

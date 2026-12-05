@@ -57,6 +57,53 @@ def jobs_rows(jobs):
     return [dict(key=f"aj:{j['link']}", line=f"*New role* · {j['title']} · _{j['loc']}_", link=j["link"]) for j in jobs]
 
 
+_GIN = "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q="
+# Extra watches (4 Dec 2026): Hemi wants to help Tamil Nadu's sports push, track AI in Indian sport, and join AI labs that open in India.
+TOPICS = {
+    "TAMIL NADU SPORTS": (_GIN + "(%22Tamil+Nadu%22+OR+SDAT+OR+%22Aadhav+Arjuna%22)+(sports+OR+stadium+OR+basketball+OR+cricket+OR+athletes)+when:2d",
+                          ("sport", "stadium", "athlet", "basketball", "cricket", "academy", "hostel", "olympic", "sdat", "playground",
+                           "curriculum", "kabaddi", "infrastructure")),
+    "AI IN INDIAN SPORT · AI LABS": (_GIN + "(%22AI%22+(BCCI+OR+IPL+OR+cricket+OR+%22Khelo+India%22))+OR+(%22AI+lab%22+India+(OpenAI+OR+Google+OR+DeepMind+OR+Microsoft+OR+Meta+OR+Anthropic))+when:2d",
+                                     ("ai", "artificial intelligence", "lab")),
+}
+TOPIC_TRUSTED = NEWS_TRUSTED | {"dt next", "dtnext", "the new indian express", "new indian express", "deccan chronicle",
+                                "deccan herald", "sportstar", "the bridge", "espncricinfo", "cricbuzz", "press information bureau",
+                                "pib", "the federal", "the news minute", "indian television", "exchange4media", "storyboard18",
+                                "et education", "bw education", "the tribune", "tribune india", "outlook india", "lokmat times",
+                                "livechennai", "free press journal", "news18", "india today", "firstpost", "the week"}
+
+
+def _rows(url, seen, clean, trusted, must, prefix, n):
+    out = []
+    try:
+        entries = feedparser.parse(requests.get(url, headers=UA, timeout=20).content).entries
+    except Exception as ex:
+        print("skip watch feed", prefix, type(ex).__name__)
+        return out
+    for e in entries:
+        pub = clean((e.get("source") or {}).get("title", ""))
+        title = clean(e.get("title"))
+        if pub and title.endswith(" - " + pub):
+            title = title[: -len(pub) - 3]
+        key = f"{prefix}:{e.get('link')}"
+        low = f" {title.lower()} "
+        words = {w for w in re.findall(r"[a-z]{4,}", low)}
+        if any(len(words & r["_w"]) >= 3 for r in out):      # same story from another newsroom
+            continue
+        if pub.lower() in trusted and key not in seen and any((f" {w} " if w == "ai" else w) in low for w in must):
+            out.append(dict(key=key, line=f"{clean(title, 110)} · _{pub}_", link=e.get("link"), _w=words))
+        if len(out) == n:
+            break
+    for r in out:
+        r.pop("_w")
+    return out
+
+
+def topic_sections(seen, clean):
+    """[(section title, rows)] for the extra watches, 2 verified headlines each."""
+    return [(name, _rows(url, seen, clean, TOPIC_TRUSTED, must, "tw", 2)) for name, (url, must) in TOPICS.items()]
+
+
 def news_rows(seen, clean):
     out = []
     try:

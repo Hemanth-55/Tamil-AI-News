@@ -6,7 +6,8 @@ Claude: read this file, then `notes/`, at the start of every session.
 ## The project
 - `src/digest.py daily|breaking` collects free RSS feeds (`src/sources.py`), keeps verified stories (official source, or 2+ trusted newsrooms for AI; trusted sports/business newsrooms for the sports section), formats the WhatsApp message and front page (`src/frontpage.py`), and sends it (`src/send.py`).
 - **Anthropic India watch** (`src/watch.py`, since 3 Dec 2026): every 30-minute run checks Anthropic's public job board (Greenhouse API) for new India or sports roles and sends a WhatsApp alert at once; the daily briefing carries an ANTHROPIC INDIA WATCH section (new roles + verified Anthropic-India news). Known roles live in `state/anthropic_jobs.json`.
-- Sections: What's News (AI) · Anthropic India Watch · **Sports Business · US · India · Europe** · From the Source · Career Edge · Tools to Try · **Advisor's Lens** (a daily consultant question) · Prompt of the Day.
+- **Extra watches** (since 4 Dec 2026, `TOPICS` in `src/watch.py`): TAMIL NADU SPORTS (SDAT, the sports minister, stadiums, academies, basketball, cricket; Hemi wants to help the state's sports push) and AI IN INDIAN SPORT · AI LABS (AI with BCCI/IPL/Khelo India, and AI labs opening in India). Two verified headlines each in the daily briefing.
+- Sections: What's News (AI) · Anthropic India Watch · Tamil Nadu Sports · AI in Indian Sport · AI Labs · **Sports Business · US · India · Europe** · From the Source · Career Edge · Tools to Try · **Advisor's Lens** (a daily consultant question) · Prompt of the Day.
 - Tune the sports section in `src/sources.py`: `SPORTS_BIZ` (searches), `BIZ_WORDS` (what counts as business), `SPORTS_TRUSTED` (publishers).
 - Timing: `.github/workflows/news.yml` (UTC). Resend today: edit `send-now` and push. Briefings are saved in `digests/`.
 
