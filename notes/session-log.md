@@ -1,3 +1,9 @@
+## 2026-12-14 · Office news wall + missed-morning catch-up
+- Hemi wants the news agent's AI x sports x data news on a huge screen in the Cric Secrets HQ office, and every agent kept current every week.
+- Added `src/wall.py`: parses the last 7 daily digests into `wall/news-wall.json` (40 items max, deduped; lanes AI, AI in sport, Sports business, Learn, Tools; job watch, morning note and prompts left out). Runs after every workflow run. Tested on the 6-12 Dec digests: 40 items.
+- Found: no Dec 13 briefing; GitHub ran the schedule only 3 times that day and skipped 7:15 AM. Fix: a breaking-mode run after 7 AM Boston with no briefing yet sends the daily briefing.
+- Consumers: Cric Secrets HQ news screen (hemi5) and Cric Secrets `company/learning/` weekly loop.
+
 # Session log (newest first)
 
 ## 2026-12-04 · Tamil Nadu sports + AI-in-Indian-sport watches

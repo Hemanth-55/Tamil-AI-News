@@ -375,6 +375,9 @@ def main(mode):
     today = boston_now().date().isoformat()
     out_dir = ROOT / "digests"; out_dir.mkdir(exist_ok=True)
     image = None
+    if mode == "breaking" and boston_now().hour >= 7 and not (out_dir / f"{today}-daily.md").exists():
+        # GitHub sometimes drops the 7:15 AM scheduled run; the next 30-minute check sends the briefing instead.
+        print("no briefing yet today: sending the daily briefing now"); mode = "daily"
     if mode == "daily":
         if (out_dir / f"{today}-daily.md").exists() and not os.environ.get("FORCE"):
             print("today's briefing was already sent"); return

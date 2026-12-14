@@ -45,9 +45,11 @@ jobs:
           fi
           if [ "$MODE" = "resend" ]; then export FORCE=1 IGNORE_SEEN=1; MODE=daily; fi
           python src/digest.py "$MODE"
+      - name: Update the office news wall (public JSON for the Cric Secrets HQ)
+        run: python src/wall.py
       - name: Save the briefing and state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add digests state
+          git add digests state wall
           git diff --cached --quiet || (git commit -m "AI news $(date -u +%F-%H%M)" && git pull -q --rebase && git push)
