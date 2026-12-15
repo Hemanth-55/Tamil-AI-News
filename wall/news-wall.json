@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:58:03+00:00",
+ "updated": "2026-12-15T10:05:04+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "OpenAI’s Skydive Runs Your Mac By Voice, Starting At $100 A Month",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDhVd1NTV3F2SEVyV1AtYTNtLUN2NEVkdFVDSklDOEc1MjBDRm0yMTFSSWRBWklyWjhmMEtwMFNLMmdwNDBMc1ZoWU0tVGpxd2tDS0dQN1MtQ0ZXREVFYnFKcnk1WGZfaFMtSm5OeXFKSnZMc1IzdnFDejlfMElETWxHdXU4X2lPVHBIeDRXaXB0enBEeFlrckt2WnpiN3ROMGhTVm5zbDJuVnJtYUFlbnczb09OdVFEYlVpQkZyLUg?oc=5",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "lane": "AI",
+   "tag": "Apple",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "summary": "Google is turning Gemini into an everyday assistant that can act on its own.",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Sport must break barriers: TN earmarks Rs 2.5 crore for transgender games",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSERZRWltTWt1dXUzcGdtM0ZzbGV6VFJCdG9hajBFZ0RXVFBlVlZhbVBTWEF5aE1teEpHeHZGM2Z1NkpGSF9Gc1R2VGJ3RGpVby1xdjlSSDN4YmJNS2tUTmJDMUI2RHZsTFVyaWQ4S2pfZi1za3dFRGNRQkw4S3ZNdzVCOVZvaEoxS2tkYlktSmZnYmRMczJieWpqb1FVZ3R5anJmNjlyNXl3RWZL0gG6AUFVX3lxTE41WmIyRW01ajVuVUhuMy0zMEpWNGVmVkt3eVhFMWlwb0Vfa1IwejlfX2ZIRDQ2c0diRGtDSWprQjMxUmFkVGxXaGUzNmE5TFhrdjFpdnZfRGlFRkRRWmcwX1JWR0NTcmQzcGk0b25iYUgtNWF5ZE9uMFNCbWE5T0N5NE9abkVCNEJwQ0VsSS1zS0JMSld2U3YxTC1EOTJMMF9VbFBSeEVHbjNVWHQ2a1RmTGpOWXBJeU9adw?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "DT Next",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Tamil Nadu Para Athletes Win 15 Medals at Asian Para Games; CM Vijay Congratulates Winners",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SlFUNU9VTHREOHVid29MWWFJY1lSMWloekpyZmQ0NmowX0U3Q1QtaXpXd1lETkoxV0dQNFZzSzJpb0NQalJBamxIdTRkX01HZ2lDbmttNENNQUt6SGpIUFRScFdKNFowaWRNMHYwTUdWVGVNdEpIT0lB?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "What I’m Hearing: The NFL’s $75 million QB, Belichick’s future, Jalen Hurts’ next move - The Athletic",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTk9Bdy15bnNaQ3A2by1RMHBLOHBDZy1SUV9LQW5kZlFoVDFMaEYzUjdBdkd4OEhmYW15cEtERWVCVzN6RnRNSEt1MTF2dHRsRWZoSGhnU3oyaFpUZnVDeXY2d3RYeTkxSVowZlMtcDdpWl9MUW9lSXdXa000cEpJRXF4bkhDQU5WZ09NRzNSU1pXNkpSd1JuUDlBajdJQ3I2eEI4Rg?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "The New York Times",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWZXZEJpSGVsZnhzWGRwdWRLWk96UHpsdV9sU0s5MGtoQXRPNTVsR2FIWDdvamp2cmlKaTU0d3FiTHd5TFVfVzhCWG1Wdm94VURXN0t6VnlTb2dVbTF2Q3hrTWF1VHZBb2ZPTlhiT2kzVk04Zmt4bjlqdUZBTVBFeVJqLUhudDZyLVhXZm91dGxBUFU3eEd5Q2FlQkdmQ0RoNVQyWFVPQnhGRW13?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "CBS Sports",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVNjNVVKZXJRY05Id3JwSzMzMUlRWjExZFFfVUlOZ2E2THF4ZmFoSF9nUml4U08zWmI0elllOWhnekNwc0ROd1NKQ1dKWTlFUF9MSGlVeEZPdHc4VDNnUUVzNlBOM3U1OTJ2Y3JPS2xnV1VNR21qRVFHcmJ6aGNQaXFLUnVHV0JodlFjMW1UTVhZdkEtY0tFdXBKSVpkOW52R24zMDlMcVhpbUZIdWpCNzBfaDQwLWN5NWsySXo3T09sTnFIYmtRVWwwSXBoMTg?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "ESPN",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "IPL Auction 2027: Which teams have the biggest purses? Full breakdown of franchise budgets, remaining slot",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZENtUkE0VVdaZE9YRjJPdFA2NWJndTJNbnA4YWEyWWJ0Umt0N19QOWttS2xTM3B4YWEza1hzQ1YxNEVvNlc1Z2VMUGZGcF8yNGFQTzF3R1lqMWVZa004cG5CbjNiWlU1QXpwdXBxOUNEc0xyR0R6dzhyM085VmVkUjRmWnYzOGxGVGFrYUN6aUZMRXZlTEJkODVOUzNmdkI2aE4xR3pGSThLQVlkYVpYNDIxM3JyZlN6empHVG1NR3lTUkpCTW1HaG1NQTVncUE0U042S05jS05kQktTSnBBOTdHZXczZnNUSmlMNjdKTW1fbU5YNzNpVEJHWdIBgAJBVV95cUxOZEhNU1U3SXVjWjdyMGh5ZXpVc0xEcFBDOHMzQl83N2tQN1RfZUlZMWIyNmlJQmRDQ0ZTTTZIaUg1cDlQN0RneksyVVEyVmk0ZUV5bU95XzdJTHBlaXdqMlhsSTZVbTZ5dWxoM0p4TjRnc3RjQURDYTdUeEM0YnVqSHNtcEY0MDZGLWtzdjd0LXBMWGxTM3pzNkVfaFYzU1RaNHIzaUxfVXdYdGRBWDNuSmlfZ3owVmE2cldEc0hCdEJwbVpMSHB6R1dWN2tndERfT3VGM0VucVZyYVBHM0dEZHZfYVNSYXJUSUdTS1JQS2JMREV1aG5BS2JCMVZNUENm?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "The Economic Times",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Premier League clubs show interest in €20m-rated Lyon winger Ernest Nuamah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmJWQ19BTmlwQW1ZWldBMUU5aXJ1ejZrd3BDU2Y1T3NySFpxR1FvVURwS1p6dUFhbnQzYkt2b0d2V0RyeUtmSEFObFRCQ2hoVkZqNklGR2RLYmVQUkljajlBRkZoUUNJcnF2SHhtQUpBWmRRUm13bG9wdUFlenFJbnp4OGRlQ0U0bTFLX0xpdjFjRkRv?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs — Hugging Face blog",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-15"
+  },
+  {
+   "title": "ACE-Music/ACE-Music-V1-Flash — trending text to audio on Hugging Face (767 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-15"
+  },
   {
    "title": "Google’s new Gemini agent takes on Muse and Instinct",
    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
@@ -242,132 +368,6 @@
    "tag": "Anthropic",
    "source": "",
    "date": "2026-12-12"
-  },
-  {
-   "title": "Easing power grid congestion",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "lane": "AI",
-   "tag": "AI",
-   "source": "",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Indian Basketball League 5x5 expected to begin in July-August 2027, says BFI president Aadhav Arjuna",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZjJDZjVXUGxyTVlKbkp1bXFPNkl4OEdieV9ta19iM0FwVDJuUkZxbkh6NzVXZGxnX2NZODYxYzlMZGhYQ0lzcXMyMk90UHpKbHBBRzh2UzVZNG0yVmxkSXhXSmQ3WVRpV1c1N1JrTVVKSXpQb3RsWS01dFg3bG5xbkFpSGtzbG44cUdGc3RONkM1WUZlVGVsbFpVMmlZakRpT3ZnS2hlTVJodTRTQXEtS2d1RFIwX2RXMHp5RnVRcFU0VlRlb2szNGJuUkZVbldCalpaeDd6djQxVm5Q0gHcAUFVX3lxTE1mMkNmNVdQbHJNWUpuSnVtcU82SXg4R2J5X21rX2IzQXBUMm5SRnFuSHo3NVdkbGdfY1k4NjFjOUxkaFhDSXNxczIyT3RQekpscEFHOHZTNVk0bTJWbGRJeFdKZDdZVGlXVzU3UmtNVUpJelBvdGxZLTV0WDdsbnFuQWlIa3NsbjhxR0ZzdE42QzVZRmVUZWxsWlUyaVlqRGlPdmdLaGVNUmh1NFNBcS1LZ3VEUjBfZFcwenlGdVFwVTRWVGVvazM0Ym5SRlVuV0JqWlp4N3p2NDFWblA?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Sportstar",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "AI Risks Grow: Anthropic Delays Next Frontier Model, Moves 100 Staff To Safety Work",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnZRQTA1NWRJZUFjR2tOY3FIZ0w4SEc2NS0xaUcwMFp6bU1saGZZXzZydVNLcmcwRmRkeENzQ29IbUNpZWFySXBGMWxaRkNNT21mQzE2MFpBX2pVRURKdDU4ZzMtYzRVTEFXYzFPQWlLcy1jWTlRUGctUUgtems3dHNVWFAyLWdFUjZ3YXlQaHNxTFQzQTRzbWhMMHNPUFF1OGdjOVpkRkdPUGxMcGhfd2NVU0NOeDFRSGxGLUVQTmtpQdIBzwFBVV95cUxNXzJQN1RCLVhWRTRPSUx4c0xVREZ3eXdHNVloRGRuTzY2NkN2TGZwVXlaVWVhVGJNVExKMWRaTEtlZXI0UnNrY2pXRmtFZV9wZ3BkUG1WNV9XRzRoSzhnbU1zMllTZjdlNkRjUjNPSDNnbEhMZUlZNUl4eVZ3djVRaWNwZEJzRDdsTGF4VVh1Nm9VQVdzODBSSjlRcURBdGNleHFITUw5ZVlqMGVkVHVOdkVndE42d0NwekxHakhPR2pqb2hVVklWSFdRUzFOc2s?oc=5",
-   "lane": "AI",
-   "tag": "AI",
-   "source": "Outlook India",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion - The Athletic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1dpMG5WV0dPbkVsU2VQaWw3RW9kVzVReG4yNG4tMVM0T1F4Y1lORFE5TXlKMjBfel9XVWtfc1d4X3g2TXg4YkoxbzcwOG5XRmF4c3UxMUpwSWZTUHIzM0YxQWZhdFVPaFIxS3VDamdaQjd5WlllZzlDVFprTVZLdXZfN2hVRy05V1p2VTBLd3J1RnJ6bWkyek1nUWRTX0k?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Montreal dreams of baseball again, even as MLB’s lockout conjures Expos’ darkest memories - The Athletic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjJKd0FrVnRKUmd6M1Z1NUctc1JMb2tBSWZhc0hhaWwzNlNMN1Q3RzM3NldkSGpYeG1VaE1KUVBFQzA5TXZRNXNVc1pDbjlldFM4cjdaVjFDc1E0SmVhMmhMT3E0RF9oanZoWUVnY2R5NU5CaHd1bkVqdGo1bVo2bmhZdFEzaFNSYmNsSWhFNng4OU0?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "IPL Auction 2027: Can CSK strengthen squad with purse of Rs 28.05 crore",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0JxWDJMYUZJTXk0MURLZkJrWGdmTzNna3p3Q2lUMURlbFNXUklBbkYwd2dHUXN4WWVHM3dYbC1OU3NuNFhSWlFlaGM5MDFBa3dJTGlBcHFJS3RUQ2lRWXp4dmczT1dxc1hiMTY3dFNab3RRQzQ0YWs0VzZaZE42SW1NWktsNlRRaEVEMDBSRkJxWnUtVHljTklBcF9iLTVvNFVUdFA4cVpIdEh0Unh6a3ZvZW14QdIBvAFBVV95cUxNTkxMY2RZdzF4ZENqUU5kbDhDYW9rRW5qZFJCVVhZbTUwSGlVLU16X3V3LTRtSS1mdlMyQzFQdnNIMndESGhxUkNxSGEwRnI1ajItd0VQRG5TMXpsY3hjUkcxZG5YR002ZUVPa0pSaExrbHg3ZWRiM2tMVEJoODlZOHc1VnFRMWN6WFlsZHplWHB6MnA4MWRXa2hnbGJuOFFLNC1PcnhmN1o1NW5sU2I2VWlNQ1NzczJ2LURrcg?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "The Indian Express",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "The champions' shopping list: What RCB need at IPL 2027 auction",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanBremotaDlKcDBmdUc4SmpMUXh2LXBQb0pPQWdELWk3MkVpV1Vsd2JiTDdDRk9HRllwa2hybGhRdjU1bF83Zml6QkttQ0JzcE9JMUxvaThjVnRFbTBpZUJDM1BtajA4cF9WckN1VkcxSVdRT1BZb2E5U195RDdtM1YzdWh4VkdMV19iLWNQRDROZThPUzUwdTdQeERmZHY2MkFva3Fwa0NmRllqNVNIVkRJajZDd21TaHc4UGRySkJfdy1vTFN4SEFUc0F5UmpCeVY4N2Q4YV84SEdUaUQzcXlGdkFNZ9IB6wFBVV95cUxNd2RIQjVlM1lXRTZ0NC1MSGVlMXVDTTZTUjhvZTYzU1dkUGNuZUFsQm5HRGdsTUdkVUN2Tk85eFdadjJhaWsyQ2FWZXJwMXFUQmxUaTNOc2NHWmpuUzVHeTNtMkxxSWFManRiRXpmMk5NMnlUSlo3QU5scTBHcHBMaUU0VG8zZ1lpb1c4UFdpSWVkM2x6TTdqemlYMWlHMmR2SkM4STAwU09BV2Z1NzVDeE8ybC16OHpwbXplMlBBQ0o4VUlLcjlqckdobTNzdU9MUkpsVV9BcFNIbHF4c2dWX05ReVNTcEtBSjM0?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "The Times of India",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Premier League blocked from access to key sponsorship documents by judge at Sheikh Mansour-led body - The…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHFIbEZnVVp1bjF6N0YxNVg1ZkU2bTlFV2NLVllCTFd1b3lwa2VqR1hWSXVmTHZxWUkxQkN4bU03cnpzQUVmc3YxSk5DNVhoTkhWOUtrd2ZjTVp0YTA1MFpkN3l1ZW82M2NOQTZmR0tYYXRONmJ6ekxQZTRjdDZvOHkwcldMMTdkWWlpRDRiUU40MHlDbnc?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "The New York Times",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent… — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Qwen/Qwen4-35B-A3B — trending image text to text on Hugging Face (8,642 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "unsloth/Qwen4-35B-A3B-GGUF — trending image text to text on Hugging Face (3,482 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-11"
   }
  ]
 }
