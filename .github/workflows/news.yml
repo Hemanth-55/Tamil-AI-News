@@ -47,6 +47,8 @@ jobs:
           python src/digest.py "$MODE"
       - name: Update the office news wall (public JSON for the Cric Secrets HQ)
         run: python src/wall.py
+      - name: Update the Tamil Nadu desk (today's headlines for Tamil in the HQ)
+        run: python src/tamil_wall.py
       - name: Save the briefing and state
         run: |
           git config user.name "github-actions[bot]"
