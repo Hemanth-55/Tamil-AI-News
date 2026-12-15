@@ -122,9 +122,10 @@
   "yt:https://www.youtube.com/watch?v=PG61RxSb-Sk": "2026-12-15",
   "yt:https://www.youtube.com/watch?v=PTuBIC_1tmc": "2026-12-15",
   "learn:https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15",
-  "hf:ACE-Music/ACE-Music-V1-Flash": "2026-12-15"
+  "hf:ACE-Music/ACE-Music-V1-Flash": "2026-12-15",
+  "accelerate gemini helping research scientists their": "2026-12-15"
  },
  "breaking": {
-  "2026-12-11": 1
+  "2026-12-15": 1
  }
 }
