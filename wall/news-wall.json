@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:11:21+00:00",
+ "updated": "2026-12-16T05:57:02+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,123 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Gemini’s computer use is now free on Mac",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "summary": "a video showing the flow launch film",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Tamil Nadu Para Athletes Win 15 Medals at Asian Para Games; CM Vijay Congratulates Winners",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVTZXSTVtNEltRFZXSmRRSV85N1RGSU9PTVp5NERJR1g3dWtyU2JTVGVuQkgwY3lIdXl1Um90enFneXdNR3g1dWdtWXdkYUhBUkJRVlV2RWtoMmhtQ2ZyTGJnQmxqaHVzSlZtcDdXMUtrcHdfZ2dqUTF0WQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Chennai Olympic City: 124 Acres Planned in Semmenchery with 46 Sports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUllXbVJER2FaVHc0VkNaVkhaMDN4aURiek5oQlZHY1ZrY0lVdVMyN2ktcWhXSzFMdnowbDhRVmpPekItUFZfZlpJT0ZHVVYySlBZeVB0dy1Ma3ZiaVhfX1Rxbmp6cmZzNmFsNjluNmJaQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nebraska women’s volleyball players receive threats on social media after NCAA Tournament exit - The Athletic",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjVHRDBFQlZNVlZpeDhSRmdaeXRrcWlRaWttNjVqdldJaTJmNmtHSER5eGZxWUFqeGRNb1F2UHpZVktraDlKREUyUmp4bkdjQ3NYdFZ3UUxzV1czcTZMcHhpMkNycnoxTndma1dnX0pmRF9fVWpjVTBxY2dMeHlaa2pXYUdKWEFYWEZiVDZHVFRpTW0zbjE4b2EwSTBxMXJTdC1Rczg2U09IaHRRN1ZR?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "The New York Times",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "NBA trade deadline: Every player who can and cannot be dealt",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUW1Mb3FISTh1bDlCSzB3ZDFWQ0s5Sy1QdDNiWXU1b3Z1RFFyQ1lQY1F5al9KLWFFNDdCRzFYZHFhRTNERHltTFRKUGZZVHlsZnRZbWxUNG5jMTMwY1psSU10dW54aGVfYXE1dnZhMVhxLUhvVG9rcGVGd0xzSWZvRTVKM3ZSdWxtbXNlZFNn?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "ESPN",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "IPL 2027 mini auction results: Complete list of players unsold",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGd6S0liU2xKRjlfYk4tcHBJWk1CbEluQmxXTW9IN2Fsbm4wOWhNTWRxdm9aTmFqWDZ1Y1dGbVg3S0wtR2JOem5nZVh0TWRpWkE4dU1yYzdiSHoxLVBrRTljbjJkXzE2WTA3SWpwenk0cDJSSDhJbWdkVF9OVWxNMGI0X0I3aEVyRGlmQUhpQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "IPL 2027 mini auction results: Complete list of players sold",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmNJeG11Q2tWNWpZdmp1X1REZXJFeHV3dVlsdzNnUmZhQ2lXRUVIV2lSZVZvdUw5ZWVrRVFudUlmanZKMnUyc0xoWGQ3WGh4UHp5b3dJbVdsSWF6aHJlWXkwQ3Z3YUd6Q0dQY1U3ZzFZbzNGUmxXcS1RUGVpa2ZmR0txaG5rWW8xSjlTVGZZQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Prince William criticises Premier League financial rules",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFcyVjVDVjMwWnRzN2RiZF85WVhUcHZLeWE5VzM2M09UcmRwVjhGNjAya3lVbk9UTlQ0SWwwSW41OTloLU1CeDRFSFlIOXlnLTJZYnJNODVnVF9Ic1JxRjRYSi1uakx0TjJXVGF5S0E2Tkw3UmVQTnM5d0h2dFZzSDR1ZExGeC1lVW8zZEhTTjN1a0FGWGZTanZyOC1JZUNJZmZTOVViLXQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent… — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-16"
+  },
   {
    "title": "OpenAI’s Skydive Runs Your Mac By Voice, Starting At $100 A Month",
    "summary": "",
@@ -61,15 +178,6 @@
    "lane": "Sports business",
    "tag": "Sports business",
    "source": "DT Next",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Tamil Nadu Para Athletes Win 15 Medals at Asian Para Games; CM Vijay Congratulates Winners",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SlFUNU9VTHREOHVid29MWWFJY1lSMWloekpyZmQ0NmowX0U3Q1QtaXpXd1lETkoxV0dQNFZzSzJpb0NQalJBamxIdTRkX01HZ2lDbmttNENNQUt6SGpIUFRScFdKNFowaWRNMHYwTUdWVGVNdEpIT0lB?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "LiveChennai",
    "date": "2026-12-15"
   },
   {
@@ -260,114 +368,6 @@
    "tag": "Tools",
    "source": "",
    "date": "2026-12-14"
-  },
-  {
-   "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF — trending image text to text on Hugging Face (2,171 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Tamil Nadu to Organise Special Sports Competitions for Transgender Persons at a Cost of Rs 2.50 Crore",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPT0xQMkR0NkdWZlNSanEzbXZwS29nRXFlc0RvLXU1dnYwUFNzT3pqa2ppVzFCNHJLdHd2MUxyekpCWFYwY2pKb0k5MzRsaVJVTGpiMkZld0FYeTE1VkZYeHJ2bm1yZ3JMdE1ZWHlhLVFCOXJxcWFEcGxwWkJGbGtfNWk5dVJWVlJHME9EdEd0cWYxMjd3ckwzSHZNMGxJNUtYbU9FQlBjYm9tVzNVTWtiOTZIdU9aaTZ3QlJTUkxwUjV0c2pVN3N5VmdvMmlWMk5fQkwwRUR6STZNRDc1dHJMa2xLSGdFTGV1Zzl4dTlsb29JdWwwN3AtOXlVTdIBgAJBVV95cUxQb2toU1B0SXh0dmdibUhMaHg4eDg4YzhhVWZoZW85NV9Bb2V4aHh2Zkx1cGNlMEZkcXZPVTl2MXo5cGRfMS1VTVFFZ2V5bTNfTDhhTHJnRlBGWlo0VjdiUzFkSG1zdjhjM1F0ajJyZmJBM0E3TXF0UVp2ZjN5TGVVRWhBOEZiX0t6a3FMMmZhdFFYVDZuUEs3dUZpSm41bzQ4TUhqSUI4YW5kRkVXWWh0LXc5YU51U29URlVBYl9rZDc5d3JRRUlPbjVpT2N6MjlTQXpoMjZSU2RwMUJwZHh2bDVMRk9GLXpTcHppREN0ZUFvZ0ZKQWpjX1l1MmFaaS16?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Deccan Chronicle",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSi0zdDdYNE9NUFBJTFRxdnBlZVdDNkRZbTJtN1pDTFNoUmpBbTduc0MtbWt0cGl6aVhpakNjZ3Roa0RSYlB0Y0s4NUlfbHFnN3NKRm1fOTNtc29UQ3E4TVZmWnJSTGg4NG1DcFRaR0ZLUGEyc0NWMVU5a2I1U0J6RndxQm1WOWloejVfNWM1aW54ZXlmeHp6RkdFRmw1XzdTY01GOHRPT0VfU0NGWXpZ?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "CBS Sports",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "NFL Week 15 odds, betting: Full list of Week 15 spreads",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRBWXMtakNWLVFZdndoemdWWjRraEw2cFlmc3RYR0FaUXdIVFFVbXpXVHFwWXRfS0FsSVBMeFRiZi1tZHRWNGtQNVE4Tm9YNzlUX0p6WHBrcVBfX0RkcHNGZDFrSk9aVkNFQ25reHlZZzZmSDJ1c0RuM3l4TzN3cjlOdFhRYVVoMjh4UXRYYUNuUFRQekozT2JmRXhVMlhWcFM4X2lWdjdVTkUxeUZHVGxGZw?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "Yahoo Sports",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "IPL Auction: What do Rajasthan Royals need to win the IPL title?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHhqMUtjaVFfa1A2aW5vQldFWUJsSHY5UlBYNV9yN0YxMk9hUlNxZWpDVmgtYWRQR3JBMGxGLVZkS1NfbUowTXpiZzRucnpwcHVub2hJYTVxVkRqZE5CSElkME84MXdEdFhVODZaSnUtOVhDd1ZLSGluRUNBRzg4bWhicmRWTUVSVzVMQjFzdTlrMDNPdTBtQ2U2SkNocHJub0hObW5mQUhXVG96SDF4TmdTMkhvbjhobHl1R21B0gHEAUFVX3lxTFBBZ0xKc1plOXFJb2ZlbHdkS0NMX0Q3M3pfTW81cDZBeS1iRnBPOUdNczFBRk9GbWx5RjNvTFNGSTcxZHpZZ0pseHNtbUgxSUZXb29PR05PNDRFdUx6emM1WVFqTFkwZzFlNTFxRkJjZmt3MF9zUUhrUXdkejd6b3dubkxnS2hrRThhbXRFZ2VkcDR3aU53eUF2cGZIUTBDNDQyeFl2SzRlYjJzWWNxamNrWnh4UU50MlRwSnBxLWpNUHBUcVc?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "The Indian Express",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "From overseas player withdrawals to Impact Player rule: Key issues BCCI could address at team owners meetings…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2lUX3RReUNadmJBOFcyUGtDMjlvR2hZaEhkcDdxOW1ueTM1eEVzYmM3MGxjbDVEMUFvRnZPSkdiWXg4RDJwTkJjYkVUckdCZmJMRUpNRHFvLVB5Vk1GeTJuUkxoajQ5NjBWV3ZFaTBWN1VXVkNSYkZUcVA4eVpfVUhXWEZ1WjRqdzlUd3N4TllLRUdEUllNVFBUZmZmQzA?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Report: Everton face Premier League competition in move for £17m Brazilian starlet",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWs5UThsVHFkSXd5bUNOU2J4UERRUkk0cEhOeDl1a01IUW9IQzBIVmM0azVTZExnSlh4eHpJcGY4OFpaUlFDSm5JVFdoVHZkajZxeUhFdUFDRzRtWktsbE1hMTU2RWl4R29kZE80aW5JQ3Ztem5teWN2cjFQc21LaHRHZ09FZlR4M0FjSGNtQng2TVNy?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF — trending image text to text on Hugging Face (3,473 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Nanbeige/Nanbeige4.3-3B — trending text generation on Hugging Face (1,390 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-13"
-  },
-  {
-   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-12"
   }
  ]
 }
