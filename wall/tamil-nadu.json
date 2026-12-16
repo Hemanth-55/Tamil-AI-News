@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-16T09:18:15+00:00",
+ "updated": "2026-12-16T19:35:18+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Lab testing services to be outsourced for master health checks across Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-16T18:53:34+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "HC dismisses plea challenging validity of Rule 17(7) of Tamil Nadu Marine Fishing Regulation Rules, 2020",
+   "source": "The Hindu",
+   "published": "2026-12-16T15:59:42+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "DMK president Stalin questions NOC given for construction on Tamil Nadu CM Vijay's property",
@@ -10,39 +22,27 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu allocates ₹20 crore for free multi-faith spiritual tours for senior citizens across 30 pilgrimage circuits | India News",
-   "source": "Hindustan Times",
-   "published": "2026-12-16T06:46:08+00:00"
+   "title": "Tamil Nadu politics and water shortage covered in Super 6 special edition - India Today",
+   "source": "India Today",
+   "published": "2026-12-16T14:43:20+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Minister Faces Allegations Over Degree Certificate, Court Seeks Response",
-   "source": "NDTV",
-   "published": "2026-12-16T07:17:19+00:00"
+   "title": "Vijay to distribute 123 SUVs to MLAs as DMK rejects vehicle scheme",
+   "source": "India Today",
+   "published": "2026-12-16T18:16:27+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Missing Tamil Nadu Cooperative Federation deputy registrar found dead in Adyar river",
-   "source": "The Times of India",
-   "published": "2026-12-16T07:50:00+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "7-Year-Old Male White Tiger Dies In Tamil Nadu's Vandalur Zoo",
-   "source": "NDTV",
-   "published": "2026-12-16T04:23:19+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu launches Rs 9.58-crore programme to record causes of all deaths, including at home",
-   "source": "The New Indian Express",
-   "published": "2026-12-16T01:55:12+00:00"
+   "title": "Madras High Court upholds ban on purse-seine fishing in Tamil Nadu",
+   "source": "DT Next",
+   "published": "2026-12-16T16:05:09+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Vijay got clearance for Rs 16-crore Chennai land 22 days after becoming CM: DMK",
-   "source": "India Today",
-   "published": "2026-12-16T08:07:56+00:00"
+   "title": "Tamil Nadu Minister Faces Allegations Over Degree Certificate, Court Seeks Response",
+   "source": "NDTV",
+   "published": "2026-12-16T07:17:19+00:00"
   },
   {
    "lane": "Politics",
@@ -52,51 +52,51 @@
   },
   {
    "lane": "Politics",
-   "title": "DMK lodges DVAC complaint accusing CM Vijay of misusing public office for personal gain",
-   "source": "The News Minute",
-   "published": "2026-12-16T08:44:01+00:00"
+   "title": "Porur land row: DMK seeks probe into Vijay govt's 'quick NOC'",
+   "source": "The Federal",
+   "published": "2026-12-16T11:51:32+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Degree of doubt—Madras HC asks Tamil Nadu govt to explain minister’s ‘fake’ education certificate",
+   "title": "CM Vijay’s land NOC ‘cleared 22 days after he took office’. Now DMK wants a corruption probe",
    "source": "ThePrint",
-   "published": "2026-12-15T10:06:41+00:00"
+   "published": "2026-12-16T12:57:36+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "CSK Players List for IPL 2027: Updated Chennai Super Kings squad during mini-auction",
-   "source": "The Indian Express",
-   "published": "2026-12-16T07:31:07+00:00"
+   "title": "Chennai Super Kings squad, IPL auction 2027: Full list of players bought, retained and more",
+   "source": "The Hindu",
+   "published": "2026-12-16T13:57:38+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Margazhi Music Season 2026: Your annual guide to Sabha canteens in Chennai",
+   "source": "The Hindu",
+   "published": "2026-12-16T10:42:54+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "With reservoirs running low, Chennai renews push for Krishna water",
+   "source": "The Hindu",
+   "published": "2026-12-16T13:48:28+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Night-long check reveals 1,268 non-functional streetlights across Chennai city | GCC sets repair deadlines",
+   "source": "The Hindu",
+   "published": "2026-12-16T14:17:05+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Unauthorised crossings pose safety risk on the busy Tiruchi-Chennai National Highway",
+   "source": "The Hindu",
+   "published": "2026-12-16T13:56:42+00:00"
   },
   {
    "lane": "Chennai",
    "title": "CSK Squad For IPL 2027: Complete List Of Chennai Super Kings Players After Auction",
    "source": "NDTV Profit",
    "published": "2026-12-16T08:23:31+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "DMK's Udhayanidhi Stalin slams Vijay govt over looming water crisis in Chennai",
-   "source": "India Today",
-   "published": "2026-12-16T08:09:37+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "President’s visit: Heavy vehicles to face restrictions in Chennai on Wednesday, Thursday",
-   "source": "The Hindu",
-   "published": "2026-12-15T14:04:18+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai Water Crisis Deepens: Alternate-Day Supply, Five-Year-Low Reservoirs And Uncertain Krishna Water",
-   "source": "NDTV Profit",
-   "published": "2026-12-16T03:48:43+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "22,000 Customers, Zero Cancellations: Meet Chennai Uber Driver Driving 18 Hours A Day To Fulfil His Dream",
-   "source": "NDTV Profit",
-   "published": "2026-12-16T07:38:22+00:00"
   },
   {
    "lane": "Tamils worldwide",
