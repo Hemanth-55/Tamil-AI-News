@@ -1,3 +1,5 @@
+<img src="assets/hemi-header.svg" alt="Tamil · AI News. A verified AI briefing on WhatsApp every morning, free to run. By Hemi, Hemanth Kumar Gopi." width="100%">
+
 # Tamil · AI News
 
 **The Tamil Journal: a verified AI briefing on WhatsApp every morning, styled like a newspaper front page, plus alerts the moment something big breaks.**
