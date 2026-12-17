@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-17T14:57:19+00:00",
+ "updated": "2026-12-17T19:38:33+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu CM Vijay hands over government cars to Tamil Nadu MLAs",
+   "title": "CM Vijay hands over official cars to Tamil Nadu MLAs",
    "source": "The Hindu",
    "published": "2026-12-17T09:18:08+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "High Court Seeks Action Against 7 Cops In Tamil Nadu Child Abuse 'Cover-Up' Case",
+   "source": "NDTV",
+   "published": "2026-12-17T16:49:26+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -22,21 +28,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Vijay distributes SUVs to Tamil Nadu MLAs as Opposition raises concerns",
-   "source": "Business Standard",
-   "published": "2026-12-17T07:11:00+00:00"
+   "title": "Arrangements underway for Tamil Nadu CM Vijay’s Ooty visit",
+   "source": "The Hindu",
+   "published": "2026-12-17T12:03:49+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu CM Vijay writes to Nitin Gadkari seeking early restoration of Mettupalayam-Coonoor Ghat Road",
+   "title": "DMK–Congress war: Are they fighting the wrong battle? | Focus Tamil Nadu | Focus Tamil Nadu",
    "source": "The Hindu",
-   "published": "2026-12-17T13:30:32+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Splashdown: a long lap left to cover for Tamil Nadu’s women paraswimmers",
-   "source": "The Hindu",
-   "published": "2026-12-17T12:41:52+00:00"
+   "published": "2026-12-17T16:59:09+00:00"
   },
   {
    "lane": "Politics",
@@ -52,15 +52,21 @@
   },
   {
    "lane": "Politics",
-   "title": "Oppn parties refuse CM Vijay’s free red Scorpios for TN MLAs. DMK cites ‘empty treasury’, 16-cr splurge",
-   "source": "ThePrint",
-   "published": "2026-12-17T10:09:24+00:00"
+   "title": "Vijay distributes SUVs to Tamil Nadu MLAs as Opposition raises concerns",
+   "source": "Business Standard",
+   "published": "2026-12-17T07:11:00+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Rajinikanth denies political involvement after Tamil Nadu posters appear - India Today",
-   "source": "India Today",
-   "published": "2026-12-17T13:27:54+00:00"
+   "lane": "Chennai",
+   "title": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
+   "source": "The Hindu",
+   "published": "2026-12-17T17:55:03+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Plan to Get 215 MLD Additional Water for Chennai",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-17T19:00:44+00:00"
   },
   {
    "lane": "Chennai",
@@ -70,33 +76,21 @@
   },
   {
    "lane": "Chennai",
-   "title": "‘Vijay needs to meet us’: Chennai sanitation workers return to protest, demand permanency",
-   "source": "The News Minute",
-   "published": "2026-12-17T10:54:09+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Nissan targets doubling India business, raises export focus; banks on Chennai engineering hub",
+   "title": "Railways to operate special trains between Mangaluru and Chennai",
    "source": "The Hindu",
-   "published": "2026-12-17T10:24:04+00:00"
+   "published": "2026-12-17T15:24:37+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Will Chennai have enough drinking water this summer? Supply down to once every 48 hrs, lakes dry",
-   "source": "ThePrint",
-   "published": "2026-12-17T11:02:19+00:00"
+   "title": "Chennai Div of Southern Railway Urges Passengers Not to Light Camphor on Trains, Stations",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-17T18:21:48+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Delimitation will affect Muslims, Opposition, AIMPLB leader says in Chennai",
-   "source": "The News Minute",
-   "published": "2026-12-17T03:41:24+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Tamil Nadu CM C Joseph Vijay inspects medical camp at Chennai Secretariat",
-   "source": "The Hindu",
-   "published": "2026-12-17T08:11:14+00:00"
+   "title": "Deputy registrar found dead in Chennai, suicide suspected",
+   "source": "The New Indian Express",
+   "published": "2026-12-17T01:52:33+00:00"
   },
   {
    "lane": "Tamils worldwide",
