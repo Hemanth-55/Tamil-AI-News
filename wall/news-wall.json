@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:39:08+00:00",
+ "updated": "2026-12-17T14:57:18+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Gemini Titanium logo on a metallic blue background",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxjQWNDazBJSEhvVVRXbTBueHM2WVV5b2M4V0lubzcxTUFJc010b0VMbTZ4c0tpQTFHNWctd2NwRWxaQm9SejhZTl9MZlgwV0dkYWxuZndMb2M4Vzg4MDlPdW9udnpCUEY3dmJ0VVRKTUNFeUVGTC13OV8xVXM5dnc4RS1seDjSAYwBQVVfeXFMTXdNNDU5MTJLTWZYX19RTGMxek5RVmlKM1JJQUlWQWtnc2I2NXdlVVE2SE9DMnZlRDJ5QXludkhiaUQxR0xVOWw5dzJCQTBOSzVkcFJKQ19aVlBxMEluRjRvREktUXdMdHlnOXM0cXlXUktOUmtwYzhaTHh5N3c1ZGo2d005bjktR2VHZE4?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "24.4 lakh Tamil Nadu school students to get free sports uniforms",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMGxmdkxxdmVkbGxpMmJMQm44TWtuUzRjWFNBSFJJbTBMYUNTcTQwTWRrV3FFRHF4UDV5TU5LMEs2WTl6VWRLcDNtTHFkUWs3MUp4MTVaRk1KSGw1R3hibmtES1pobFNDaGxSeDJ2NWd6cWI3VldQTzdVd1k0Rmp5VVI4TFFYRy1IdUJVOE5VWFFmMi0xbGtLZFRveXZWQ20wejZLQlRlLTg0RU10NC1sU1F2MDV1VDdJVjZmc1FiZkVOUDYwbVBlNGR1M09IM3hOT0xOU0xn0gHbAUFVX3lxTFBrWXpyT2NGU2MwTUpyQTkwcTNhNW5lVXIwVVVMcmxaQlliODhaS2ZmMGNaS3B6VUpDbjdnalJVYjJJVU8yVjZ3Ukt5NFdpOWE5SmdzZUZRVDlVQS1FYmlXbEp1SWRiR205b3hNcFZCSWpZYWhyQ1BCSmNDRENHUjdXZmN3WW1Zb2F3azh4d2tDY0l5NTlHZEMwNk9CUlh1VkUxek1CSDJ6Q2xsU1lsSVZ4VlJCS2NULVlpZVZDNF9GVk91dXRUcFdrNHlSb041OTZkRUYtSTdoNTRkUQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "The Times of India",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Who is Shahrukh Khan? Meet the Tamil Nadu cricketer who went from IPL ball boy to RCB player",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUkJPTW5pUDhuR05SUHk3ZXh0NFljeF9oZ1lKYnJGZ05mSHpYZW9mRHVFM1ZoNmZzM01IZWxjTmNSRUlWbmRnYllMcXZnR3pjczMyV2NJVFptS215NVNyQVhjOV9fempCOFI4VnpIUTh5Qk01ZW1QdHk2c0R6dlYwZnppalRIWDU4TXlRZjRseUVjOUFBc3ZrTjBIbVpVeWJYczJKRk1xb0NGUWtCRkl2WWtKOWpDYnJ6b01mdWU1em5Pcjk4a2ZzUnlvQ3hmaVBHTEotM2hLalpiUXJRN2xRajYtZDF4SnUwd3BHcndxVE8xV0RRUHZSdjR30gH_AUFVX3lxTE5kVml6VXk4cTRhUGNCcldVOGQ2U2dKYnhCdzg5bEhjRDhoLWtLN3lIT25CVVB3cXVTbW15WkFYZHlfMkx6bk9fRy1mZDVsdk0tWEVveEZqeG02MEN1UndmSUZjUE9xcXdiUDA1dWlNZXBweHl2VnRRZks1bDA1YWw0ZHBNdTljX0RJRFMxRlhUYmRWNmZmUmc2TGFtOHQ1X3Ezdzc1LVFOa0ZaazYtd2lSUzJMajd1UzVnbUViWkdWUFNRd2wwcW9hWXY0ejZNamszOFZKU083M0YzMDgzMFpzUTduT3gteXUtWGtYRHNZRm1qaDYtQWo4ei04UzZrOA?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Livemint",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "NBA Insider Drops Trade Bombshell on $5.9B Franchise’s Interest in Jamal Murray",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTEVEYWptdHNSSmdQc2JNOWFyR01rUjlmajZBTU1fc2szeDdkdUExcVctZ0tNb21YbXFiV1VSaUI4UVdzbUJlMkV4a0EwUjZGSGZMbUtjMU9nSE5JMGJ6ajQyWWJJTEpoMUxfOWJMRjFkTFBrWWJxaGFURE0yN1ludjNMdVZWOG0zYldIRXdLZw?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Yahoo Sports",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDlxSndZRFk5VThwX2E1VlRBUGNzMkdVZ0dQejdjdzRKUDJQM2t3VzN0S3JfMS1RVDNSZkkzQm5LTTZlSldJNGZHY0thSGhyemdrM0dEaHdhU2RhQW8tYkFpQlZxU05GeWtMaElDLTU4RVRLSTkwRXhEWnEyeElDal9EY2hmcnNIQnJMd3lWelB1TzJFQW1DdklB?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "The Guardian",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "IPL 2027 Auction Full Results: All Teams' Squads, Complete Sold And Unsold Players List, Biggest Buys And…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREtpRzdzdTU2Wl9BT0liTGRVcUJ4dXRycVZGWlVFR3cweUwtZnpmNFNhNDNqd2RWZVUtNUVkNS1WTUtwWC1JVzZGdHZJcGtfZzJWN2ZFTEJQVU55a3VUR3pFMHNaRDUtUjlmNTBTbmoyTDJfbWhTYU1oTE9kaGhkdk1kazF4ZEVhYVgyeVlpWQ?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "The IPL Auction saw bidding wars and big-money buys. But is a noisy neighbour posing a threat?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmdNd0RiZUt5Z1ZuRXp6UEtQUkJKdVN3TUtGNXIyVEl2Y0kwZFZTX1A3Q2s5cWRGWlVLT1Y0N1ZQOTFobVZQLVNxRUtGckJZaEFOeE1SR1EtMXdvWGVBdTMtOE10c0Z4ejNEODVCc256aEM5SEZhbmxsRUQ0akF1cmZHbHlhTkVHNHdlZ0dBZlF0ckVqcTg2czJVZzZ3ZEt3?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "The New York Times",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Goodbye to one of the Premier League’s most iconic stadiums? Plus: Witchcraft claims in Turkey",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEtwVXBuUHcyeWdrMnU1QTJzbjJRTE5pdGYtWFMya0k3aXVQWlpmNnBxV0JjRWxWem9ud3ZLYkZDa2RQYVl6cXZTWFZzVGpNbkROTXF6RXpId1luNTJVNUxZNWh0a2Q0VzNueUdqeW42N0RRbHRSSFR3WXpuYlRWbW1aRHBUdXpCZy1pVkNKcGRmNUdORWhmVzF2T2NUUQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "The New York Times",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Hugging Face Memo Series — Hugging Face blog",
+   "summary": "",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "ukisai/Swift-Qwen4-35B-A3B — trending image text to text on Hugging Face (643 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-17"
+  },
   {
    "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
    "summary": "",
@@ -242,132 +368,6 @@
    "tag": "Tools",
    "source": "",
    "date": "2026-12-15"
-  },
-  {
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Wall Street bets on Anthropic widening its AI lead",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-   "summary": "At re:Invent 2026, agents were at the center of the conversation.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Vaibhav Sooryavanshi, Piyush Singh tons not enough as Bihar fall short in 423 chase versus Tamil Nadu in…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPckpwNDZpRzJudVFDNWtyMTdyOWNUTzBnRW5kNnNyeUdBZ1BERVphaE5xbTY5NllsTGJSU3B1bWdVUDhfR29uT3d2Q0hTTlllV1pNV0o3ODJHdlBYZ0gwcjBfNGNyMFZBZXNMVEV2aFlqcmxjaEZGaTFZc255elZpVW9HbURXZXRFZlRQdkpxQ2hneEdvQTc1RWhWV2dXU0ZUVW1aSWRZTWdRSlVNVjIwN2cybE9qRzdMMEh6NUJEMGtXWnpKTjBVblF1d1BLWnVaVkZJSzdzR0FZZ0VHZDBqOTQ4ZkRCazR5QjNOTE1mM09MTTF5ODhmUTNxTTVfWDBqYzFMT25nTzQyRjBvQ1ZfZtIBlgJBVV95cUxPaVY4VWhFTFprMk9qZ2hKV0FERGlmYVYtb3lRQkR0bXlQaTA2dDEtNm1GMC1wSFNQYV96Q3ZHVUxMNDItUV9oVGt1amxXd0VublhVdEQ5NXA5TmNmbF96RGxNd0UtcVA4UDVodWVEYjd2N1pVTDRySk1iRldUcnBBeEsxMmRveEJPQkVXd25uSktjRDA2RFBZZTBVZXMyN0xjN2FCSUdLV19FdkFhbVpwRlUwdldhdVpzTFU4dzA3T2IxZjBKRVhLSjEzMS1xX1NKM3hOVmpOcWVLOXAwNGs2dGd6cGdvaTFJbmJwcEJjdHd4WnVYMHNyWnRPUmNmVnRSNGR1dmtNbnd5RlFIU0ZWRGZ1VXYwZw?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Hindustan Times",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "SDAT to organise sports competitions for transgender persons across six regions",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNanlNRDNUcVc2ZGZPQURZMmpDVkdaTEF1b1FjOGxreUx1SWRtOG9TU0I0WXZPREx1ZTc2STE4NnFwUjBNWkJDQkFhV1FaQXR6WmRyUUJ2U2tsbEVxdUNJWFVMd19vazdSTjUzYkVSdXNUcUF6UlM4R09mS19qRUtJdk9yem85S2FSV2RZUEUxY1RfWWhsalpVMUoxMzN0Uk5Wa0tpUmVETDhjZDZaU0N6ZTVBNG5TdjNYclhRU3EtaFNWcFd0MzdVZFRycFhKUkhtWGpPVWpyQkVid9IB5wFBVV95cUxNUVhoLWNGNm5FSE9aVVd0eVpmWDdZVnlNNWtKTGZ3LThkRGJIbGdZYXNfNWphMzI1d2lVZ3F1TzJYVjJJdjV5dVk4RGJqUmp6Q1lLbzYybTdDVEl0aDBBdi05bk5kRFk2Y0xtalM3b0VoOWlzajJLTmZaLXVMUUVfMEFBb3VmQ1MxVWlVSGdVZGlmbHhzVV9GXzY5VTB2LVQ1bThiWTZDTVJkLWlWM29pM1R6NjZVV0NGZEItNnpyY09Qa0FxMFY3ZzIxbUhFSUVWWUllLTdSdzZFOFRsX1VmeGw3S2Z5QjQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The New Indian Express",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Sources: NFL investigating leaguewide coaches' headset outage from Sunday slate",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVhQc3l4andMOWcwbTBiMkQ3eW5ld01abURqV1ZJN0RIb1h1OWh0ZkFib1ZWZzFGVFFMdGFEUG5WNjlpOE5HYVV4NmdsbFdPcTZnOGNEdmxRYUt3R1FaMm5tUlpNd1RRMHZaS0pYNklZMHZBa0dzOWZhWDlBTWQtYVp3TUNOMXZGM0EzcFRuY2doTzhCMWs0YjItVFhRb3hjLXVGWg?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "ESPN",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "How Stevie Van Zandt became social media’s new favorite NFL analyst",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVXJpNWFSdVhkR2MzSTBVYkJPbmMzajFrSHVlYXhWTTNQYjE5UTRMU29rWTNYYjlGSUpBVGRhOURvdTlkYnY3VzBXSVdneWh1TUJRdHVPMkFuVHlTXzktc3pWd05TWjZyWmNELXJJNkVGSV9ubzhrc1J5Zm1FamlMYk1uV1QxdHpB?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3R4dmNobjNaVm1DMVZpX2VuTTFsd0lxbG16bTVuMlcxeDVjVm9fTmFMYWlQZDRNNmNEZktjbFRMejE4N1Y1dnMza3VsSk9CLUVRQUdmaVYzTUdVUUpUcDRINWdiYlJwZ3lCWk1ZbEVnQnZJc2J2VHdkODZiU3EtMEFOdDNtVWVZNmNlYkFXRjU0MnZQVEhudHdpWDV2Q0dMVUZOeDRIY3I3YlVfdXRTOF8zRzBsN1NySmpEOA?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "ESPN",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTE9JdENXTnVFWVhMNi1yb2lUUFpIVThrTDMyQlZwUXhjdHoxeVo4NWNZQlhRMDdGUjBKUHg2azV5LWR0SXhvNERnVFdDTjhhUFg1bk50UFFWY2xFOWZaUmNwQXotQTI1dnlBZGhPYzBXR0tMZEZZYlh1UW9vS01jeEx4WEoyNFA3RlRnekppbXBnM1hSUXVpWUlSYk1nRFBmSUpnX0ZUUnVhVGtKNjBDMg?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "The Guardian",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Journalist: Andoni Iraola wants Liverpool to sign £80m Premier League star",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalVENlJuOHNDVEllXzNnZjRqc19mMGpxckZkbnBaQ2hqalZRS2tqY0lBSmtOSmo3ZUx6Z3lhZHktQWxlNzVlWkFjc2FXNl85YWN0MjFLMzdta0l2ZzNpWnVuZkxQbHFsTVE0RXRNUVVCUVhUVVZTVDlOT013eE56U0FkX3djYS1BMk9tblFEVVZPVGMxYUNBMWY3Mkk?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Quoting Sarah Drasner — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-14"
-  },
-  {
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 — trending image text to text on Hugging Face (1,980 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-14"
   }
  ]
 }
