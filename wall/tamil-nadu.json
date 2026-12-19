@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:36:48+00:00",
+ "updated": "2026-12-19T22:51:49+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
@@ -7,6 +7,12 @@
    "title": "IITian, former personal secy to Chidambaram, now Tamil Nadu’s next Chief Secy—who is MA Siddique",
    "source": "ThePrint",
    "published": "2026-12-19T11:35:01+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "M.A. Siddique to be Tamil Nadu’s next Chief Secretary",
+   "source": "The Hindu",
+   "published": "2026-12-19T10:56:50+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -19,12 +25,6 @@
    "title": "Tamil Nadu’s hero Andre delighted with fulfilling his role",
    "source": "The Hindu",
    "published": "2026-12-19T15:17:41+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "M.A. Siddique to be Tamil Nadu’s next Chief Secretary",
-   "source": "The Hindu",
-   "published": "2026-12-19T10:56:50+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -82,15 +82,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
+   "title": "Wire fencing, pathways planned around Cooum by Chennai Corporation",
    "source": "The Hindu",
-   "published": "2026-12-19T18:13:43+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Drying waterbodies prompt call for desilting across Chennai region",
-   "source": "The Hindu",
-   "published": "2026-12-19T12:58:08+00:00"
+   "published": "2026-12-19T17:34:27+00:00"
   },
   {
    "lane": "Chennai",
@@ -100,9 +94,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Wire fencing, pathways planned around Cooum by Chennai Corporation",
+   "title": "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
    "source": "The Hindu",
-   "published": "2026-12-19T17:34:27+00:00"
+   "published": "2026-12-19T18:13:43+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Drying waterbodies prompt call for desilting across Chennai region",
+   "source": "The Hindu",
+   "published": "2026-12-19T12:58:08+00:00"
   }
  ]
 }
