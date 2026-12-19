@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:15:28+00:00",
+ "updated": "2026-12-19T15:34:12+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -10,20 +10,146 @@
  ],
  "items": [
   {
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Indian sports wrap, December 19 — Andhra survives Himachal fightback; Tamil Nadu thrashes Telangana",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckt5R3FvN3hzOU45RUdFbHAyUnB4N3JoUmtKb3FNYkp0MEVxb3N0U3J2eXQ2MFZmRXVjcU9aa0MyX050SW5kMm1OY2hBNk1YM0t5dl9COVFsVlhTSF9Yd2NSRzdMYWpYRWVKZUNBTEIzQzdGRDN5TkZESkx1QUxPLVoyNlFTeUpWcGVvLTk5Q3JTT2tiYmxzb195ZnpDYzNtZUFnaXpZMzIzeDBQUl9rbVdrUm9fRzhqQkJveDZsQ2g4YkhoRGhWM0VmSnJlX3FrWndGUWNGWUl1bHF3RklMR9IB5wFBVV95cUxPSkU0Vm43Wld5MXB2WnlaQ3pITVMwdTBBS0tudFphc0V2SldKei1EZS1FVm85VXEzNFRCVEVLbWctaU5xS2hvZEFuZWlKV2lNeUkyRUs1MjFqVUxzV1pmY3RjUXEzMGZ1TmV1b1Y2WVhhVC1xSkFmQTBoV3p6RGtmZmJlUk5LanowWTNuc2xPalo0ajJ2cDlZSHNJZ3pQd0YyTVNwTm9taTNVWnFrZm1DbGxmcS05MDJGY0dQNWQtSnhvTlhSU2Rzdm15U0tlQy1BdEpXU3B1WFJvczJPeHUySG1WNHNBaEU?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Sportstar",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Thrilling Contests Mark Khelo India at JNS Stadium",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNelRGdlVReHVIcnRzOEdGanhnOUFkZmVhSnVoRDlaWTNvR0dPODlNaFk5enZON3NIN2VwY0IybENiYUhkcnJ3Z1JaZ0lyV29GNkRmWXBVc0VCQV8tSV9EZVpBYzVRaS16T0x4R0t4Y2djbXBaYnF4MXhQalFqcU4zd1RTYUx2Ykg0djJsczg3T1RoVlhLWUFqQmdXQVoxNnJzLUFF0gGjAUFVX3lxTE16VEZ2VVF4dUhydHM4R0ZqeGc5QWRmZWFKdWhEOVpZM29HR084OU1oWTl6dk43c0g3ZXBjQjJsQ2JhSGRycndnUlpnSXJXb0Y2RGZZcFVzRUJBXy1JX0RlWkFjNVFpLXpPTHhHS3hjZ2NtcFpicXgxeFBqUWpxTjN3VFNhTHZiSDR2MmxzODdPVGhWWEtZQWpCZ1dBWjE2cnMtQUU?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Deccan Chronicle",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "NFL predictions: Browns and Giants present the most intriguing match-up of Week 15, with high playoff stakes",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTJjSnJjRlVucl92cEcxVDdXYmdXNDIxMWdSdE95WXJPQU1KbHBoUThwSlItdENKbnptSFR6MTRvREI2NW90U1ZTWFJOQl83V3dwQ2tIZzVrTjVCUHhDMGZpM2V4aWhjbGc1NkJlZVIyMGVZY1lOTmtlVFdEM0RJSEZGNmhhUHowbWZHa0d2MGYta3FV?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Yahoo Sports",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Sonny Baker: England’s £2million tyro talks IPL, idols and bargain-basement home furnishings",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmxQSktya2dWVFlaVVlyc0g2V3BxVFBsUEczVkQ0UVpVcV9hS3lISXBkbTNkUnFmMlZsRDNfOTBKRzliU3ZxeGg0WC1PUGdpTVh4Z0N3VHJhSmwyRERrQV9PRklIOEltWWRSYkg3MzRWRThWeTB1dFVBTVRfcmJzN2l0ZGhrbmZjYTJjdzlUbmk?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "The New York Times",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "'$50 million for three years’: Virat Kohli offered staggering PSL deal by Hyderabad Kingsmen owner to quit IPL",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGhtb1F6RTBLbVF0MU1UT0VHR2pmTDU0YjRKTmN5Ym5FREJWX3FiNEVWVUIyMVhvb2duQ1lXSXN3Z004WDlmLTJzRXZIWWJ3R1pyc3Vrc1NMWG8wcG9kclltZnp1eTYtN0MwaGZKTzN6Z1MybWFvajNvVzNfRW9NSVFtX3JLdnoxc3Nsa3FB?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Report – Milan Prepare €80m Offer for Unsettled La Liga Star Ahead of January Transfer Window",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWdURjNSWVRWVXdzVGhBSXgtLWxCbUNmMnEtYlpOcnNLU3ZfUTlCUlF3eW9ZeV9oZTFYTEdOY19PUjM5V1pmaUpqMm9sQ3lpbkduekNLbTVrdDhHbHJaYzlaemdrbEphY01xS2kwTS1KX3k5bWNmLTlEandSbGpsajF0UmFUWkFMTE82UTlQRQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Mauricio Pochettino rejects $120m Man United transfer claim amid Premier League relegation fight",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmMzMWJQU2VXRFJxUlEzT3ZQWUVtWTRCR0h5aGR0ZS1JcGZ4ek04U1BRdTFieFJKNWxpZlo0Zlpubkt2ZjNUcUJXMVpxUGs5NVJNVmEyNm9Mb2laZTdBeVNxd2hUenFRdWtDdnNMR2VxYjVqcmpsZjZhMzJWMUR3VXFQdnA5UEUzVVpRNzNDWTBUZkJhaldB?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters — Hugging Face blog",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "meta-models/Muse-Glimmer-1.5-30B — trending image text to text on Hugging Face (602 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview — trending image text to text on Hugging Face (597 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-19"
+  },
+  {
    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
    "summary": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test…",
    "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
    "lane": "AI",
    "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "summary": "",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "lane": "AI",
-   "tag": "NVIDIA",
    "source": "",
    "date": "2026-12-18"
   },
@@ -242,132 +368,6 @@
    "tag": "Europe",
    "source": "The New York Times",
    "date": "2026-12-17"
-  },
-  {
-   "title": "Hugging Face Memo Series — Hugging Face blog",
-   "summary": "",
-   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "ukisai/Swift-Qwen4-35B-A3B — trending image text to text on Hugging Face (643 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Gemini’s computer use is now free on Mac",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "A more helpful creative agent in Google Flow",
-   "summary": "a video showing the flow launch film",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "summary": "",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Tamil Nadu Para Athletes Win 15 Medals at Asian Para Games; CM Vijay Congratulates Winners",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVTZXSTVtNEltRFZXSmRRSV85N1RGSU9PTVp5NERJR1g3dWtyU2JTVGVuQkgwY3lIdXl1Um90enFneXdNR3g1dWdtWXdkYUhBUkJRVlV2RWtoMmhtQ2ZyTGJnQmxqaHVzSlZtcDdXMUtrcHdfZ2dqUTF0WQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "LiveChennai",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Chennai Olympic City: 124 Acres Planned in Semmenchery with 46 Sports",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUllXbVJER2FaVHc0VkNaVkhaMDN4aURiek5oQlZHY1ZrY0lVdVMyN2ktcWhXSzFMdnowbDhRVmpPekItUFZfZlpJT0ZHVVYySlBZeVB0dy1Ma3ZiaVhfX1Rxbmp6cmZzNmFsNjluNmJaQQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "LiveChennai",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Nebraska women’s volleyball players receive threats on social media after NCAA Tournament exit - The Athletic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjVHRDBFQlZNVlZpeDhSRmdaeXRrcWlRaWttNjVqdldJaTJmNmtHSER5eGZxWUFqeGRNb1F2UHpZVktraDlKREUyUmp4bkdjQ3NYdFZ3UUxzV1czcTZMcHhpMkNycnoxTndma1dnX0pmRF9fVWpjVTBxY2dMeHlaa2pXYUdKWEFYWEZiVDZHVFRpTW0zbjE4b2EwSTBxMXJTdC1Rczg2U09IaHRRN1ZR?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "NBA trade deadline: Every player who can and cannot be dealt",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUW1Mb3FISTh1bDlCSzB3ZDFWQ0s5Sy1QdDNiWXU1b3Z1RFFyQ1lQY1F5al9KLWFFNDdCRzFYZHFhRTNERHltTFRKUGZZVHlsZnRZbWxUNG5jMTMwY1psSU10dW54aGVfYXE1dnZhMVhxLUhvVG9rcGVGd0xzSWZvRTVKM3ZSdWxtbXNlZFNn?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "ESPN",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "IPL 2027 mini auction results: Complete list of players unsold",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGd6S0liU2xKRjlfYk4tcHBJWk1CbEluQmxXTW9IN2Fsbm4wOWhNTWRxdm9aTmFqWDZ1Y1dGbVg3S0wtR2JOem5nZVh0TWRpWkE4dU1yYzdiSHoxLVBrRTljbjJkXzE2WTA3SWpwenk0cDJSSDhJbWdkVF9OVWxNMGI0X0I3aEVyRGlmQUhpQQ?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "IPL 2027 mini auction results: Complete list of players sold",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmNJeG11Q2tWNWpZdmp1X1REZXJFeHV3dVlsdzNnUmZhQ2lXRUVIV2lSZVZvdUw5ZWVrRVFudUlmanZKMnUyc0xoWGQ3WGh4UHp5b3dJbVdsSWF6aHJlWXkwQ3Z3YUd6Q0dQY1U3ZzFZbzNGUmxXcS1RUGVpa2ZmR0txaG5rWW8xSjlTVGZZQQ?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Prince William criticises Premier League financial rules",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFcyVjVDVjMwWnRzN2RiZF85WVhUcHZLeWE5VzM2M09UcmRwVjhGNjAya3lVbk9UTlQ0SWwwSW41OTloLU1CeDRFSFlIOXlnLTJZYnJNODVnVF9Ic1JxRjRYSi1uakx0TjJXVGF5S0E2Tkw3UmVQTnM5d0h2dFZzSDR1ZExGeC1lVW8zZEhTTjN1a0FGWGZTanZyOC1JZUNJZmZTOVViLXQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-16"
   }
  ]
 }

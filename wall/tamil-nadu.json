@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-19T10:15:30+00:00",
+ "updated": "2026-12-19T15:34:13+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "IITian, former personal secy to Chidambaram, now Tamil Nadu’s next Chief Secy—who is MA Siddique",
+   "source": "ThePrint",
+   "published": "2026-12-19T11:35:01+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "M.A. Siddique to be Tamil Nadu’s next Chief Secretary",
+   "source": "The Hindu",
+   "published": "2026-12-19T10:56:50+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Non-service resident doctors in Tamil Nadu demand higher stipends",
@@ -10,45 +22,39 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Finance secretary MA Siddique to be next chief secretary of Tamil Nadu",
-   "source": "DT Next",
-   "published": "2026-12-19T08:03:23+00:00"
+   "title": "Tamil Nadu’s hero Andre delighted with fulfilling his role",
+   "source": "The Hindu",
+   "published": "2026-12-19T15:17:41+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu | CBI books ASI officials for Rs 80 lakh graft in garden upkeep at Thanjai, Mallai",
+   "title": "MA Siddique to be next TN Chief Secretary, appointed as OSD in incumbent's office",
    "source": "The New Indian Express",
-   "published": "2026-12-19T02:19:32+00:00"
+   "published": "2026-12-19T11:44:51+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "67 per cent librarian posts in Tamil Nadu govt colleges vacant",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T01:19:36+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
-   "source": "The Indian Express",
-   "published": "2026-12-19T08:46:50+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu: Prime accused in Rs 18.50 lakh cyber fraud case arrested in Krishnagiri",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:25:06+00:00"
+   "title": "Finance Secretary M A Siddique named next Tamil Nadu Chief Secretary",
+   "source": "Deccan Herald",
+   "published": "2026-12-19T14:04:32+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Row Over TVK Flag Colours On Government School Building In Tamil Nadu",
-   "source": "NDTV",
-   "published": "2026-12-18T18:35:35+00:00"
+   "title": "Tamil Nadu BJP questions presence of controversial Sri Lankan MP at IUML event attended by CM",
+   "source": "Deccan Herald",
+   "published": "2026-12-19T14:17:36+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Sri Lankan MP linked to Easter Sunday bombings accused present at CM Vijay's event: BJP leader",
+   "title": "A state in trouble, a CM under scrutiny and an opposition in disarray",
    "source": "The New Indian Express",
-   "published": "2026-12-19T09:12:47+00:00"
+   "published": "2026-12-19T11:22:27+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "BJP grills Vijay over front-row seat for Sri Lankan MP linked to 2019 Easter bombings",
+   "source": "India Today",
+   "published": "2026-12-19T10:51:29+00:00"
   },
   {
    "lane": "Politics",
@@ -58,57 +64,51 @@
   },
   {
    "lane": "Politics",
-   "title": "Deepam to ballot: Sangh outfits make their presence felt in TN as BJP tries to turn visibility into votes",
+   "title": "Row Over TVK Flag Colours On Government School Building In Tamil Nadu",
+   "source": "NDTV",
+   "published": "2026-12-18T18:35:35+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Deity look, political storm—Keerthana’s temple visit sparks row, journalists allege assault by her aides",
    "source": "ThePrint",
-   "published": "2026-12-19T07:19:37+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "The curious case of Vijay’s red Scorpios",
-   "source": "The Indian Express",
-   "published": "2026-12-18T13:09:24+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Stalin writes to Tamil Nadu CM Vijay seeking special assembly session to discuss delta drought, farmers’",
-   "source": "The Times of India",
-   "published": "2026-12-18T18:33:00+00:00"
+   "published": "2026-12-19T13:47:44+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Three key stretches in Chennai to turn ideal model roads",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:05:54+00:00"
+   "title": "Chennai records third highest number of road accidents in India",
+   "source": "The Hindu",
+   "published": "2026-12-19T14:21:52+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Corporation to spread SMILE, aims to make Chennai begging-free",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T03:09:46+00:00"
+   "title": "TN CM inspects Chennai Metro Rail Phase 2 works",
+   "source": "ThePrint",
+   "published": "2026-12-19T11:45:16+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "GCC to host two-day street music festival across Chennai",
-   "source": "DT Next",
-   "published": "2026-12-19T05:25:15+00:00"
+   "title": "National ranking table tennis tournament returns to Chennai after 12 years",
+   "source": "The Hindu",
+   "published": "2026-12-19T15:10:01+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Co-op staff hold protest in Chennai over dy registrar’s death",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:30:46+00:00"
+   "title": "Drying waterbodies prompt call for desilting across Chennai region",
+   "source": "The Hindu",
+   "published": "2026-12-19T12:58:08+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai gold price rises by Rs 80 per sovereign on December 19, 2026; check today's gold, silver rate",
-   "source": "DT Next",
-   "published": "2026-12-19T04:28:05+00:00"
+   "title": "Chennai powerlifters juggle jobs and training, seek support to compete internationally",
+   "source": "The Hindu",
+   "published": "2026-12-19T14:25:44+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "After mass fish deaths, fresh pollution scare grips Chennai's Ennore as Kosasthalaiyar turns dark blue; f",
-   "source": "The Times of India",
-   "published": "2026-12-19T08:15:00+00:00"
+   "title": "Three arrested with over 20,000 painkiller tablets in Chennai’s Zam Bazaar",
+   "source": "The Hindu",
+   "published": "2026-12-19T11:02:04+00:00"
   }
  ]
 }
