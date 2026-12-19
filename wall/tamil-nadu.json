@@ -1,24 +1,18 @@
 {
- "updated": "2026-12-19T04:26:35+00:00",
+ "updated": "2026-12-19T10:15:30+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
    "lane": "Tamil Nadu",
-   "title": "67 per cent librarian posts in Tamil Nadu govt colleges vacant",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T01:19:36+00:00"
+   "title": "Non-service resident doctors in Tamil Nadu demand higher stipends",
+   "source": "The Hindu",
+   "published": "2026-12-19T06:33:29+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Row Over TVK Flag Colours On Government School Building In Tamil Nadu",
-   "source": "NDTV",
-   "published": "2026-12-18T18:35:35+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu: Prime accused in Rs 18.50 lakh cyber fraud case arrested in Krishnagiri",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:25:06+00:00"
+   "title": "Finance secretary MA Siddique to be next chief secretary of Tamil Nadu",
+   "source": "DT Next",
+   "published": "2026-12-19T08:03:23+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -28,33 +22,45 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu: Online bids must for all projects above Rs 10 lakh",
+   "title": "67 per cent librarian posts in Tamil Nadu govt colleges vacant",
    "source": "The New Indian Express",
-   "published": "2026-12-19T01:54:52+00:00"
+   "published": "2026-12-19T01:19:36+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "An Indian-origin chef travelled through 25 towns in Tamil Nadu to document over 1,000 recipes and cooking",
-   "source": "The Times of India",
-   "published": "2026-12-19T02:31:00+00:00"
+   "title": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
+   "source": "The Indian Express",
+   "published": "2026-12-19T08:46:50+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu: Prime accused in Rs 18.50 lakh cyber fraud case arrested in Krishnagiri",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:25:06+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Row Over TVK Flag Colours On Government School Building In Tamil Nadu",
+   "source": "NDTV",
+   "published": "2026-12-18T18:35:35+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Sri Lankan MP linked to Easter Sunday bombings accused present at CM Vijay's event: BJP leader",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T09:12:47+00:00"
   },
   {
    "lane": "Politics",
    "title": "AIADMK will rely on its traditional strength in Perundurai, Ambasamudram to meet adversaries’ challenge",
    "source": "The Hindu",
-   "published": "2026-12-18T23:31:00+00:00"
+   "published": "2026-12-19T04:33:51+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Stalin seeks special Assembly session over delta crop loss",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:13:35+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "New SUVs, but old schemes: Is Vijay government all about spectacle?",
-   "source": "India Today",
-   "published": "2026-12-19T01:00:00+00:00"
+   "title": "Deepam to ballot: Sangh outfits make their presence felt in TN as BJP tries to turn visibility into votes",
+   "source": "ThePrint",
+   "published": "2026-12-19T07:19:37+00:00"
   },
   {
    "lane": "Politics",
@@ -76,9 +82,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "CBFC chairman engages with stakeholders in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-18T19:50:48+00:00"
+   "title": "Corporation to spread SMILE, aims to make Chennai begging-free",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T03:09:46+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "GCC to host two-day street music festival across Chennai",
+   "source": "DT Next",
+   "published": "2026-12-19T05:25:15+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,27 +100,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Magic Bus hosts employers meet in Chennai, brings together 178 companies",
-   "source": "The Hindu",
-   "published": "2026-12-18T18:47:34+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Corporation to spread SMILE, aims to make Chennai begging-free",
-   "source": "The New Indian Express",
-   "published": "2026-12-19T02:08:03+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Check out petrol and diesel prices in Chennai on December 19, 2026",
+   "title": "Chennai gold price rises by Rs 80 per sovereign on December 19, 2026; check today's gold, silver rate",
    "source": "DT Next",
-   "published": "2026-12-19T02:36:20+00:00"
+   "published": "2026-12-19T04:28:05+00:00"
   },
   {
-   "lane": "Tamils worldwide",
-   "title": "Video | DMK Urges Centre To Seek Release Of Indian Fishermen From Sri Lankan Custody",
-   "source": "NDTV",
-   "published": "2026-12-16T06:15:25+00:00"
+   "lane": "Chennai",
+   "title": "After mass fish deaths, fresh pollution scare grips Chennai's Ennore as Kosasthalaiyar turns dark blue; f",
+   "source": "The Times of India",
+   "published": "2026-12-19T08:15:00+00:00"
   }
  ]
 }
