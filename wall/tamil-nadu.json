@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-18T23:49:59+00:00",
+ "updated": "2026-12-19T04:26:35+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "67 per cent librarian posts in Tamil Nadu govt colleges vacant",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T01:19:36+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Row Over TVK Flag Colours On Government School Building In Tamil Nadu",
@@ -10,33 +16,27 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Madras HC warns of President’s Rule in Tamil Nadu over failure to implement court order",
-   "source": "The News Minute",
-   "published": "2026-12-18T04:54:51+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu MLA's New SUV Meets With Accident. DMK Renews Attacks On Car Scheme",
-   "source": "NDTV",
-   "published": "2026-12-18T17:57:43+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Vijay Hazare Trophy: Tamil Nadu look to consolidate against MP",
+   "title": "Tamil Nadu: Prime accused in Rs 18.50 lakh cyber fraud case arrested in Krishnagiri",
    "source": "The New Indian Express",
-   "published": "2026-12-18T15:57:07+00:00"
+   "published": "2026-12-19T02:25:06+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Retired College Teachers Association conference in Madurai",
-   "source": "The Hindu",
-   "published": "2026-12-18T17:32:24+00:00"
+   "title": "Tamil Nadu | CBI books ASI officials for Rs 80 lakh graft in garden upkeep at Thanjai, Mallai",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:19:32+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Why voters see red",
+   "title": "Tamil Nadu: Online bids must for all projects above Rs 10 lakh",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T01:54:52+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "An Indian-origin chef travelled through 25 towns in Tamil Nadu to document over 1,000 recipes and cooking",
    "source": "The Times of India",
-   "published": "2026-12-18T23:30:00+00:00"
+   "published": "2026-12-19T02:31:00+00:00"
   },
   {
    "lane": "Politics",
@@ -46,21 +46,33 @@
   },
   {
    "lane": "Politics",
+   "title": "Stalin seeks special Assembly session over delta crop loss",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:13:35+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "New SUVs, but old schemes: Is Vijay government all about spectacle?",
+   "source": "India Today",
+   "published": "2026-12-19T01:00:00+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "The curious case of Vijay’s red Scorpios",
+   "source": "The Indian Express",
+   "published": "2026-12-18T13:09:24+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "Stalin writes to Tamil Nadu CM Vijay seeking special assembly session to discuss delta drought, farmers’",
    "source": "The Times of India",
    "published": "2026-12-18T18:33:00+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Tamil Nadu CM Vijay picks red over white for MLAs’ SUVs; car-owning legislators too line up for keys",
-   "source": "Deccan Herald",
-   "published": "2026-12-18T16:32:34+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Madras HC seeks replies on DMK's plea against abandoning Parandur airport project",
+   "lane": "Chennai",
+   "title": "Three key stretches in Chennai to turn ideal model roads",
    "source": "The New Indian Express",
-   "published": "2026-12-18T08:48:23+00:00"
+   "published": "2026-12-19T02:05:54+00:00"
   },
   {
    "lane": "Chennai",
@@ -70,33 +82,27 @@
   },
   {
    "lane": "Chennai",
+   "title": "Co-op staff hold protest in Chennai over dy registrar’s death",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:30:46+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "Magic Bus hosts employers meet in Chennai, brings together 178 companies",
    "source": "The Hindu",
    "published": "2026-12-18T18:47:34+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Former Chennai Police Commissioner Arun seeks FIR copy in case against him over Veeramani POCSO case",
-   "source": "The Hindu",
-   "published": "2026-12-18T18:55:03+00:00"
+   "title": "Corporation to spread SMILE, aims to make Chennai begging-free",
+   "source": "The New Indian Express",
+   "published": "2026-12-19T02:08:03+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Visa applicants allege autorickshaw drivers, locker operators target visitors near U.S. Consulate in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-18T23:30:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Goa police complaints authority delegation visits CBCID headquarters in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-18T19:48:11+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Work on Arakkonam-Kancheepuram stretch of Bengaluru-Chennai Expressway to resume soon",
-   "source": "The Hindu",
-   "published": "2026-12-18T13:41:53+00:00"
+   "title": "Check out petrol and diesel prices in Chennai on December 19, 2026",
+   "source": "DT Next",
+   "published": "2026-12-19T02:36:20+00:00"
   },
   {
    "lane": "Tamils worldwide",
