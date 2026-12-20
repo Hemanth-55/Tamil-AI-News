@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-20T14:10:16+00:00",
+ "updated": "2026-12-20T17:20:42+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
    "lane": "Tamil Nadu",
+   "title": "Annamalai faces an uphill battle in Tamil Nadu’s changing political landscape",
+   "source": "The Hindu",
+   "published": "2026-12-20T14:18:19+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
    "title": "'What's Your Problem With It?' Tamil Nadu Minister S Keerthana Slams Trolling Over Her Airport Attire",
    "source": "NDTV",
-   "published": "2026-12-20T12:09:23+00:00"
+   "published": "2026-12-20T12:09:00+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -16,27 +22,21 @@
   },
   {
    "lane": "Tamil Nadu",
+   "title": "Tamil Nadu will not allow Karnataka to build dam at Mekedatu: Minister",
+   "source": "The Hindu",
+   "published": "2026-12-20T15:19:07+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
    "title": "Very bad character: AIADMK leader slams Tamil Nadu minister Keerthana's dressing choice, sparks row",
    "source": "India Today",
    "published": "2026-12-20T09:44:00+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu MLA’s brand-new SUV has a rocky first ride, and political Jenga in Telangana",
-   "source": "ThePrint",
-   "published": "2026-12-20T02:30:51+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu minister vows to expedite Hosur airport; farmers warn against land acquisition",
-   "source": "Deccan Herald",
-   "published": "2026-12-20T03:03:50+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Finance secretary MA Siddique to be next chief secretary of Tamil Nadu",
-   "source": "DT Next",
-   "published": "2026-12-20T08:59:58+00:00"
+   "lane": "Politics",
+   "title": "He called me uncle, I call him Bro Vijay: MK Stalin returns Tamil Nadu CM's jibe",
+   "source": "India Today",
+   "published": "2026-12-20T16:09:38+00:00"
   },
   {
    "lane": "Politics",
@@ -45,22 +45,16 @@
    "published": "2026-12-20T12:00:41+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "The curious case of Vijay’s red Scorpios",
-   "source": "The Indian Express",
-   "published": "2026-12-19T23:09:00+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "TVK govt. slammed for ‘indifference’ to Cauvery farmers’ misery",
+   "lane": "Chennai",
+   "title": "Man arrested in Chennai for alleged Sabarimala virtual queue booking fraud",
    "source": "The Hindu",
-   "published": "2026-12-20T10:58:02+00:00"
+   "published": "2026-12-20T14:24:33+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
-   "source": "The Hindu",
-   "published": "2026-12-20T13:41:32+00:00"
+   "title": "Chennai Corporation launches third-party social audit of 55 homeless shelters",
+   "source": "DT Next",
+   "published": "2026-12-20T14:23:43+00:00"
   },
   {
    "lane": "Chennai",
@@ -82,9 +76,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "234 families facing eviction in Chennai to get new flats",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T02:42:58+00:00"
+   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
+   "source": "The Hindu",
+   "published": "2026-12-20T13:41:32+00:00"
   }
  ]
 }
