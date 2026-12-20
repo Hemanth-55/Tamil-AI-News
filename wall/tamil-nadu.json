@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:20:42+00:00",
+ "updated": "2026-12-20T22:11:29+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
@@ -28,21 +28,33 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Very bad character: AIADMK leader slams Tamil Nadu minister Keerthana's dressing choice, sparks row",
-   "source": "India Today",
-   "published": "2026-12-20T09:44:00+00:00"
-  },
-  {
-   "lane": "Politics",
    "title": "He called me uncle, I call him Bro Vijay: MK Stalin returns Tamil Nadu CM's jibe",
    "source": "India Today",
    "published": "2026-12-20T16:09:38+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Not by birth, not by sorrow either: Rahul Gandhi and the question of belonging",
+   "source": "Deccan Herald",
+   "published": "2026-12-20T20:00:13+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "AIADMK leader criticises Tamil Nadu minister Keerthana’s ‘jeans, shirt’, triggers backlash",
+   "source": "The Indian Express",
+   "published": "2026-12-20T17:40:07+00:00"
   },
   {
    "lane": "Politics",
    "title": "'She has bad character': AIADMK leader Sellur K Raju faces backlash over remarks on Tamil Nadu minister Keerthana's attire",
    "source": "Deccan Herald",
    "published": "2026-12-20T12:00:41+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
+   "source": "The Hindu",
+   "published": "2026-12-20T13:41:32+00:00"
   },
   {
    "lane": "Chennai",
@@ -58,6 +70,12 @@
   },
   {
    "lane": "Chennai",
+   "title": "Street musicians take centre stage at GCC’s ‘Awesome Weekend’",
+   "source": "The Hindu",
+   "published": "2026-12-20T18:15:44+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "Sri Lankan MP MLAM Hizbullah attended event in Chennai on his own, says former MLA Abubacker",
    "source": "Deccan Herald",
    "published": "2026-12-20T09:09:02+00:00"
@@ -67,18 +85,6 @@
    "title": "Actor Dhanush's welfare movement rolls out free Class 12 coaching in Chennai",
    "source": "The Economic Times",
    "published": "2026-12-20T10:34:52+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "CM Vijay inspects 1.9-km TBM breakthrough of Chennai metro phase-2",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T02:45:30+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
-   "source": "The Hindu",
-   "published": "2026-12-20T13:41:32+00:00"
   }
  ]
 }
