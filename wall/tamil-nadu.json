@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-19T22:51:49+00:00",
+ "updated": "2026-12-20T07:44:51+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
    "lane": "Tamil Nadu",
-   "title": "IITian, former personal secy to Chidambaram, now Tamil Nadu’s next Chief Secy—who is MA Siddique",
+   "title": "Tamil Nadu MLA’s brand-new SUV has a rocky first ride, and political Jenga in Telangana",
    "source": "ThePrint",
-   "published": "2026-12-19T11:35:01+00:00"
+   "published": "2026-12-20T02:30:51+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu minister vows to expedite Hosur airport; farmers warn against land acquisition",
+   "source": "Deccan Herald",
+   "published": "2026-12-20T03:03:50+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -16,57 +22,45 @@
   },
   {
    "lane": "Tamil Nadu",
+   "title": "‘Key roles in Tamil Nadu & centre earned MA Siddique top post’",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T02:54:05+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
+   "source": "India Today",
+   "published": "2026-12-20T02:47:58+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "'New Name, Flag': K Annamalai's 'We The Leaders' Movement To Become Political Party",
+   "source": "NDTV",
+   "published": "2026-12-20T05:55:59+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "The curious case of Vijay’s red Scorpios",
+   "source": "The Indian Express",
+   "published": "2026-12-19T23:09:00+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
    "source": "NDTV",
    "published": "2026-12-19T18:05:19+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu’s hero Andre delighted with fulfilling his role",
-   "source": "The Hindu",
-   "published": "2026-12-19T15:17:41+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Shocker: 4, Including Minor, Sexually Assault Woman In Tirunelveli",
-   "source": "NDTV",
-   "published": "2026-12-19T18:06:28+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Non-service resident doctors in Tamil Nadu demand higher stipends",
-   "source": "The Hindu",
-   "published": "2026-12-19T06:33:29+00:00"
-  },
-  {
    "lane": "Politics",
-   "title": "Tamil Nadu BJP questions presence of controversial Sri Lankan MP at IUML event attended by CM",
-   "source": "Deccan Herald",
-   "published": "2026-12-19T14:17:36+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "BJP grills Vijay over front-row seat for Sri Lankan MP linked to 2019 Easter bombings",
-   "source": "India Today",
-   "published": "2026-12-19T10:51:29+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "A state in trouble, a CM under scrutiny and an opposition in disarray",
+   "title": "Street sign in Pappaiah’s honour taken down in hours",
    "source": "The New Indian Express",
-   "published": "2026-12-19T11:22:27+00:00"
+   "published": "2026-12-20T03:30:19+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "K Annamalai to turn We The Leaders movement into political party after Pongal, says Tamil Nadu polls could",
-   "source": "The Economic Times",
-   "published": "2026-12-19T15:54:31+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Deity look, political storm—Keerthana’s temple visit sparks row, journalists allege assault by her aides",
-   "source": "ThePrint",
-   "published": "2026-12-19T13:47:44+00:00"
+   "lane": "Chennai",
+   "title": "234 families facing eviction in Chennai to get new flats",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T02:42:58+00:00"
   },
   {
    "lane": "Chennai",
@@ -76,33 +70,27 @@
   },
   {
    "lane": "Chennai",
-   "title": "Chennai records third highest number of road accidents in India",
-   "source": "The Hindu",
-   "published": "2026-12-19T14:21:52+00:00"
+   "title": "Check out petrol and diesel prices in Chennai on December 20, 2026",
+   "source": "DT Next",
+   "published": "2026-12-20T02:59:33+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Wire fencing, pathways planned around Cooum by Chennai Corporation",
-   "source": "The Hindu",
-   "published": "2026-12-19T17:34:27+00:00"
+   "title": "CM Vijay inspects 1.9-km TBM breakthrough of Chennai metro phase-2",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T02:45:30+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "National ranking table tennis tournament returns to Chennai after 12 years",
-   "source": "The Hindu",
-   "published": "2026-12-19T15:10:01+00:00"
+   "title": "Poor upkeep withers vertical gardens along Chennai's GST Road",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T01:57:11+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-19T18:13:43+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Drying waterbodies prompt call for desilting across Chennai region",
-   "source": "The Hindu",
-   "published": "2026-12-19T12:58:08+00:00"
+   "title": "Migrant worker dies after getting caught in aluminium casting machine in Chennai",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T04:06:06+00:00"
   }
  ]
 }
