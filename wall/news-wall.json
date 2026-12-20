@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:44:49+00:00",
+ "updated": "2026-12-20T14:10:14+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,87 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Cricket match squads | CSG vs NRK, 3rd Match, Tamil Nadu Premier League 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHM2N185RjdnV0VYYVNCbE84QVJTNG5IY3NYdmhTUjhGV01MYUE4czhRVU1ld3pQVmpUOTU0REFJYWFPNjZlUm81UmE2aktzREdFWUxoVVV1S3otZFdxdnFFNTRTRUk3WmxDdHRSWWpHdHJFQ1d1UDhWQjRSZGRmVGJiTjhBZGhTSWJWM2FSNGEwa0h5bVNVU0NneDlKVGItX1hET0g5OA?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Cricbuzz",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Tamil Nadu to Develop 50-Acre Motor Sports City: Initial Work Begins, PWD Invites Consultancy Tender",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOGs0NldxdWREWWdsUGJLTVg1elhaWnIyM1d2Tk43c0hCWm1ZMV91azY2Z0pabzRXMWNiZHRDMXVLUVpsUlpIaW83blRsQ2M5WWFXU2xzSFpSd2RReTItSnZkaFJtZm9BWlJYQVlYcDZGMHM?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnc5eDRvWTRIUV9qclpydmlvYVQxRGE5NFNXZmMzbWhlYWlYTWJfYUxURWMzUU5VSXlMeFdlcWt5SFZCalFVVVZSbEI1NzNCellJWjNORjhQUmxfMVRjX3Zxbk9FMGRLNTlSd2gwWmNUa2FLZUEtMTJYZDVvc1VVaFJQRWNYdzNScDhHSF9tYkxtTXJoU3FOYmlGcXdZdw?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "ESPN",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary-cap circumvention - The Athletic",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "The New York Times",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The NBA risks losing best part of sports, and a lot more, if it doubles down on AI · The New York Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmViN2ozLVhTQjg2MFJnMWwxRDdLUnl2ZzZxQklkQmpVSWRfb3FCZFNEdThramdFYk9Hekl0ci1XdHBVTkVZcHdoanBUXy1HTk9DdDNEeW5nRDlscGZ0QzFoT3NXZmJxdmF5SExXSlo0SklENHVnaWlNYlNoX0FWdzVuRTBIcERmVjN5S3BTcnROWFBoVXc?oc=5",
+   "lane": "AI in sport",
+   "tag": "AI in sport",
+   "source": "",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Quoting Maciej Cegłowski — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B — trending image text to text on Hugging Face (10,844 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF — trending image text to text on Hugging Face (4,434 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-20"
+  },
   {
    "title": "Google launches Gemini Helium AI model that can cut coding costs",
    "summary": "",
@@ -286,87 +367,6 @@
    "lane": "AI",
    "tag": "OpenAI",
    "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxjQWNDazBJSEhvVVRXbTBueHM2WVV5b2M4V0lubzcxTUFJc010b0VMbTZ4c0tpQTFHNWctd2NwRWxaQm9SejhZTl9MZlgwV0dkYWxuZndMb2M4Vzg4MDlPdW9udnpCUEY3dmJ0VVRKTUNFeUVGTC13OV8xVXM5dnc4RS1seDjSAYwBQVVfeXFMTXdNNDU5MTJLTWZYX19RTGMxek5RVmlKM1JJQUlWQWtnc2I2NXdlVVE2SE9DMnZlRDJ5QXludkhiaUQxR0xVOWw5dzJCQTBOSzVkcFJKQ19aVlBxMEluRjRvREktUXdMdHlnOXM0cXlXUktOUmtwYzhaTHh5N3c1ZGo2d005bjktR2VHZE4?oc=5",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "24.4 lakh Tamil Nadu school students to get free sports uniforms",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMGxmdkxxdmVkbGxpMmJMQm44TWtuUzRjWFNBSFJJbTBMYUNTcTQwTWRrV3FFRHF4UDV5TU5LMEs2WTl6VWRLcDNtTHFkUWs3MUp4MTVaRk1KSGw1R3hibmtES1pobFNDaGxSeDJ2NWd6cWI3VldQTzdVd1k0Rmp5VVI4TFFYRy1IdUJVOE5VWFFmMi0xbGtLZFRveXZWQ20wejZLQlRlLTg0RU10NC1sU1F2MDV1VDdJVjZmc1FiZkVOUDYwbVBlNGR1M09IM3hOT0xOU0xn0gHbAUFVX3lxTFBrWXpyT2NGU2MwTUpyQTkwcTNhNW5lVXIwVVVMcmxaQlliODhaS2ZmMGNaS3B6VUpDbjdnalJVYjJJVU8yVjZ3Ukt5NFdpOWE5SmdzZUZRVDlVQS1FYmlXbEp1SWRiR205b3hNcFZCSWpZYWhyQ1BCSmNDRENHUjdXZmN3WW1Zb2F3azh4d2tDY0l5NTlHZEMwNk9CUlh1VkUxek1CSDJ6Q2xsU1lsSVZ4VlJCS2NULVlpZVZDNF9GVk91dXRUcFdrNHlSb041OTZkRUYtSTdoNTRkUQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The Times of India",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Who is Shahrukh Khan? Meet the Tamil Nadu cricketer who went from IPL ball boy to RCB player",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUkJPTW5pUDhuR05SUHk3ZXh0NFljeF9oZ1lKYnJGZ05mSHpYZW9mRHVFM1ZoNmZzM01IZWxjTmNSRUlWbmRnYllMcXZnR3pjczMyV2NJVFptS215NVNyQVhjOV9fempCOFI4VnpIUTh5Qk01ZW1QdHk2c0R6dlYwZnppalRIWDU4TXlRZjRseUVjOUFBc3ZrTjBIbVpVeWJYczJKRk1xb0NGUWtCRkl2WWtKOWpDYnJ6b01mdWU1em5Pcjk4a2ZzUnlvQ3hmaVBHTEotM2hLalpiUXJRN2xRajYtZDF4SnUwd3BHcndxVE8xV0RRUHZSdjR30gH_AUFVX3lxTE5kVml6VXk4cTRhUGNCcldVOGQ2U2dKYnhCdzg5bEhjRDhoLWtLN3lIT25CVVB3cXVTbW15WkFYZHlfMkx6bk9fRy1mZDVsdk0tWEVveEZqeG02MEN1UndmSUZjUE9xcXdiUDA1dWlNZXBweHl2VnRRZks1bDA1YWw0ZHBNdTljX0RJRFMxRlhUYmRWNmZmUmc2TGFtOHQ1X3Ezdzc1LVFOa0ZaazYtd2lSUzJMajd1UzVnbUViWkdWUFNRd2wwcW9hWXY0ejZNamszOFZKU083M0YzMDgzMFpzUTduT3gteXUtWGtYRHNZRm1qaDYtQWo4ei04UzZrOA?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Livemint",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "NBA Insider Drops Trade Bombshell on $5.9B Franchise’s Interest in Jamal Murray",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTEVEYWptdHNSSmdQc2JNOWFyR01rUjlmajZBTU1fc2szeDdkdUExcVctZ0tNb21YbXFiV1VSaUI4UVdzbUJlMkV4a0EwUjZGSGZMbUtjMU9nSE5JMGJ6ajQyWWJJTEpoMUxfOWJMRjFkTFBrWWJxaGFURE0yN1ludjNMdVZWOG0zYldIRXdLZw?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "Yahoo Sports",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDlxSndZRFk5VThwX2E1VlRBUGNzMkdVZ0dQejdjdzRKUDJQM2t3VzN0S3JfMS1RVDNSZkkzQm5LTTZlSldJNGZHY0thSGhyemdrM0dEaHdhU2RhQW8tYkFpQlZxU05GeWtMaElDLTU4RVRLSTkwRXhEWnEyeElDal9EY2hmcnNIQnJMd3lWelB1TzJFQW1DdklB?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The Guardian",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "IPL 2027 Auction Full Results: All Teams' Squads, Complete Sold And Unsold Players List, Biggest Buys And…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNREtpRzdzdTU2Wl9BT0liTGRVcUJ4dXRycVZGWlVFR3cweUwtZnpmNFNhNDNqd2RWZVUtNUVkNS1WTUtwWC1JVzZGdHZJcGtfZzJWN2ZFTEJQVU55a3VUR3pFMHNaRDUtUjlmNTBTbmoyTDJfbWhTYU1oTE9kaGhkdk1kazF4ZEVhYVgyeVlpWQ?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "The IPL Auction saw bidding wars and big-money buys. But is a noisy neighbour posing a threat?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmdNd0RiZUt5Z1ZuRXp6UEtQUkJKdVN3TUtGNXIyVEl2Y0kwZFZTX1A3Q2s5cWRGWlVLT1Y0N1ZQOTFobVZQLVNxRUtGckJZaEFOeE1SR1EtMXdvWGVBdTMtOE10c0Z4ejNEODVCc256aEM5SEZhbmxsRUQ0akF1cmZHbHlhTkVHNHdlZ0dBZlF0ckVqcTg2czJVZzZ3ZEt3?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "The New York Times",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Goodbye to one of the Premier League’s most iconic stadiums? Plus: Witchcraft claims in Turkey",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEtwVXBuUHcyeWdrMnU1QTJzbjJRTE5pdGYtWFMya0k3aXVQWlpmNnBxV0JjRWxWem9ud3ZLYkZDa2RQYVl6cXZTWFZzVGpNbkROTXF6RXpId1luNTJVNUxZNWh0a2Q0VzNueUdqeW42N0RRbHRSSFR3WXpuYlRWbW1aRHBUdXpCZy1pVkNKcGRmNUdORWhmVzF2T2NUUQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "The New York Times",
    "date": "2026-12-17"
   }
  ]

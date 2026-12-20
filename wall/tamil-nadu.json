@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-20T07:44:51+00:00",
+ "updated": "2026-12-20T14:10:16+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "'What's Your Problem With It?' Tamil Nadu Minister S Keerthana Slams Trolling Over Her Airport Attire",
+   "source": "NDTV",
+   "published": "2026-12-20T12:09:23+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu won't allow a single brick for Mekedatu, says minister Anand",
+   "source": "The New Indian Express",
+   "published": "2026-12-20T12:35:33+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Very bad character: AIADMK leader slams Tamil Nadu minister Keerthana's dressing choice, sparks row",
+   "source": "India Today",
+   "published": "2026-12-20T09:44:00+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu MLA’s brand-new SUV has a rocky first ride, and political Jenga in Telangana",
@@ -16,27 +34,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "M.A. Siddique to be Tamil Nadu’s next Chief Secretary",
-   "source": "The Hindu",
-   "published": "2026-12-19T10:56:50+00:00"
+   "title": "Finance secretary MA Siddique to be next chief secretary of Tamil Nadu",
+   "source": "DT Next",
+   "published": "2026-12-20T08:59:58+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "‘Key roles in Tamil Nadu & centre earned MA Siddique top post’",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T02:54:05+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
-   "source": "India Today",
-   "published": "2026-12-20T02:47:58+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "'New Name, Flag': K Annamalai's 'We The Leaders' Movement To Become Political Party",
-   "source": "NDTV",
-   "published": "2026-12-20T05:55:59+00:00"
+   "lane": "Politics",
+   "title": "'She has bad character': AIADMK leader Sellur K Raju faces backlash over remarks on Tamil Nadu minister Keerthana's attire",
+   "source": "Deccan Herald",
+   "published": "2026-12-20T12:00:41+00:00"
   },
   {
    "lane": "Politics",
@@ -46,33 +52,27 @@
   },
   {
    "lane": "Politics",
-   "title": "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
-   "source": "NDTV",
-   "published": "2026-12-19T18:05:19+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Street sign in Pappaiah’s honour taken down in hours",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T03:30:19+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "234 families facing eviction in Chennai to get new flats",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T02:42:58+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "TMC(M) seeks Supreme Court Bench in Chennai",
+   "title": "TVK govt. slammed for ‘indifference’ to Cauvery farmers’ misery",
    "source": "The Hindu",
-   "published": "2026-12-19T18:45:05+00:00"
+   "published": "2026-12-20T10:58:02+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Check out petrol and diesel prices in Chennai on December 20, 2026",
-   "source": "DT Next",
-   "published": "2026-12-20T02:59:33+00:00"
+   "title": "Highway roads on Chennai’s outskirts need lighting, say residents",
+   "source": "The Hindu",
+   "published": "2026-12-20T13:41:32+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Sri Lankan MP MLAM Hizbullah attended event in Chennai on his own, says former MLA Abubacker",
+   "source": "Deccan Herald",
+   "published": "2026-12-20T09:09:02+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Actor Dhanush's welfare movement rolls out free Class 12 coaching in Chennai",
+   "source": "The Economic Times",
+   "published": "2026-12-20T10:34:52+00:00"
   },
   {
    "lane": "Chennai",
@@ -82,15 +82,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "Poor upkeep withers vertical gardens along Chennai's GST Road",
+   "title": "234 families facing eviction in Chennai to get new flats",
    "source": "The New Indian Express",
-   "published": "2026-12-20T01:57:11+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Migrant worker dies after getting caught in aluminium casting machine in Chennai",
-   "source": "The New Indian Express",
-   "published": "2026-12-20T04:06:06+00:00"
+   "published": "2026-12-20T02:42:58+00:00"
   }
  ]
 }
