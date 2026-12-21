@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:47:37+00:00",
+ "updated": "2026-12-21T17:41:25+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously…",
+   "url": "https://openai.com/index/voyager",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language…",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Cricket match squads | DGD vs TRI, 22nd Match, Tamil Nadu Premier League 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDZ3OGMtSy1LMW5Ldm8xRUtzbXA2NWZNRERKR3ZuOTBfQzc3ZXNFQ1E4UHAxYURIZXlsTUNJbnFWMk1zWk9hMnBTdWtkNGpjMUdZWlh5b05wUGl5OUhPVkFrTkVUalpTeDhoVi02OENzTzRBRnV3NW9vcXdFSmZfTVNiU0NMa1JDQmRZaU05VjNBMzliZVNyYWRZRzRuNFp4Yi1DZ1RGcTc?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Cricbuzz",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "CM Vijay Announces Olympic City and Motor Sports City in Chennai",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qdEhUVFFrQWw3RmJ2TURWVHN1TGcwMWp2aWkyUWotYUVaN0dXeC1TYTY3eFIyVy1kaGZsVUwwODBTWjBpVE1NLTRDa24zWDRrY3ZSZm95N2l4bzY4VTlpcGplN2RnVTJ2aWV2azU2YzlHQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "NFL Week 16 early odds: Bills favored over Broncos in Christmas showdown, betting lines for every game",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXRXUER2eGlhVnJEU0RhNEE5LUo5aV9BSVJQQTRHWF9xMjJFdmlhMVBYZlBrcnhzTHNKRy14OHo0UklnazUxcFpHdzZPQnpQSU93WDFCU0pra1FjMDdaV2luQ3EzQmEtNmFoQkpPdDRZTE1uNTZjNTRMRkRjWjRZdVZSVlZxYkRGRTNvR0pWWQ?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "CBS Sports",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaXctV3pPUjR5cTBwNGRGMkZfQ1A3bkItM0Nnd2Rkd0tZSzVtOWhVcmZ4MDZfbzFGN28yalYtVnFGLS1HUUhRYTZWUDZNRlhvYWRLdUZtaW1fMGU4LWZwTmZZSWVTTDE3TjJsMjBWM1h2RGYxWkZHQmZlQ0hUU2c?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "WSJ",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "IPL 2027 jerseys revealed: Full list of team kits for all 10 Indian Premier League franchises",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbW1rMHg2N0lJU0FwTlF4czhseXVyZnA2V2Z1TUsyVkczX2JXMll1UTlPOXJTOXVEQlhTRVZZWVR1c3RRcno3UUJHRlp6azJwTDUzYkhBbDA1dDJKeUxqbUl2RTRBUVdrY2pCWEtUMVJ4UnpVV0xuZDlDdjdiSHNSbDJ4bnlpZWhJTEFheThuY00?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Double of Pathirana's IPL salary, dwarfs Mitch Marsh! Travis Head offered the biggest deal in franchise…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzJQN1BNdi1NQVpkcUZOQ3lsV2FQVlVfMHktXy1UZmJJOW1Bc0pmalpqbnBCYWFNREUtQVY3WnR4OWo5WlZmbjF1UzY2Vm9iMzZnUUVNUmpmT3VWUWtYLUdMSFh6RjZtZElPeTJBbzhNZko2TzA1YmcwN1l4cGRxSVFUcTFoMW9oQy1CVHJyOUFpWXVlQXdF?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Champions League under the tree: Give BVB v AEK Athens tickets!",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnNCelRKdTdzcXhLTTB3ZDF4SjVUV3lRcFZBcDlaNUpzZjZJSW85NG1OTGUzTm9sNldMTUF6RlJJeVJXdTR4Tjc4ODhCa3loTG9YdXRxaGgxdWxELXJ0cHJyUnd2Y19pVFlzTnNXNnFtRUs2SE1MY0VrRl90dVFXNUVVRFJxMGdqT2EtX2ZWMWo?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B — trending text generation on Hugging Face (657 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "apple/FLiTo — trending image to 3d on Hugging Face (697 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-21"
+  },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
@@ -242,132 +368,6 @@
    "tag": "Amazon",
    "source": "",
    "date": "2026-12-18"
-  },
-  {
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national…",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "lane": "AI",
-   "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Walkway plan in playgrounds across Chennai raises eyebrows",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDIxNk00X0tIMkIzQzJzTlRBQ2dwVTh2V2I1aENmSVc3NFVSOE8tWjdwRVRPSEZEX19aRjNhcVAtWkFuanFRcXgyVHdCYjZ4aG9uZTNJamphV2tSX2FNSWFkM0h5X1lUODkxMmtJQ0FDNTFvanhFV0s2ZHlZWTRrZ2xOc1ZvSkcyckxyUXY3NDE2eEs4Mm5XeU94NEg0bHNkeGJfOGYwV3dIbHlXdUR3ZjhVOENWUTVOVVHSAccBQVVfeXFMTkI2NU81NE5yQ3k4VEs3dzVzWGtOOEk5dnBmSVktNERETFExdGNiX3hCUFlrak1xTHJaNVJoSjU3QllNcmt1cU9NTjRzZ3FuQTRHR0R6WlV5M3JxbW9OZ1dLUlprWnYzdVlfTnhZVThuZ3V3UU5LQ0t3aFVwb19EZkxmNS1INWR4ME54ZFA0SEdhTkxSTE1jZnpRbmpOcVlmNlRsck9iZHl1dWltYVkxcE9WUlhjSnVOU0dtV0w4LXVTNFJSQkQzRQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The New Indian Express",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Telangana women’s basketball team, boxer Shreyans strike gold at Khelo India Youth Games",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNjljVlJWZ3pGbGdzVE00U09xTGJQeXBGcy02YlBUaEhuaGhua1daZ2k4M0Z6VXZkOHhwaklaRUt0X2p0ZFZMSF9XNXlreUhDb28zNFp6bkVtVXBXMXZGNmdMOGZYVnFXN1pieG9lZXZIT2E3dHRTUkZ1ZFVhUTlPT1NDUlJtVjVfMnBlNmI1R3M3Z0x1QkFPUXZLOVFqZ0t5RUJzMElMOVB1X2xUNWJYRGRaVEQ0eVFtRmJZSEdnODBJMGhrbVk1bFZFTEoyV2FObnpxd3ZMTWtIZk9tNklKaS130gHvAUFVX3lxTE9IWXJOTEY1QXZFRmNCZDVKR3pFdHlrYkg2ZDk4WGtEbUpVM1o2Qk1UYWdCME81SGlkRC1RZkVJMU84NEVJZWE0ZUV3SXZ6dEFiSlRWZ0lVS2lDS2ZidGgtSDJxUEsydU1LZ1d6S2dWRzJjT0RiWjdYbldvM1hzekRGQmEtWjFtWk1YQ1Q1QjBaX1dhTzJXLVRSZWJPM0JVbjZjWjBoWHZXdW9wU0ctR0lXV0FvTkEzN00zUGJWZ2JtQmplTTFEaWVyZXNCaTYyX1hwYmdVSjQ4d1VGTmtpVGRIUzh6aklEdVBZdTNrTWJZ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The New Indian Express",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHNxLUNoaEFXVkN0N2cydFZicDRvdGJZV2Q5M0xIQzRwR0NTMldzMkdNVW1GVGJJaktWb2MzODRvSTNudnFIR1FDY1NyZTJicTI2Yk04T3BYLW5rYkpzbDNqcVplVzk5NDVqZHdrY1ZkV25Fd0JmVWNFUVVkXzdWaDVobmpvMlZ1bE9sb0RNNA?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "ESPN",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "How on earth would a new NHL team in Texas be worth $3.5 billion?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXBzVU4tVGh3cUZfdUY4R2ZueHNHVU1CTlZMRzh6THB6YkR3TXVLTmNYdVlFUmtsNV9EQ1pmRmtqQzhINnBOeVMyVVZfck5rMXNMSzZPTVlZZEhiM3BQaENUa29FS040dFRGUVdTMEZpYlpDSjIxV0dEcG1GanNUMmM2OTktb2d1ZFpyWktkVy0?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmd3ZlA1d3JlSUZXYUFia2RQd0hLVFQ5X1FCblBuVGZNYTFwU284Ynk1OXRON0VNdlZYZDhZcE1hTmx6TU03Tmc4NmY0SHVSRmtqeERUY2ctVmpKZ210bGF2WFpYdFVObm1YdzZrQzBxYW1pRVJXOEctZkhLVlVGVGM3aU9FNVhabDQ3aHVuRm1WMVp2ZFUyVThaSUVoVlFhelpYeUJuY1BOdGNxeUVtV1E2NktsRGhwYVNEdUNlX1prWjY3Tml1RVhiMmFOMk9vZGUyRG5BV0tiZms?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "ESPN",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "IPL dips into collectibles market with multi-year Panini deal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkFObF9PQUxDbEppVllGWjZCTVJLTTRNU0Z1WGd0VVdqaWxDaU9tSmZBYlpPdlNoeEtDTkd0bEtDSDZDTWZyM2t4a1l4dXRKcVY2S2d4bGhuQU80azBMV3lpZTZPVmh1RzcyeWlDLXFZaFMxWTYwbnRtbGVaR2EzdENGN1pPU1pfd0U3Z2VmemZTaXFaSUVz?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Sportcal",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "What do a newly promoted Premier League club’s finances look like?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGNaODNfaG45ckw1bnVnM3VaZXJtNHNfRjRqT0dyQ21KWF9wQTZyaENXZERXLXNrR1F0MU9pZkIzUFJYd0pVWW5TLTFEeWJsQ3Q3c2tCeE83Y2ZsNElWUzBzaU41REhxNlgxaklYNWJQaGo2WGdSOVpFNW5Id1huMnZtR29rNm5aUF9QS2lTQ2laS2t5d0tJ?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "The New York Times",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "llm-openai-via-codex 0.1a1 — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview — trending image text to text on Hugging Face (1,285 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live.",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "Gemini Titanium logo on a metallic blue background",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-17"
   }
  ]
 }
