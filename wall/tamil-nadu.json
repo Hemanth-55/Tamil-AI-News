@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-21T17:41:27+00:00",
+ "updated": "2026-12-21T21:03:19+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Mekedatu row: Stalin cancels event as Tamil Nadu CM Vijay convenes all-party meeting",
+   "source": "The New Indian Express",
+   "published": "2026-12-21T20:02:01+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "3,000-Year-Old Human Skeletons Unearthed In Tamil Nadu, DNA Analysis Underway",
@@ -10,21 +16,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "3,000-year-old human skeletons unearthed in Tamil Nadu: Why it's a big deal",
-   "source": "India Today",
-   "published": "2026-12-21T11:16:46+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Cabinet to meet on Dec 24 amid water crisis, Mekedatu row",
-   "source": "The New Indian Express",
-   "published": "2026-12-21T14:12:08+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996",
-   "source": "The Hindu",
-   "published": "2026-12-21T11:45:12+00:00"
+   "title": "Tamil Nadu govt calls all-party meet on Mekedatu dam row on December 28",
+   "source": "The News Minute",
+   "published": "2026-12-21T14:39:21+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -34,9 +28,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu govt calls all-party meet on Mekedatu dam row on December 28",
-   "source": "The News Minute",
-   "published": "2026-12-21T14:39:21+00:00"
+   "title": "Tamil Nadu has never received its full annual quota of 12 tmc ft. of Krishna water since 1996",
+   "source": "The Hindu",
+   "published": "2026-12-21T11:45:12+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "3,000-year-old human skeletons unearthed in Tamil Nadu: Why it's a big deal",
+   "source": "India Today",
+   "published": "2026-12-21T11:16:46+00:00"
   },
   {
    "lane": "Politics",
@@ -52,27 +52,33 @@
   },
   {
    "lane": "Politics",
+   "title": "‘Vijay’s silence on contentious issues is something new in TN politics’",
+   "source": "The Federal",
+   "published": "2026-12-21T09:21:32+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "Case against AIADMK leader Sellur Raju over remarks on minister Keerthana's attire",
    "source": "India Today",
    "published": "2026-12-21T15:44:40+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "'Cancel Mekedatu survey permission granted to Karnataka': Tamil Nadu CM Vijay writes to PM Modi",
-   "source": "Deccan Herald",
-   "published": "2026-12-21T14:47:26+00:00"
-  },
-  {
    "lane": "Chennai",
-   "title": "Regional Deputy Commissioners inspect development works in Chennai",
+   "title": "Chennai Fine Arts honours veteran musicians at 24th annual festival inauguration",
    "source": "The Hindu",
-   "published": "2026-12-21T17:02:09+00:00"
+   "published": "2026-12-21T18:22:21+00:00"
   },
   {
    "lane": "Chennai",
    "title": "‘Why grant electricity, water?’: Families in Chennai’s Kolathur angry amid evictions",
    "source": "The News Minute",
    "published": "2026-12-21T08:36:51+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Regional Deputy Commissioners inspect development works in Chennai",
+   "source": "The Hindu",
+   "published": "2026-12-21T17:02:09+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,15 +94,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "Tamil Isai Sangam honours music exponents in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-21T16:27:12+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Odisha Police secures custody of Chennai man accused of sending hoax bomb threats to courts",
-   "source": "ThePrint",
-   "published": "2026-12-21T14:49:23+00:00"
+   "title": "Amidst ongoing legal battle, Chennai TT ranking meet set to start",
+   "source": "The New Indian Express",
+   "published": "2026-12-21T18:23:01+00:00"
   },
   {
    "lane": "Tamils worldwide",
