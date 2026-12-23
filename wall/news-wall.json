@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:41:58+00:00",
+ "updated": "2026-12-23T15:37:11+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and…",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Cricket Team",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ySk9NOFBLbWFoOHJlNmRQLUN6VmU2YUhpbXNJZmxHclBValZpS1QzN1VidWVlZm9yM2JnVzA5V3Q5bko3VE9PNnpwd1d5bVp5dlV0aXpybTA5WEFXNEFDRjdyc1hsb0FJQ3I0?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Cricbuzz",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Tamil Nadu to Develop 50-Acre Motor Sports City: Initial Work Begins, PWD Invites Consultancy Tender",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14eXR1aksxa21PWHlfSVNmTDh2VUpJbkxJNFVyUU1hT0JSTU9leHlBUTY5NFFGOVpCR2F4aEQtdHdvR2NHQndsbVV3MUxNek81ZktWRElKUnFwdDhCXy1WVVdqbzV5ZHZoaTluaGpEQmpsNW8?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "LiveChennai",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmIzS3JPMTRnSHoybDF6TDYyRUhYczd6eVRSMF9BY25jN0hjNnlCdXNhdzlUdlVZLV80aVZrVWhYNG1OWU1qVkktSEZfbGdyaFlqTzdVMTNLOVhacnlDa00yNU1XY0hDY3hfOUFydlZiY1JEMnRUT3FXZUVVUEl6V1I4QkpWeTYzWkIweGZMVVlQQjYxUXhVdlhWQlZ0V1VfY3YyTEVRZGpEczJ2?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "The Guardian",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "NBA owners unanimously approve Las Vegas expansion team",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "ESPN",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "'We pay fair value': Multan Sultans owner explains why overseas PSL stars earn more than Pakistan players…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVNpOUJjWWlLTHNjc2lVYTdsZXhCRHdScWFCS3N5empxVEVFME1SYmZPRXpuZUM3U3VWRnJzYkFXNk04MTl0NHNSajVSQllwMVJOVTFMbjlUbnlqZUhnZERIMWZjRzZGcl9TNDdjRnR6Zm45NGVOQVNjRUxfbldyS0Z1b0lQcHBYMHB4ZWdvWQ?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Shreyas Iyer Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrRms4QWtMemNXUGpDUjVhb3hyZDNWSDZubklQUEpmN0dmY2RZYVpHM3dlOU9mN0ZmZmpfYVgyTHFyaXg1MndWOU1jUFVzM3pUZmhZcG1tT0tEYXJ5eTlmbGVBZUtjQk5PdVdfZVRHNl9TTGp3MTl1Sg?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Manchester City set to activate £8.4m release clause for La Liga star",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0NIVDBhRTcxNUNCU0xLTU1jY0VFd1dWdlpLN3VHQ08xYkRnWDEwUDU2VS1iX01EeVZlaHF0d2xQdGFlOThkWHV4bTMzRF9ZOFZWdDU4bXIxb1o2M1pxdU9LemtuamJlanB2azAyRnFKM1l1TnZYTHNYYk5rck1NXy0xRGs2V2w0WDRYN1B3Zw?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Quoting Boris Cherny — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF — trending image text to text on Hugging Face (780 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-23"
+  },
   {
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS.",
@@ -242,132 +368,6 @@
    "tag": "India",
    "source": "Yahoo Sports",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Champions League under the tree: Give BVB v AEK Athens tickets!",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQnNCelRKdTdzcXhLTTB3ZDF4SjVUV3lRcFZBcDlaNUpzZjZJSW85NG1OTGUzTm9sNldMTUF6RlJJeVJXdTR4Tjc4ODhCa3loTG9YdXRxaGgxdWxELXJ0cHJyUnd2Y19pVFlzTnNXNnFtRUs2SE1MY0VrRl90dVFXNUVVRFJxMGdqT2EtX2ZWMWo?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B — trending text generation on Hugging Face (657 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "apple/FLiTo — trending image to 3d on Hugging Face (697 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/apple/FLiTo",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Cricket match squads | CSG vs NRK, 3rd Match, Tamil Nadu Premier League 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHM2N185RjdnV0VYYVNCbE84QVJTNG5IY3NYdmhTUjhGV01MYUE4czhRVU1ld3pQVmpUOTU0REFJYWFPNjZlUm81UmE2aktzREdFWUxoVVV1S3otZFdxdnFFNTRTRUk3WmxDdHRSWWpHdHJFQ1d1UDhWQjRSZGRmVGJiTjhBZGhTSWJWM2FSNGEwa0h5bVNVU0NneDlKVGItX1hET0g5OA?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Cricbuzz",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Tamil Nadu to Develop 50-Acre Motor Sports City: Initial Work Begins, PWD Invites Consultancy Tender",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOGs0NldxdWREWWdsUGJLTVg1elhaWnIyM1d2Tk43c0hCWm1ZMV91azY2Z0pabzRXMWNiZHRDMXVLUVpsUlpIaW83blRsQ2M5WWFXU2xzSFpSd2RReTItSnZkaFJtZm9BWlJYQVlYcDZGMHM?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "LiveChennai",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnc5eDRvWTRIUV9qclpydmlvYVQxRGE5NFNXZmMzbWhlYWlYTWJfYUxURWMzUU5VSXlMeFdlcWt5SFZCalFVVVZSbEI1NzNCellJWjNORjhQUmxfMVRjX3Zxbk9FMGRLNTlSd2gwWmNUa2FLZUEtMTJYZDVvc1VVaFJQRWNYdzNScDhHSF9tYkxtTXJoU3FOYmlGcXdZdw?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "ESPN",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary-cap circumvention - The Athletic",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "The New York Times",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "The NBA risks losing best part of sports, and a lot more, if it doubles down on AI · The New York Times",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmViN2ozLVhTQjg2MFJnMWwxRDdLUnl2ZzZxQklkQmpVSWRfb3FCZFNEdThramdFYk9Hekl0ci1XdHBVTkVZcHdoanBUXy1HTk9DdDNEeW5nRDlscGZ0QzFoT3NXZmJxdmF5SExXSlo0SklENHVnaWlNYlNoX0FWdzVuRTBIcERmVjN5S3BTcnROWFBoVXc?oc=5",
-   "lane": "AI in sport",
-   "tag": "AI in sport",
-   "source": "",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Quoting Maciej Cegłowski — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Qwen/Qwen4-35B-A3B — trending image text to text on Hugging Face (10,844 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "unsloth/Qwen4-35B-A3B-GGUF — trending image text to text on Hugging Face (4,434 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Google launches Gemini Helium AI model that can cut coding costs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-19"
   }
  ]
 }

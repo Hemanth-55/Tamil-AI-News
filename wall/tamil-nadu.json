@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-23T07:42:00+00:00",
+ "updated": "2026-12-23T15:37:13+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
+   "source": "The New Indian Express",
+   "published": "2026-12-23T05:54:33+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders ₹1,000-crore relief to farmers",
+   "source": "The Hindu",
+   "published": "2026-12-23T04:20:20+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Madras HC quashes BC, MBC status for several Christian converts in Tamil Nadu",
+   "source": "The News Minute",
+   "published": "2026-12-23T05:05:33+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu MPs oppose Mekedatu dam in Parliament, urge Centre to back Hogenakkal alternative",
+   "source": "Deccan Herald",
+   "published": "2026-12-23T14:41:32+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Madras High Court finds no data, strikes down 10 Christian community quota entries",
+   "source": "The Indian Express",
+   "published": "2026-12-23T06:16:15+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "After 2 Human Skeletons, Archaeologists Find 30 Burial Urns At Tamil Nadu Excavation Site",
+   "source": "NDTV Profit",
+   "published": "2026-12-23T11:30:08+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "‘DMK will fight to uphold social justice’: MK Stalin on HC verdict scrapping Christian quota",
+   "source": "The News Minute",
+   "published": "2026-12-23T14:39:29+00:00"
+  },
   {
    "lane": "Politics",
    "title": "DMK fumes over UGC representative in Tamil Nadu V-C search panel",
@@ -10,9 +52,15 @@
   },
   {
    "lane": "Politics",
-   "title": "Udhayanidhi faces heat over remarks involving Congress MLA, Tamil Nadu CM Vijay",
-   "source": "The News Minute",
-   "published": "2026-12-23T03:38:11+00:00"
+   "title": "Stalin accuses TVK govt. of ‘forfeiting’ Christians’ reservation rights; DMK to appeal against Madras HC verdict",
+   "source": "The Hindu",
+   "published": "2026-12-23T11:46:16+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "'Vijay doesn't have the bandwidth or the knowledge to hold a press meet'",
+   "source": "The Federal",
+   "published": "2026-12-23T08:21:18+00:00"
   },
   {
    "lane": "Politics",
@@ -21,70 +69,46 @@
    "published": "2026-12-23T06:45:22+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Do TVK MLAs really need SUVs, extra allowances? Poll affidavits show 72% of them are crorepatis",
-   "source": "ThePrint",
-   "published": "2026-12-23T04:28:31+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "AIADMK demands hike in Minimum Support Price for copra",
+   "lane": "Chennai",
+   "title": "Chennai is no stranger to water scarcity and harsh summer",
    "source": "The Hindu",
-   "published": "2026-12-22T16:35:18+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Minister Aadhav asks MLAs to move breach of privilege motion against LoP Udhayanidhi Stalin",
-   "source": "The New Indian Express",
-   "published": "2026-12-23T04:09:19+00:00"
+   "published": "2026-12-23T14:26:48+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Christmas Vande Bharat Train Announced Between Chennai And Madurai; Advance Reservation Opened",
-   "source": "NDTV Profit",
-   "published": "2026-12-23T07:11:22+00:00"
+   "title": "Chennai’s food and beverage scene embraced new flavours and experiences in 2026",
+   "source": "The Hindu",
+   "published": "2026-12-23T11:38:28+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Dry taps, mosquito menace turn up heat at Chennai corporation council meeting",
-   "source": "The New Indian Express",
-   "published": "2026-12-23T04:30:49+00:00"
+   "title": "8,000 police personnel to be deployed during Christmas in Chennai",
+   "source": "The Hindu",
+   "published": "2026-12-23T13:10:14+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "On Way Home, Chennai Techie Hits Pothole, Loses Control Of Bike, Dies",
-   "source": "NDTV",
-   "published": "2026-12-23T05:10:31+00:00"
+   "title": "Interactive art in Chennai explores time and spirituality at Ashvita’s exhibit",
+   "source": "The Hindu",
+   "published": "2026-12-23T11:00:02+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "The Other Chennai: Photographers Record a City in Transition",
-   "source": "Frontline Magazine",
-   "published": "2026-12-22T15:52:21+00:00"
+   "title": "Chennai police introduce two-wheeler driving simulators to promote road safety",
+   "source": "The Hindu",
+   "published": "2026-12-23T10:17:06+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "IT Employee's Tragic Death: Techie Dies In Chennai After Two-Wheeler Hits Pothole While Returning From Work",
-   "source": "NDTV Profit",
-   "published": "2026-12-23T07:02:50+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "1,100 pumps to be fixed, Chennai to get 900 new ones",
-   "source": "The New Indian Express",
-   "published": "2026-12-23T04:34:29+00:00"
+   "title": "Chennai to host one Total Chess World Championship Tour event for next 3 years",
+   "source": "The Indian Express",
+   "published": "2026-12-23T07:37:38+00:00"
   },
   {
    "lane": "Tamils worldwide",
    "title": "Sri Lankan President Anura Kumara Dissanayake at Republic Day bad optics amid issues: AIADMK",
    "source": "DT Next",
    "published": "2026-12-21T02:41:53+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition The Tamils need new political representatives - Daily Mirror - Sri Lanka",
-   "source": "Daily Mirror - Sri Lanka",
-   "published": "2026-12-21T09:37:12+00:00"
   }
  ]
 }
