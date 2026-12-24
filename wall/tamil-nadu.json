@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-23T18:59:03+00:00",
+ "updated": "2026-12-24T01:43:35+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu’s transgender sports event to be postponed; community seeks wider consultation",
+   "source": "The Hindu",
+   "published": "2026-12-23T19:20:13+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1,000 crore for relief",
@@ -10,21 +16,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Medical Services Corporation floats tender for 25-year master plan for healthcare infrastructure",
-   "source": "The Hindu",
-   "published": "2026-12-23T16:43:40+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Mekedatu dam to be built on Karnataka land, will honour Tamil Nadu’s water share: Shivakumar",
-   "source": "ThePrint",
-   "published": "2026-12-23T17:45:33+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Vijay Government To Go To Supreme Court Against Scrapping Of Christian Quota",
-   "source": "NDTV",
-   "published": "2026-12-23T17:02:13+00:00"
+   "title": "Tamil Nadu MPs oppose Karnataka's Mekedatu dam, pitch Hogenakkal as alternative",
+   "source": "Deccan Herald",
+   "published": "2026-12-23T23:31:34+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -34,9 +28,21 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu MPs oppose Mekedatu dam in Parliament, urge Centre to back Hogenakkal alternative",
-   "source": "Deccan Herald",
-   "published": "2026-12-23T14:41:32+00:00"
+   "title": "Madras High Court finds no data, strikes down 10 Christian community quota entries",
+   "source": "The Indian Express",
+   "published": "2026-12-23T06:16:15+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders ₹1,000-crore relief to farmers",
+   "source": "The Hindu",
+   "published": "2026-12-23T04:20:20+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Talk facts, avoid foul language: CM Joseph Vijay’s rules for TVK spokespersons",
+   "source": "The New Indian Express",
+   "published": "2026-12-24T01:34:00+00:00"
   },
   {
    "lane": "Politics",
@@ -52,33 +58,33 @@
   },
   {
    "lane": "Politics",
+   "title": "T.N. to challenge HC order on Christian reservation: Minister",
+   "source": "The Hindu",
+   "published": "2026-12-23T11:46:16+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "DMK fumes over UGC representative in Tamil Nadu V-C search panel",
    "source": "The New Indian Express",
    "published": "2026-12-23T02:54:43+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Stalin accuses TVK govt. of ‘forfeiting’ Christians’ reservation rights; DMK to appeal against Madras HC verdict",
-   "source": "The Hindu",
-   "published": "2026-12-23T11:46:16+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "'Vijay doesn't have the bandwidth or the knowledge to hold a press meet'",
-   "source": "The Federal",
-   "published": "2026-12-23T08:21:18+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Udhayanidhi Stalin expresses regret over remarks against Vijay, Congress woman MLA",
+   "title": "Udhayanidhi faces heat over remarks involving Congress MLA, Tamil Nadu CM Vijay",
    "source": "The News Minute",
-   "published": "2026-12-23T13:14:35+00:00"
+   "published": "2026-12-23T03:38:11+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai to host Total Chess World Championship Tour opener in March 2027",
+   "title": "A Yali art exhibition in Chennai celebrates a mythical guardian",
    "source": "The Hindu",
-   "published": "2026-12-23T16:54:11+00:00"
+   "published": "2026-12-24T01:23:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Where did the 'rasikas' vanish Chennai?",
+   "source": "Deccan Herald",
+   "published": "2026-12-23T21:24:20+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,27 +94,21 @@
   },
   {
    "lane": "Chennai",
-   "title": "Chennai RDCs inspect TNUHDB housing, park, and Amma Unavagam",
+   "title": "Chennai to host Total Chess World Championship Tour opener in March 2027",
    "source": "The Hindu",
-   "published": "2026-12-23T18:42:25+00:00"
+   "published": "2026-12-23T16:54:11+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
+   "source": "The Hindu",
+   "published": "2026-12-24T01:04:00+00:00"
   },
   {
    "lane": "Chennai",
    "title": "Chennai is no stranger to water scarcity and harsh summer",
    "source": "The Hindu",
    "published": "2026-12-23T14:26:48+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai’s food and beverage scene embraced new flavours and experiences in 2026",
-   "source": "The Hindu",
-   "published": "2026-12-23T11:38:28+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "8,000 police personnel to be deployed during Christmas in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-23T13:10:14+00:00"
   }
  ]
 }
