@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:28:22+00:00",
+ "updated": "2026-12-24T15:53:34+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5",
+   "lane": "AI",
+   "tag": "Meta",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports…",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "SDAT invites applications for ELITE, MIMS and CDS scholarship schemes; January 31 deadline",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVRYbWZPTFllVDhkNFZqS0VMdGwtb3A4VmlXV21rMHd4T1BocnJRaklBcjdPMjF2Vmw0T09jZWdLLVNPVHFhV2laaWRNZnBxSnNidFk0anZkdnRUR3I5dm9RbGdqc2VKQVdtckNFRE5Jd2pUaDJlbGhCVUViOFE5VlRWUWdBNlk2U1VyeDQ0dkVvMjdZLU5LNG5vbGZqdzc5anJMR3FmZ2FiMlNUUkFUVjRLdGlEZm1nQ0M5TnQzN05Rb0RTdGpVdm5MNFdPQW8yOFB4WHZpR2hqZ3pIa0lxVmFMVzhwQzA4Ul81SkNSTnV4YjhhT3fSAfwBQVVfeXFMTnpJOHBoVTkxamdmOEptMWhoV3RGY294cjNSd0NOTG9sU21uUVdubHY4LWhsdzdQTUdZaFRJMk1IT1ZpcVBkQkZhU0ltN0tZMWFkbXBRYmdQWGRvTWRkbFBRWk5IVjJySEI1Y190UkdYQ0dzdnZ0QWdqeVNLY3NHc3ZwbGltVkRqYWQ2bi05cElIVnhXYVVEYldTWjFFVms1TkN4VDk3X2JjbGJaZXYzNlcxMERpa2xFdEFsWjRjOUFQZVpCZDJOLWV1QkhXN0RoTk9KYllxcWdDMGxFUzdSWUVlYy1IUVBFSEl4eWlWYmxtSjhEZWgtcjZhOGpN?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Sportstar",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "TNIE Impact: School education dept releases Rs 12.50 crore sports fund for school students",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3ViSXRkV0tYUVg5SjVYSDdVcWxGaW9qbWU4b21paTRPMEFSZ1FIek84V0czQzh1bkZkeUVwYmE2VkplVFRwMHVfUHZzQ0h3OUY3emxLRzdFeC1ZNVIyMy1SU3lvckxPSGxOUjJJcFo4SHp1WnVUZFZsSWNUcEVnVk9RY0M2WEdtLWE2WHdFcWc1NnM3QnlJWThNX3RHOXI1UjBRNHhyVVBRcnZLS1Z5WWlUTUNqZGJ0bDFHRHFkSGluWHc5V1lMRHktbTdpOThWd3ZQdkh3dkc4WVIwOXJjVjVDNDR0d9IB8wFBVV95cUxQS1VBajdMalpKSGtHbGdyd1AxVG5QY1llb1MzNTZPM3h6NkRkRXBXa2RQaExTeFJmdTFXaEdySzlwMkdlZmROYWM1aDNub0FqUFhOU3B2cGhvZnhOckQ1Q2FyczhyWm1RTUxaVmZsclNYTFFnU2xGNWJWdHRFelJTVXlJTGZxblVKZUVNRGtQXzBLal9MaGR0eHgxaldxNkw4cnppWVZ1WFctdmdLVy12TzdVUmk4TVF5dFZqSnpNcjdvWUlBY3AwbFlmcFpxeVQ2YmwwdDRUaXFYU0dDV1A0TE14Vjk1UVJuaXRfSGxwUk91S1k?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "The New Indian Express",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTM1ZEdxRUw5bm5fNEJKTWUwMFF0ak8zeHhnel9QOXRaT1pFTDR1YlFEMHBsdEJSVFZ2WndVaC1FWFc5dXFqVkQ1ODNnVzR0eDhZeU5RVHlxbjNjUmU3cmQ4TE96Z0lzamEzYURuUTRpbXYyTUhjOUwxTHBRUjZoS2hUXzRCenN3ZjdkM2RyTmo3bnRxaE9OSGpGRUxOdw?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "ESPN",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTZtU3hrOUxIdDRDaVBxOXhLTVUycmhzcGdZUHNMd3ZZX3k1NHpicG1jLTAxZU1lZXJfREpvNkJNMWZQdGU3aTFmcV9Kd0s3ZmFxeXFqUVozSkk2V3A3ajZWQzZTQ2JxWkZMcEZJa1djRndkeEEtMnNWbHFQQTdtcXl3Tm1haUZ2QXRvaUFuWktHaW5FUjl1NkhiV0J2MDBqdUJsR1dsVU4?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "CBS Sports",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Spencer Johnson Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RelZobkZINmlJREc5VnZaWVpNeE84dHhhS3JJUFE3VDI4bUpOQ2xFckF1cERUU3Q3eVR0RDNTcVdLNFk2T0NJUGhiYmtLeFRWMDNhOFhLYjRJWG5mWjRDczlPd3VlLVp3NkpIeERaR2oxOGkwNFVXNW1R?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Gerald Coetzee Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vd2xpSHFFdW1QUnBTMHJ6aE51N1NnZGVOV0x5X0htTVFmbW5RS3I1eVhBb3JKTkFwVG9PakdjM01LV1NmWUxSbEJUVkZDb1RiNHpZRU9Pb0JEYjE4ZFFiUXZ4WnhPLW43Um96dWFFcW1VU0VOWjhGeHhR?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVc1eEJNTDhhX0dERHhFRGx6SEQ3anVfRXhwR2J0eXZha2dGS1ZhMXUyOElWZWZjVm9rYXpCbTAtdG8wUTl1TFBRWlprNDhOR1FTSlRYWHdOeXdURmpPeHNNMlJGd0loeEdMV2hpYU9ZUUhCcE5aa0VZcFZGbEVyZzhn?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "ESPN",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "llm-anthropic 0.32 — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "zai-org/GLM-5.4 — trending text generation on Hugging Face (720 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-24"
+  },
   {
    "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
    "summary": "",
@@ -242,132 +368,6 @@
    "tag": "Europe",
    "source": "Yahoo Sports",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Quoting Artificial Analysis — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 — trending image text to text on Hugging Face (4,629 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "LoyalAI/loyal-6gb — trending text generation on Hugging Face (784 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously…",
-   "url": "https://openai.com/index/voyager",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language…",
-   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Cricket match squads | DGD vs TRI, 22nd Match, Tamil Nadu Premier League 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDZ3OGMtSy1LMW5Ldm8xRUtzbXA2NWZNRERKR3ZuOTBfQzc3ZXNFQ1E4UHAxYURIZXlsTUNJbnFWMk1zWk9hMnBTdWtkNGpjMUdZWlh5b05wUGl5OUhPVkFrTkVUalpTeDhoVi02OENzTzRBRnV3NW9vcXdFSmZfTVNiU0NMa1JDQmRZaU05VjNBMzliZVNyYWRZRzRuNFp4Yi1DZ1RGcTc?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Cricbuzz",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "CM Vijay Announces Olympic City and Motor Sports City in Chennai",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qdEhUVFFrQWw3RmJ2TURWVHN1TGcwMWp2aWkyUWotYUVaN0dXeC1TYTY3eFIyVy1kaGZsVUwwODBTWjBpVE1NLTRDa24zWDRrY3ZSZm95N2l4bzY4VTlpcGplN2RnVTJ2aWV2azU2YzlHQQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "LiveChennai",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "NFL Week 16 early odds: Bills favored over Broncos in Christmas showdown, betting lines for every game",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXRXUER2eGlhVnJEU0RhNEE5LUo5aV9BSVJQQTRHWF9xMjJFdmlhMVBYZlBrcnhzTHNKRy14OHo0UklnazUxcFpHdzZPQnpQSU93WDFCU0pra1FjMDdaV2luQ3EzQmEtNmFoQkpPdDRZTE1uNTZjNTRMRkRjWjRZdVZSVlZxYkRGRTNvR0pWWQ?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "CBS Sports",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaXctV3pPUjR5cTBwNGRGMkZfQ1A3bkItM0Nnd2Rkd0tZSzVtOWhVcmZ4MDZfbzFGN28yalYtVnFGLS1HUUhRYTZWUDZNRlhvYWRLdUZtaW1fMGU4LWZwTmZZSWVTTDE3TjJsMjBWM1h2RGYxWkZHQmZlQ0hUU2c?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "WSJ",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "IPL 2027 jerseys revealed: Full list of team kits for all 10 Indian Premier League franchises",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbW1rMHg2N0lJU0FwTlF4czhseXVyZnA2V2Z1TUsyVkczX2JXMll1UTlPOXJTOXVEQlhTRVZZWVR1c3RRcno3UUJHRlp6azJwTDUzYkhBbDA1dDJKeUxqbUl2RTRBUVdrY2pCWEtUMVJ4UnpVV0xuZDlDdjdiSHNSbDJ4bnlpZWhJTEFheThuY00?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Double of Pathirana's IPL salary, dwarfs Mitch Marsh! Travis Head offered the biggest deal in franchise…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzJQN1BNdi1NQVpkcUZOQ3lsV2FQVlVfMHktXy1UZmJJOW1Bc0pmalpqbnBCYWFNREUtQVY3WnR4OWo5WlZmbjF1UzY2Vm9iMzZnUUVNUmpmT3VWUWtYLUdMSFh6RjZtZElPeTJBbzhNZko2TzA1YmcwN1l4cGRxSVFUcTFoMW9oQy1CVHJyOUFpWXVlQXdF?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-21"
   }
  ]
 }

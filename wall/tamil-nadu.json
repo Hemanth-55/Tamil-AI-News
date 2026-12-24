@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-24T08:28:23+00:00",
+ "updated": "2026-12-24T15:53:35+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Watch: Who really owns Tamil Nadu’s temple money? | Focus Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-24T14:21:40+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu Cabinet takes up demand for separate state flag, proposal now with CM Vijay",
+   "source": "ThePrint",
+   "published": "2026-12-24T10:23:25+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu declares 24 districts drought-hit, allocates Rs 1000 cr for farmer relief",
+   "source": "The News Minute",
+   "published": "2026-12-24T05:32:47+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu Cabinet backs proposal for separate state flag, Vijay to take a call",
+   "source": "The New Indian Express",
+   "published": "2026-12-24T09:51:52+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Udhayanidhi flays Tamil Nadu govt. over deteriorating law and order",
@@ -10,105 +34,75 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Leopard trapped inside Tamil Nadu's Hosur factory safely captured, six night-shift workers unharmed",
+   "title": "Mekedatu dam will turn Tamil Nadu into a desert, says Premallatha",
+   "source": "The Hindu",
+   "published": "2026-12-24T09:56:40+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Minister Vanni Arasu backs demand for separate flag for Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-24T10:45:52+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Demand for separate flag for Tamil Nadu under CM's consideration: State Minister",
    "source": "Deccan Herald",
-   "published": "2026-12-24T07:42:27+00:00"
+   "published": "2026-12-24T09:52:59+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Leopard Enters Tamil Nadu Factory, Captured After 15-Hour Operation",
-   "source": "NDTV",
-   "published": "2026-12-24T03:21:57+00:00"
+   "lane": "Politics",
+   "title": "debate on controversial remarks aimed at women leaders in tamil nadu politics - India Today",
+   "source": "India Today",
+   "published": "2026-12-24T13:48:18+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu CM Vijay inaugurates two hostel buildings on Government Dental College premises",
+   "lane": "Politics",
+   "title": "Tamil Nadu CM Vijay considering demand for separate state flag, says minister | India News",
+   "source": "Hindustan Times",
+   "published": "2026-12-24T11:57:16+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "After seven years, Chennai Metrowater revives agricultural well plan to augment city supply",
    "source": "The Hindu",
-   "published": "2026-12-24T07:45:27+00:00"
+   "published": "2026-12-24T13:49:54+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu: Statewide audit of farm power ordered after Gingee ‘scam’",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T01:43:29+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu stakeholders revive Rs 25,000-crore Bannari-Punjanur tunnel project proposal",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T01:59:56+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "From targeting TVK to becoming the story: How Udhay Stalin’s gaffes are blunting his political offensive",
-   "source": "ThePrint",
-   "published": "2026-12-24T06:56:24+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Talk facts, avoid foul language: CM Joseph Vijay’s rules for TVK spokespersons",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T01:34:00+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
+   "lane": "Chennai",
+   "title": "Interactive dashboard introduced to simplify registration for Chennai International Book Fair",
    "source": "The Hindu",
-   "published": "2026-12-24T07:07:20+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Tamil Nadu MPs oppose Mekedatu dam in Parliament, Karnataka BJP MP Vishweshwar Hegde counters in favour",
-   "source": "Deccan Herald",
-   "published": "2026-12-23T14:41:32+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "TN acquired only 26 percent land for railway projects: Minister Ashwini Vaishnaw",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T02:21:34+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "TN govt will move SC against Madras HC order on Christian converts, says minister",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T02:09:17+00:00"
+   "published": "2026-12-24T11:36:42+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Evictions may clear the way, but keeping footpaths accessible is Chennai Corporation’s real test",
-   "source": "The Hindu",
-   "published": "2026-12-24T02:30:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Construction costs up 25% in Chennai in ’26: Realtors",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T02:04:22+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai man dies after losing control of two-wheeler on pothole-ridden road",
-   "source": "The News Minute",
-   "published": "2026-12-24T04:40:58+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai gold price rises by Rs 640 per sovereign on December 24, 2026; check today's gold, silver rate",
+   "title": "TN govt sanctions 16 Chennai Corporation projects under CM urban infra plan",
    "source": "DT Next",
-   "published": "2026-12-24T04:29:00+00:00"
+   "published": "2026-12-24T15:22:53+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Gold rate today, December 24, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M",
-   "source": "The Economic Times",
-   "published": "2026-12-24T05:02:20+00:00"
+   "title": "SC stays Madras HC order on removal of encroachments in Chennai’s Kolathur",
+   "source": "ThePrint",
+   "published": "2026-12-24T12:50:07+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai: Man who attacked, robbed elderly woman held from Andhra",
-   "source": "The New Indian Express",
-   "published": "2026-12-24T02:18:04+00:00"
+   "title": "Supreme Court stays HC order to demolish 245 houses in Chennai’s Kolathur",
+   "source": "The News Minute",
+   "published": "2026-12-24T13:25:36+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Ajith Kumar's Dare Devil Shoot Sparks Chaos In Chennai As Fans Block Roads, Police Step In",
+   "source": "NDTV",
+   "published": "2026-12-24T12:57:10+00:00"
+  },
+  {
+   "lane": "Tamils worldwide",
+   "title": "Tamil maximalism, keeping Prabhakaran’s ghost alive can never do good to Tamils",
+   "source": "The Federal",
+   "published": "2026-12-24T11:20:30+00:00"
   }
  ]
 }
