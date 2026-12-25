@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:20:44+00:00",
+ "updated": "2026-12-25T21:28:45+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Row over Tamil Nadu CM Vijay's Pongal invite to Shivakumar amid escalating dispute over Mekedatu",
-   "source": "Deccan Herald",
-   "published": "2026-12-25T13:40:48+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
    "title": "Tamil Nadu govt to introduce uniforms in new colours for govt school students from 2027-28",
    "source": "Deccan Herald",
    "published": "2026-12-25T09:38:38+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Row over Tamil Nadu CM Vijay's Pongal invite to Shivakumar amid escalating dispute over Mekedatu",
+   "source": "Deccan Herald",
+   "published": "2026-12-25T13:40:48+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -28,15 +28,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Stalin taunts Tamil Nadu CM Vijay Over 'three files'; flags Cauvery rights",
-   "source": "Deccan Herald",
-   "published": "2026-12-25T07:31:38+00:00"
+   "title": "Rain likely across Tamil Nadu from December 28: RMC",
+   "source": "DT Next",
+   "published": "2026-12-25T16:54:03+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Shivakumar Accepts Vijay’s Invitation to Attend ‘Vettri Tamil Nadu Thiruvizha’ in Madurai on January 12",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-25T13:50:41+00:00"
+   "title": "Stalin taunts Tamil Nadu CM Vijay Over 'three files'; flags Cauvery rights",
+   "source": "Deccan Herald",
+   "published": "2026-12-25T07:31:38+00:00"
   },
   {
    "lane": "Politics",
@@ -46,21 +46,21 @@
   },
   {
    "lane": "Politics",
+   "title": "Stalin Slams CM Over Silence on Key Issues",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-25T18:47:07+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Video | Vijay's Pongal Diplomacy Sparks Row: EPS Opposes D.K. Shivakumar's Tamil Nadu Visit",
+   "source": "NDTV",
+   "published": "2026-12-25T14:33:11+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "Stalin takes aim at CM Vijay over ‘three files’, questions silence on TN’s rights",
    "source": "The Federal",
    "published": "2026-12-25T08:11:21+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Row over TN CM”s Pongal invite to Shivakumar amid escalating dispute over Mekedatu",
-   "source": "ThePrint",
-   "published": "2026-12-25T13:45:40+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "CM Vijay invites southern CMs for three-day Pongal fest",
-   "source": "The New Indian Express",
-   "published": "2026-12-25T02:24:33+00:00"
   },
   {
    "lane": "Chennai",
@@ -70,21 +70,15 @@
   },
   {
    "lane": "Chennai",
+   "title": "Southern Railway to speed up 77 trains including Rameswaram–Chennai Egmore Express, provide 175 additiona",
+   "source": "The Times of India",
+   "published": "2026-12-25T18:54:00+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "Chennai grapples with lowest reservoir levels since 2019, renewing fears of parched summer ahead",
    "source": "ThePrint",
    "published": "2026-12-25T09:55:49+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai police book 307 drunk-driving cases during Christmas Eve checks",
-   "source": "DT Next",
-   "published": "2026-12-25T10:38:14+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai man facing 50 cases arrested in Puducherry",
-   "source": "The Times of India",
-   "published": "2026-12-25T15:14:00+00:00"
   },
   {
    "lane": "Chennai",
@@ -94,9 +88,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Chennai special court asks CBI to respond by December 28 in gutkha scam case",
-   "source": "Deccan Herald",
-   "published": "2026-12-25T05:37:50+00:00"
+   "title": "Chennai man facing 50 cases arrested in Puducherry",
+   "source": "The Times of India",
+   "published": "2026-12-25T15:14:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Revanth pushes for high-speed rail links to Mumbai, Bengaluru, Chennai",
+   "source": "The Times of India",
+   "published": "2026-12-25T21:03:00+00:00"
   },
   {
    "lane": "Tamils worldwide",
