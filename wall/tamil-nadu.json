@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T19:36:04+00:00",
+ "updated": "2026-12-26T23:28:00+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Senior National Basketball Championship | Tamil Nadu hold off Karnataka’s final surge",
+   "source": "Deccan Herald",
+   "published": "2026-12-26T20:04:49+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu’s parched fields need more than promises",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T11:03:36+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "US national escapes from Tamil Nadu police custody during court transit, re-arrested after 5-hour search",
@@ -22,21 +34,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu’s parched fields need more than promises",
-   "source": "The New Indian Express",
-   "published": "2026-12-26T11:03:36+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Colour to fabric: How Tamil Nadu’s new ‘science-backed’ school uniforms designed for comfort and climate",
-   "source": "ThePrint",
-   "published": "2026-12-26T10:45:22+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "U.S. national escapes Tamil Nadu Police custody, recaptured in Cuddalore",
-   "source": "The Hindu",
-   "published": "2026-12-26T14:27:18+00:00"
+   "title": "Kanniyakumari man beheaded, fourth such killing in eight days in Tamil Nadu",
+   "source": "The News Minute",
+   "published": "2026-12-26T08:06:59+00:00"
   },
   {
    "lane": "Politics",
@@ -49,6 +49,12 @@
    "title": "Cancel TN visit, withdraw support to Vijay-led govt: K’taka BJP to Shivakumar",
    "source": "DT Next",
    "published": "2026-12-26T12:25:09+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Colour to fabric: How Tamil Nadu’s new ‘science-backed’ school uniforms designed for comfort and climate",
+   "source": "ThePrint",
+   "published": "2026-12-26T10:45:22+00:00"
   },
   {
    "lane": "Politics",
@@ -70,21 +76,27 @@
   },
   {
    "lane": "Chennai",
-   "title": "Wait, What? Noida User Orders 21 Phones Worth Rs 3.46 Lakh, Chennai Man Spends Rs 5.43 Lakh On Cat Food",
-   "source": "NDTV Profit",
-   "published": "2026-12-26T15:20:34+00:00"
-  },
-  {
-   "lane": "Chennai",
    "title": "NHAI paints accident zones on Chennai bypass in red",
    "source": "DT Next",
    "published": "2026-12-26T14:52:51+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai Student turns to postcard to address bus shortage",
-   "source": "DT Next",
-   "published": "2026-12-26T16:16:17+00:00"
+   "title": "Wait, What? Noida User Orders 21 Phones Worth Rs 3.46 Lakh, Chennai Man Spends Rs 5.43 Lakh On Cat Food",
+   "source": "NDTV Profit",
+   "published": "2026-12-26T15:20:34+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Villagers block Chennai-Tirupati highway demanding underpass near Tiruvallur",
+   "source": "The Times of India",
+   "published": "2026-12-26T22:34:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "HIL: 2028 LA Games next target, says TN Strikers' Manpreet Singh",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T17:31:48+00:00"
   },
   {
    "lane": "Chennai",
@@ -93,22 +105,10 @@
    "published": "2026-12-26T12:17:07+00:00"
   },
   {
-   "lane": "Chennai",
-   "title": "Chennai-Arakkonam AC EMU trial run ends, lukewarm response prompts corridor rejig plan",
-   "source": "DT Next",
-   "published": "2026-12-26T17:09:20+00:00"
-  },
-  {
    "lane": "Tamils worldwide",
    "title": "Vice-President reiterates India's commitment to the welfare of Sri Lankan Tamils",
    "source": "DT Next",
    "published": "2026-12-26T14:01:42+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "Vice-President to attend global Tamil diaspora conference in Kanniyakumari",
-   "source": "The Hindu",
-   "published": "2026-12-25T12:59:10+00:00"
   }
  ]
 }
