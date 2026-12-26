@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25T21:28:45+00:00",
+ "updated": "2026-12-26T01:36:22+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu-based food chain Junior Kuppanna raises ₹50 crore",
+   "source": "The Hindu",
+   "published": "2026-12-26T00:00:00+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Southern Railway to speed up 74 trains across Tamil Nadu from January 1",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:58:09+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms attendance",
@@ -22,21 +34,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Stalin questions CM Vijay’s ‘silence’ on issues concerning rights of Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2026-12-25T03:41:10+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Rain likely across Tamil Nadu from December 28: RMC",
-   "source": "DT Next",
-   "published": "2026-12-25T16:54:03+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Stalin taunts Tamil Nadu CM Vijay Over 'three files'; flags Cauvery rights",
-   "source": "Deccan Herald",
-   "published": "2026-12-25T07:31:38+00:00"
+   "title": "Five Southern CMs Expected at Vijay’s Vettri Tamil Nadu Thiruvizha in Madurai; Shivakumar First to...",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-25T18:57:48+00:00"
   },
   {
    "lane": "Politics",
@@ -46,9 +46,21 @@
   },
   {
    "lane": "Politics",
-   "title": "Stalin Slams CM Over Silence on Key Issues",
+   "title": "Stalin taunts Tamil Nadu CM Vijay Over 'three files'; flags Cauvery rights",
+   "source": "Deccan Herald",
+   "published": "2026-12-25T07:31:38+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "CM Vijay will soon announce Pongal gift hampers: Minister K A Sengotttaiyan",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T01:17:24+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Nagenthran Questions Need for Separate State Flag",
    "source": "Deccan Chronicle",
-   "published": "2026-12-25T18:47:07+00:00"
+   "published": "2026-12-25T18:54:50+00:00"
   },
   {
    "lane": "Politics",
@@ -64,51 +76,39 @@
   },
   {
    "lane": "Chennai",
+   "title": "Sleepless nights for Chennai cattle owners as GCC steps up seizure drive",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:30:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai: Railway plans wall art to keep stations clean",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:51:39+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "At Chennai's OMR, summer woes come in tankers",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:46:39+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Cop joins autorickshaw drivers in threatening migrants in Chennai, 3 held",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:48:42+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai man murders guard for revealing his whereabouts to moneylenders",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T00:53:25+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "307 cases booked for drunken driving in Chennai; 36 vehicles seized for rash and speeding",
    "source": "The Hindu",
    "published": "2026-12-25T11:52:36+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Southern Railway to speed up 77 trains including Rameswaram–Chennai Egmore Express, provide 175 additiona",
-   "source": "The Times of India",
-   "published": "2026-12-25T18:54:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai grapples with lowest reservoir levels since 2019, renewing fears of parched summer ahead",
-   "source": "ThePrint",
-   "published": "2026-12-25T09:55:49+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai Metro to Deploy 4 Additional TBMs to Speed up Phase II Tunnelling",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-25T09:23:04+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai man facing 50 cases arrested in Puducherry",
-   "source": "The Times of India",
-   "published": "2026-12-25T15:14:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Revanth pushes for high-speed rail links to Mumbai, Bengaluru, Chennai",
-   "source": "The Times of India",
-   "published": "2026-12-25T21:03:00+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "Vice-President to attend global Tamil diaspora conference in Kanniyakumari",
-   "source": "The Hindu",
-   "published": "2026-12-25T12:59:10+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "Tamil maximalism, keeping Prabhakaran’s ghost alive can never do good to Tamils",
-   "source": "The Federal",
-   "published": "2026-12-24T11:20:30+00:00"
   }
  ]
 }
