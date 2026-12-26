@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:07:50+00:00",
+ "updated": "2026-12-26T19:36:04+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
@@ -7,6 +7,12 @@
    "title": "US national escapes from Tamil Nadu police custody during court transit, re-arrested after 5-hour search",
    "source": "Deccan Herald",
    "published": "2026-12-26T10:10:32+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show",
+   "source": "The New Indian Express",
+   "published": "2026-12-26T07:58:10+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -25,12 +31,6 @@
    "title": "Colour to fabric: How Tamil Nadu’s new ‘science-backed’ school uniforms designed for comfort and climate",
    "source": "ThePrint",
    "published": "2026-12-26T10:45:22+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "In 2026 | Vijay rewrites political script in Tamil Nadu as tiger T37 steals the show",
-   "source": "The New Indian Express",
-   "published": "2026-12-26T07:58:10+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -58,9 +58,33 @@
   },
   {
    "lane": "Politics",
-   "title": "The new satraps | A superstar who flipped the script | C. Joseph Vijay",
-   "source": "India Today",
-   "published": "2026-12-26T11:21:59+00:00"
+   "title": "MLAs, MPs, former Ministers, legislators invited for Sunday’s general council meeting of the AIADMK: “Agri” Krishnamurthy",
+   "source": "The Hindu",
+   "published": "2026-12-26T08:08:14+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "RDCs inspect ongoing works in central, south Chennai",
+   "source": "The Hindu",
+   "published": "2026-12-26T15:03:50+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Wait, What? Noida User Orders 21 Phones Worth Rs 3.46 Lakh, Chennai Man Spends Rs 5.43 Lakh On Cat Food",
+   "source": "NDTV Profit",
+   "published": "2026-12-26T15:20:34+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "NHAI paints accident zones on Chennai bypass in red",
+   "source": "DT Next",
+   "published": "2026-12-26T14:52:51+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai Student turns to postcard to address bus shortage",
+   "source": "DT Next",
+   "published": "2026-12-26T16:16:17+00:00"
   },
   {
    "lane": "Chennai",
@@ -70,33 +94,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "Chennai man kills elderly security guard for revealing his address to lenders",
+   "title": "Chennai-Arakkonam AC EMU trial run ends, lukewarm response prompts corridor rejig plan",
    "source": "DT Next",
-   "published": "2026-12-26T11:56:41+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Metrowater expands odour control measures in 46 more sewage pumping stations across Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-26T13:32:58+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "What is the NOC controversy over CM Vijay’s proposed shopping mall in Chennai | Explained",
-   "source": "The Hindu",
-   "published": "2026-12-26T10:27:42+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Six suburban trains services to be cancelled in Chennai due to engineering work at Kodambakkam",
-   "source": "The Times of India",
-   "published": "2026-12-26T12:05:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Science zone at park in West Saidapet in a disarray",
-   "source": "The Hindu",
-   "published": "2026-12-26T12:26:46+00:00"
+   "published": "2026-12-26T17:09:20+00:00"
   },
   {
    "lane": "Tamils worldwide",
