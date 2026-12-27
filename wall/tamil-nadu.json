@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27T16:52:21+00:00",
+ "updated": "2026-12-27T21:17:23+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu cagers script history to clean sweep senior national basketball championships",
+   "source": "The New Indian Express",
+   "published": "2026-12-27T19:29:27+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "National basketball: Double delight for Tamil Nadu hoopsters",
    "source": "The Hindu",
    "published": "2026-12-27T15:26:58+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-   "source": "The Hindu",
-   "published": "2026-12-27T13:47:26+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -22,9 +22,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
+   "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
    "source": "The Hindu",
-   "published": "2026-12-27T00:00:00+00:00"
+   "published": "2026-12-27T09:53:48+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -34,15 +34,21 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Chamber of Commerce urges MPs to unite and work for development of southern Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2026-12-27T14:57:47+00:00"
+   "title": "'Kidnapped At Kumbh': US Man Lucifer Avery Lever Caught After 5-Hour Chase In Tamil Nadu",
+   "source": "NDTV",
+   "published": "2026-12-27T04:44:47+00:00"
   },
   {
    "lane": "Politics",
    "title": "AIADMK general council adopts 19 resolutions targeting TVK government, reaffirms faith in Palaniswami",
    "source": "The Hindu",
    "published": "2026-12-27T09:42:47+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "EPS Invites Defectors To Rejoin Party, Admits losing Votes To TVK",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-27T18:59:03+00:00"
   },
   {
    "lane": "Politics",
@@ -58,9 +64,9 @@
   },
   {
    "lane": "Politics",
-   "title": "BJP accuses TVK of losing major projects to Andhra, questions investment policy",
+   "title": "NTK seeks State flag, blames Dravidian majors for 59-year inaction; urges CM Vijay to act",
    "source": "DT Next",
-   "published": "2026-12-27T09:33:49+00:00"
+   "published": "2026-12-27T17:20:07+00:00"
   },
   {
    "lane": "Politics",
@@ -69,46 +75,40 @@
    "published": "2026-12-27T13:59:33+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Kanimozhi Failed to Get Assurance from Shah on Mekedatu: Minister",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-27T05:57:44+00:00"
-  },
-  {
    "lane": "Chennai",
-   "title": "Official apathy towers over Tsunami waves, feel fisherfolk in Chennai",
-   "source": "The New Indian Express",
-   "published": "2026-12-27T02:53:27+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Nearly 3 kg MDMA seized from Kottakkal in Keralam; Chennai native held",
+   "title": "Air Serbia operates flight with repatriated workers to Chennai",
    "source": "The Hindu",
-   "published": "2026-12-27T06:10:06+00:00"
+   "published": "2026-12-27T18:56:22+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "NTH opens Chennai facility to test taps, plumbing fittings",
-   "source": "The New Indian Express",
-   "published": "2026-12-27T02:48:17+00:00"
+   "title": "Form Internal Committees, Chennai Collector Tells Employers",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-27T18:37:43+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai: Angry residents turn up with cement to repair potholes at Alandur subway",
-   "source": "DT Next",
-   "published": "2026-12-27T13:41:04+00:00"
+   "title": "Track it, trap it, save it: How Chennai Can Manage Water Supply Amid 2027 Scarcity Concerns",
+   "source": "The Times of India",
+   "published": "2026-12-27T20:39:00+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "New flavours spice up Chennai’s Margazhi sabha canteens in 2026",
-   "source": "DT Next",
-   "published": "2026-12-27T02:38:36+00:00"
+   "title": "DPRs for four elevated corridors in Chennai being prepared: Gadkari",
+   "source": "The Hindu",
+   "published": "2026-12-27T20:30:00+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "AIADMK holds crucial party meeting in Chennai amid internal rift | India News",
-   "source": "Hindustan Times",
-   "published": "2026-12-27T06:29:20+00:00"
+   "title": "Kundrathur sees no end to bio-medical waste dumping",
+   "source": "The Times of India",
+   "published": "2026-12-27T19:04:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Intellect Design Arena to enter AI-led cybersecurity space",
+   "source": "The Times of India",
+   "published": "2026-12-27T18:21:00+00:00"
   }
  ]
 }
