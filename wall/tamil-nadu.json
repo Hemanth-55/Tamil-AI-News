@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-27T09:55:46+00:00",
+ "updated": "2026-12-27T16:52:21+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "National basketball: Double delight for Tamil Nadu hoopsters",
+   "source": "The Hindu",
+   "published": "2026-12-27T15:26:58+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+   "source": "The Hindu",
+   "published": "2026-12-27T13:47:26+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Redeployment of pulmonology professors alarms doctors in Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-27T12:15:00+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
@@ -10,30 +28,18 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "US man escapes police custody in Tamil Nadu’s Kallakurichi, caught after drone search",
-   "source": "The Indian Express",
-   "published": "2026-12-27T05:42:26+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "'Kidnapped At Kumbh': US Man Lucifer Avery Lever Caught After 5-Hour Chase In Tamil Nadu",
-   "source": "NDTV",
-   "published": "2026-12-27T04:44:47+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu to convert streetlights to LEDs to ease burden on local bodies",
-   "source": "DT Next",
-   "published": "2026-12-27T03:01:10+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "A 'will you kill me' message, birthday party and a break-up on cards: Here's what we know about Coimbatore techie's beheading case",
+   "title": "CPI(M) urges Tamil Nadu govt to cancel Rs 38-cr Madurai festival amid drought",
    "source": "Deccan Herald",
-   "published": "2026-12-27T06:13:15+00:00"
+   "published": "2026-12-27T12:46:27+00:00"
   },
   {
    "lane": "Tamil Nadu",
+   "title": "Chamber of Commerce urges MPs to unite and work for development of southern Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-27T14:57:47+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "AIADMK general council adopts 19 resolutions targeting TVK government, reaffirms faith in Palaniswami",
    "source": "The Hindu",
    "published": "2026-12-27T09:42:47+00:00"
@@ -52,21 +58,21 @@
   },
   {
    "lane": "Politics",
-   "title": "Kanimozhi Failed to Get Assurance from Shah on Mekedatu: Minister",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-27T05:57:44+00:00"
-  },
-  {
-   "lane": "Politics",
    "title": "BJP accuses TVK of losing major projects to Andhra, questions investment policy",
    "source": "DT Next",
    "published": "2026-12-27T09:33:49+00:00"
   },
   {
    "lane": "Politics",
-   "title": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
-   "source": "The Hindu",
-   "published": "2026-12-27T02:41:38+00:00"
+   "title": "Stalin, Udhayanidhi, Kanimozhi target TVK government over farmers’ deaths",
+   "source": "Deccan Herald",
+   "published": "2026-12-27T13:59:33+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Kanimozhi Failed to Get Assurance from Shah on Mekedatu: Minister",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-27T05:57:44+00:00"
   },
   {
    "lane": "Chennai",
@@ -82,9 +88,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Israeli Passenger Damages Glass Panel After Quarrel at Chennai Airport",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-27T06:21:29+00:00"
+   "title": "NTH opens Chennai facility to test taps, plumbing fittings",
+   "source": "The New Indian Express",
+   "published": "2026-12-27T02:48:17+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai: Angry residents turn up with cement to repair potholes at Alandur subway",
+   "source": "DT Next",
+   "published": "2026-12-27T13:41:04+00:00"
   },
   {
    "lane": "Chennai",
@@ -94,21 +106,9 @@
   },
   {
    "lane": "Chennai",
-   "title": "Gold Rate Today: Check Prices In Bengaluru, Chennai; City-Wise Rates In Karnataka, Tamil Nadu, Andhra, Keralam",
-   "source": "NDTV Profit",
-   "published": "2026-12-27T02:47:30+00:00"
-  },
-  {
-   "lane": "Chennai",
    "title": "AIADMK holds crucial party meeting in Chennai amid internal rift | India News",
    "source": "Hindustan Times",
    "published": "2026-12-27T06:29:20+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "Vice-President reiterates India's commitment to the welfare of Sri Lankan Tamils",
-   "source": "DT Next",
-   "published": "2026-12-26T14:01:42+00:00"
   }
  ]
 }
