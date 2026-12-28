@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:30:15+00:00",
+ "updated": "2026-12-28T20:17:47+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,132 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
+   "lane": "AI",
+   "tag": "NVIDIA",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy.",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+   "lane": "AI",
+   "tag": "OpenAI",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Cricket match squads | CSG vs SLST, 14th Match, Tamil Nadu Premier League 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVBIYmlzaVZxMXlDYVZsa3NIeGJIdWYwbXNfbXZyMVZDbFY0STV6S3REN1pydTE2NG5BOW5fS01VcVRpME02RWp6SE54bDdKLURzLXVSeGVDb0g0RWhFalM5UXV4eU5JLWcxejJuZjJDTkdJd0xUcVJsTHR1bExvVDV2Z3VCNHI5UEFKbjNTTVpFSnFka0liazNQM21xNzBNSEFJV2p0bXZGZw?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Cricbuzz",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Tamil Nadu cagers script history to clean sweep senior national basketball championships",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDVHcGdJTFZScEdJSGRCaG1LRkpnaG5WWDZJTmY2TmhHNW8yVG8xdm9rWGVlSk0xZ3V3V1RWUlpGa0hjQ1ZyckxSYnlTMW9nRFNtdFFCUjI0ZUxxYUQzUDc4WHFGd21DODB1TUZpNk1EaE1RckJqaURxTGdGMFR4ekh2Snd5amQzNU1tWnBCdVlobHFlX19EdXM0ZkdCR3p0TWQxd2dOaEhHWXJqUFJGZDJ1MWJFVmZ2QUxOWXRoZVpPdDRSeGJiczJIMTBqNWpBNUVmXzZNRzluUWVXXzV6cWRPQUFUd9IB8wFBVV95cUxNUE5sbHFFUlhnRE0zbXIzeVFTTWtQYjU4MFV5N2FIWXM1THJEM2t5Y0M0T3VNNkhxTG5oRVAtWHV1XzdnMThKSmw3aG5zNTBscmpmZW0yR1Y2THVqWllSNlNkNjFCbHVnYlNiRGhCa0Y3ckM5RzVVY3VyWmYybFJITDJHSTc1c24zUHNQYkZ2VEJCdGp2VW1UdzJRRXIxYklBdG1ZdUhkVXhIX25NVDRzU1lINFJfbEhMWlRocjEzTkVKejhOYUNBTnp6aVZMOVVQSVFCMlVCd0pjSGpoWmN0SzlOZ3RGV0YyXzhoS211cElTWTA?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "The New Indian Express",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "MLB rumors: Yankees fielded plenty of trade calls, plus Cubs' post-lockout targets and a Cardinals priority",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVURVak5NekI0YzhKSU90N0lfam9uZGFMa0JmZXlzWnlDU0RKa0lFZHNYT0tqT05lS0NaUjVCZnJMbDh2Q0hWb3JOTTBqVWZnb3JnZ21GN1Y5eUU1bUY5QlRibEVwUHVISjF6MXZhczdHbmNxdWplUVZ0QzNDbkQyUS1CUGFqMDlJNm9YRWpoOGdwZGpFYTFYSUxHVQ?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "CBS Sports",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "CBS Sports",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Will Vaibhav Sooryavanshi part ways with Rajasthan Royals after IPL 2027? Report predicts ₹30 crore mega…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjg2a3U4UkNXelYyYXNBbjV0NXEwMVdlYWhtQnc5azV0X3dSbU5DRnRaT3dMa2NDLXFpQ0JIbU9LQVdPQk90ckpLbWpQZW84RkxXem5TVjlEWmJTTjVkZm13NTBSbTBmU0FhWTZGSjN3SEpPa2F2alB4OFR5Tm5nUGV6aU9oSXFQQnpuSHByYXhPdUEwaURud24zcmZQdw?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "David Miller Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGLW5EWXI5dDlGLWQzb0tFUktXOGRybWd1YXBRTkxVN0V6eTE2NWRXMEprdURIOFJxbGR2Q2xLVTZ5Y0NrT2RHOC1EZmplOGxhTjRIZ3dTS1BtWloxRUhvZlBhQnUwZWFaelVqMDZReFBtSXNzMnRVSw?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0ei1kcTZHQUlLLTNQaHoyWW81RlRudE9OWXBEeUpRYTd0UXRvb3lUTXhneGUxSm9IbFBMQWEtR1hPbHFscFFDUjNsTmxnaGFGaW1wTHpTdTFtVjN5bkZHN3B5eDl4allR?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "BBC",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "TelegramMessenger/TinyASR — trending automatic speech recognition on Hugging Face (1,030 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B — trending image text to text on Hugging Face (12,103 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-28"
+  },
   {
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "summary": "",
@@ -242,132 +368,6 @@
    "tag": "Europe",
    "source": "Yahoo Sports",
    "date": "2026-12-25"
-  },
-  {
-   "title": "Pelican brass band Christmas carols — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF — trending image text to text on Hugging Face (1,085 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool…",
-   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal…",
-   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5",
-   "lane": "AI",
-   "tag": "Meta",
-   "source": "",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "OpenAI boss Sam Altman calls for new AI watchdog",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTVORUtISTFFRXpzOXVtd21aN3JFZ3lOWW0zVVR3ZmQ4a2M1VV9wcEVmZUhmNHFQeWh3czd4M2dicmdFaUVKYUVNd01WZkg5M0dwSmdNY2U4OUt4eXM4VnJxS0xQLWxEVmZXZHNpek5qeFA5ZklmandtelE0TWFEWlZkR0ZMOTItZEhLZHhjc2NtY0p4NGc?oc=5",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports…",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "SDAT invites applications for ELITE, MIMS and CDS scholarship schemes; January 31 deadline",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVRYbWZPTFllVDhkNFZqS0VMdGwtb3A4VmlXV21rMHd4T1BocnJRaklBcjdPMjF2Vmw0T09jZWdLLVNPVHFhV2laaWRNZnBxSnNidFk0anZkdnRUR3I5dm9RbGdqc2VKQVdtckNFRE5Jd2pUaDJlbGhCVUViOFE5VlRWUWdBNlk2U1VyeDQ0dkVvMjdZLU5LNG5vbGZqdzc5anJMR3FmZ2FiMlNUUkFUVjRLdGlEZm1nQ0M5TnQzN05Rb0RTdGpVdm5MNFdPQW8yOFB4WHZpR2hqZ3pIa0lxVmFMVzhwQzA4Ul81SkNSTnV4YjhhT3fSAfwBQVVfeXFMTnpJOHBoVTkxamdmOEptMWhoV3RGY294cjNSd0NOTG9sU21uUVdubHY4LWhsdzdQTUdZaFRJMk1IT1ZpcVBkQkZhU0ltN0tZMWFkbXBRYmdQWGRvTWRkbFBRWk5IVjJySEI1Y190UkdYQ0dzdnZ0QWdqeVNLY3NHc3ZwbGltVkRqYWQ2bi05cElIVnhXYVVEYldTWjFFVms1TkN4VDk3X2JjbGJaZXYzNlcxMERpa2xFdEFsWjRjOUFQZVpCZDJOLWV1QkhXN0RoTk9KYllxcWdDMGxFUzdSWUVlYy1IUVBFSEl4eWlWYmxtSjhEZWgtcjZhOGpN?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Sportstar",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "TNIE Impact: School education dept releases Rs 12.50 crore sports fund for school students",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3ViSXRkV0tYUVg5SjVYSDdVcWxGaW9qbWU4b21paTRPMEFSZ1FIek84V0czQzh1bkZkeUVwYmE2VkplVFRwMHVfUHZzQ0h3OUY3emxLRzdFeC1ZNVIyMy1SU3lvckxPSGxOUjJJcFo4SHp1WnVUZFZsSWNUcEVnVk9RY0M2WEdtLWE2WHdFcWc1NnM3QnlJWThNX3RHOXI1UjBRNHhyVVBRcnZLS1Z5WWlUTUNqZGJ0bDFHRHFkSGluWHc5V1lMRHktbTdpOThWd3ZQdkh3dkc4WVIwOXJjVjVDNDR0d9IB8wFBVV95cUxQS1VBajdMalpKSGtHbGdyd1AxVG5QY1llb1MzNTZPM3h6NkRkRXBXa2RQaExTeFJmdTFXaEdySzlwMkdlZmROYWM1aDNub0FqUFhOU3B2cGhvZnhOckQ1Q2FyczhyWm1RTUxaVmZsclNYTFFnU2xGNWJWdHRFelJTVXlJTGZxblVKZUVNRGtQXzBLal9MaGR0eHgxaldxNkw4cnppWVZ1WFctdmdLVy12TzdVUmk4TVF5dFZqSnpNcjdvWUlBY3AwbFlmcFpxeVQ2YmwwdDRUaXFYU0dDV1A0TE14Vjk1UVJuaXRfSGxwUk91S1k?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The New Indian Express",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTM1ZEdxRUw5bm5fNEJKTWUwMFF0ak8zeHhnel9QOXRaT1pFTDR1YlFEMHBsdEJSVFZ2WndVaC1FWFc5dXFqVkQ1ODNnVzR0eDhZeU5RVHlxbjNjUmU3cmQ4TE96Z0lzamEzYURuUTRpbXYyTUhjOUwxTHBRUjZoS2hUXzRCenN3ZjdkM2RyTmo3bnRxaE9OSGpGRUxOdw?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "ESPN",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTZtU3hrOUxIdDRDaVBxOXhLTVUycmhzcGdZUHNMd3ZZX3k1NHpicG1jLTAxZU1lZXJfREpvNkJNMWZQdGU3aTFmcV9Kd0s3ZmFxeXFqUVozSkk2V3A3ajZWQzZTQ2JxWkZMcEZJa1djRndkeEEtMnNWbHFQQTdtcXl3Tm1haUZ2QXRvaUFuWktHaW5FUjl1NkhiV0J2MDBqdUJsR1dsVU4?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "CBS Sports",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Spencer Johnson Auction Price & Team - IPL 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RelZobkZINmlJREc5VnZaWVpNeE84dHhhS3JJUFE3VDI4bUpOQ2xFckF1cERUU3Q3eVR0RDNTcVdLNFk2T0NJUGhiYmtLeFRWMDNhOFhLYjRJWG5mWjRDczlPd3VlLVp3NkpIeERaR2oxOGkwNFVXNW1R?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Gerald Coetzee Auction Price & Team - IPL 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vd2xpSHFFdW1QUnBTMHJ6aE51N1NnZGVOV0x5X0htTVFmbW5RS3I1eVhBb3JKTkFwVG9PakdjM01LV1NmWUxSbEJUVkZDb1RiNHpZRU9Pb0JEYjE4ZFFiUXZ4WnhPLW43Um96dWFFcW1VU0VOWjhGeHhR?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVc1eEJNTDhhX0dERHhFRGx6SEQ3anVfRXhwR2J0eXZha2dGS1ZhMXUyOElWZWZjVm9rYXpCbTAtdG8wUTl1TFBRWlprNDhOR1FTSlRYWHdOeXdURmpPeHNNMlJGd0loeEdMV2hpYU9ZUUhCcE5aa0VZcFZGbEVyZzhn?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "ESPN",
-   "date": "2026-12-24"
   }
  ]
 }
