@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:29:51+00:00",
+ "updated": "2026-12-29T19:03:43+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,123 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code…",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "lane": "AI",
+   "tag": "Google",
+   "source": "",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard…",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
+   "lane": "AI",
+   "tag": "Meta",
+   "source": "",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Tamil Nadu wants to bring back athletes who left the State for want of jobs: Sports Minister Aadhav",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbFFDLXMzZzE1VWJMeUZDUE5WWXBNbkRmOTJRTjd1dXNub2w0NXdxOTdzbTUtMlBPQUJuX2tPWHg4QjdhdWU0dzl4MXI5WHFTdWEzOTVLRWtwNlZLYlZJUG1GQWtzSjR0dXVOdXNPRkF2Ym1SWUZ4c0xvWXdMTUV6eTlWMXpaQnpKZHhHdGJ2bDFsN2I3UTNMLVgwcnJjRk1GOENHUmxoYVVVOHF6RHR0aXhIUk52aUZVejl2X3hkbjVNZ1FQSVY3QXdOamUwOURVYmthQXhLcFVQWWxZemp4a3JfUdIB6gFBVV95cUxNZzE2NFV4c3RVVndRS28xUTgxWmxSNUtkU3J1cEhZT0prT284N2ZCX0JQckhIMUlKbkNvYnpMdDQ2WEdlb0Z6cUx5NTk3Nzg0Qk9xSTJJei1OcjExYklVNDNSSG53SUFaR09sSHpwdDlpRmVNQmhxX0dSUGExc1doT01oMjJmNk9oWjBQZTQ5UnE5d1dEblhodmRWamVZbk03SjN5WXp5UzFnMUdOZTlWdzFpXzAwUkJjVXJ0RFllZlE4LXVJdE9EaHdkdGdOcUpQNS1mazNXS1NQNV8zQWZqc2FnVnRFZGZwSGc?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "The Hindu",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Dream Olympics’ gets a boost: Aadhav targets National Games top-three finish after basketball double gold",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeWNpTE95dDk2a0Z5ZFE2TWxOeTdHQUdKZkExQzVsM2wzUlJSVEdyRlU2S0hhUVdFX1hfc21vM0xYVXZpNVpnUW9tX0pDcVg3MDBIbmlxR2lYSDVVUi1teS1GQUo1cGtNcHh3R1NwWW9mR1dPYldhbkJDWUlyNlp2Vi1rOEp5S1hqY3M0T29VSzhCSFYtR1l3RTdHaWtubWRkOHlRSm95VDdFbGM0TXlNSmJhX3dLY2dWcUpmRkZjRW03LXp0eXp2V2UwRXpqNW5nRlFtcUlSY9IB5AFBVV95cUxObmJ2bXMxSzZhaUxsM2JldUF2UTlGX0VQWE9zcm9vb2tFTVpqdVEzQXZNODJ0RDNTdmFxSkRGd3lveElhQTdqYWc0MzZHUTlzSnhWdzRxcUJUajFMNzJBVU9HRkdHVEZkdElKXzljZjRGSkV3RmFnRU9qeTU0NlZGMTlRVUpFbmY0NlhCSENHV3p1WWFGZW8zQXZ3M3BXV2tYdFVrQWFSRlladHBnR0M5ZzZyMl9acHRpb0ItcnhCWEg5S2RnQ2VFMHE0SGU4M2hyZDNTZXdyYTlOSTlMWFpXejV3OFY?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "DT Next",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "NFL Panic Meter: The Patriots' loss to the Jets was beyond ugly",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXEySlptYzFrRDJHQXNmSTlIT241X2tVYmJna2hjMmVNdGhWcHJOdjhNZHJuTlpGekNpVTZQMWxSZXBlLXpBNUJvYVF0c3NRWUctaUpxU3h0azBETDhWVmpDODdTZU1aNXJVekxndjlxN1ZrUmVOcVpXWTV6bmFDSm5Ed3k5TXN5OW5BdlJNc1N4elJkdE9iLTh3S2MwNk0zQnZBdGt1NUVVblFFTndqZzVqVQ?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Yahoo Sports",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Conor Orr’s Week 17 NFL Power Rankings: 49ers Remain on Top After Second Loss",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWktRUEZpVXRUZVdBOEtCcS1oaTQ2T2xSVlVYLU9saVp6RlVia1otaUJURXNzNnQ4NXctNmxnU1hZOUtOWEE2eXJ4d0o4VFIwTnNRZGJCWmRCZHNROGZNMThFQXVTdEtpUTdROTRvOGFrWWZkeUpQUkNsRm1GTWZKUlFTZG5rdw?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Sports Illustrated",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Romario Shepherd Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NbGVHa2NaZlNDb2tyaWd0d21qb0hKUGpxUFp6WkdRTDJLTUJNU0FaOXFCeVl4NWJ4QTI1Q29qQ0JHQjNxVGItMFR5dmo4cDloSUF4MHFJTy1LWUpwdUFfLVJiM2YwdjdlTElVSFNJQnNydklhSlg1NUZB?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Rajasthan Royals Squad - Auction Tracker IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NbWJ3THNqS1RGT0N4TExJRWgtSVN3T3I2Vkt1cTEwWC1Wd0lLQjZ2dXlQNHpHTUlmaTNHcXNZQjlYZ01SRWMwb1lRU282VU5obTgyNXc3cExiVXJFVDMyNTF2bWtENjFHRUg0UXRROXBwS2M?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "U.K. to ban unlicensed gambling firms from sponsoring sports teams, including Premier League",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVJ4YnF5NXRuWm8yR0lJQU1uY2xSTEdTWWZ2M2szSHdydm40YnNPZnJ4OFpNTmxnendmLUNfOUxFM3lZX2c4VTVkSmtmWkMwYVBrUHhaaEo5cU5xRmgyOVBEaTMwRVJrY21PLWhPUVJ5dEpTbk03cG10WkxMYUJNQ3NlTFdWQTYzTVhBa3VaUnlNRW1ibC1md2pTekd0R0w0dEFQMGZycEFxM3JFYV9hN3pjRmY5anBBOUdDakJsalFZejdsNmxrT25aQjE2aHp2WTlrcVdONkU4bEw5eTJKakFR?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Sports Business Journal",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "neuphonic/neutts-mini-1 — trending text to speech on Hugging Face (708 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-29"
+  },
   {
    "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
    "summary": "",
@@ -251,123 +368,6 @@
    "tag": "US",
    "source": "Yahoo Sports",
    "date": "2026-12-26"
-  },
-  {
-   "title": "IPL's Sunrisers Hyderabad interested in buying Melbourne Renegades: SRH contingent headed to Australia as BBL…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2R6LXhja2xIcUN0OVF1TkUzMWdHVjBtMXNJcEhzRGU1RmZWSHdUaXVrYmdRTHpNdlgwZklKcGYwY2xRaW1uTmkxUlRUdDhWbVlaQW9ZU0FQdmgzZzh2aTBkTjFsUWJWUU5hQ1RkMzB2UXRQdDI4UE5BTzg4NVNJcUtCYThsVVJHWmtaTXFQMEFSS1F4NGVwdWc4LUZMN1Iz?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Alzarri Joseph Auction Price & Team - IPL 2025",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QRzQzQVUzbnNxdGNWN3gzNmFnNmZWQjJMVFJsMDdZNEJaQVppTHhOeU9CbjY3N1llUldudXZnUXFOYkxzRVhZT2JMNUQ2eHU1TXNRS2hOWXB5dmUxRndRcUphOHROc01LVDg3My1wdHNSNHZKRnRRVUxn?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQVVtdm13bXVocThFeFdkYk1oYzFwVTA4aXJjY0M0WlllSEJUTkVPWHBMTG1YcDNaWTNxUHEwM2RfRDA0SWpuVVp2OFVQZkJQMDg2SE1DWmNmdFRsSExPMWJLM2czVFFFSjBlbEY3a1FwTi14eFpSMEcxVjVKYWF0aHg0cHo3UzBhRkZhdk5oYUQtUDRuRWVRaDdvUGpkQUJXZTBwNVgzLU5uVXNzMnhtSG1kcmhBakh4Y3Y0dlltMGVSUQ?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "The Guardian",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Newcastle join Premier League race for Eintracht Frankfurt striker Younes Ebnoutalib",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHVwMmUzLWloSFlqeDNhUm9IZmRPaDljYmtab0lZLThKLU9pSGQwa2NNaHd1SUZnT3NHNlFCTnJxenVqU0V6S0M1QTBRY24wTGNyNGUtbGZ2ZU9Od2VXNDFJX0dCaHhiZHZDLUY4a2RtUkNLVzZVUThoUVJDRjBGNHg4ZFMxZ3NRaGpoR0RneXdPWUIz?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Quoting Sholto Douglas, Anthropic — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview — trending image text to text on Hugging Face (2,799 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Tamil Nadu govt. announces sports jerseys for Classes IX to XII, blue uniforms for Classes I-VIII",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSmtVd2xLWVV3VV9hU29mNlBhUWRkX04wZGo0cGVYY0NLdEp3ZmVpVDVMLVZjTXJVYURjY3J1Y1VsQnh2bEI2TzdaeGxFczJ0MEMtaFFlTUN4cG9TWnEySklSYTJkblhUMm5PZHdwNFo5ZzhGVnd5anpaZ0xQOWZhZjZockpzMlBKM1J1TklKamVYZkZGemhlVk93ejVHMDVhSXNNNXRxZGZZamc1c0syNU9NRFh4MzZTWERaY3A2by1DYi0xZ1E4cjNyVWwtbXZhVk9zR3JnVmJ5TjcwSUJVWnRXQlpVT0RzcTl0OUE2aURKSndQWkZ6czh30gGAAkFVX3lxTE0tSHk2REVtc1RuTXJFRzIwU1dXZFMwU3NJLUFUWjRISV9oQnFHZHBRYWpkcHFjczA5bk9EZGZLemVVRkR1d1BSNE1DVUNISkZkYkxXNXNqRFVJQ0h5UXZwMDllOFNvTHUzLVNJMWhjekVRODJmZExUWFctSndscFlBNjhMbmdqdUdjaWZ4RGJFM3I1eC1sejNreDBXczQtVzM1ZWJYVWRyUGlNMHRXS2otS1JWYVV1aXlURFdLUkxWZ1dzVW1LcHgxTk9EQWVFWnJmeU56cXpVdHA0bWR1b1NjczdzTzl4WmZmU3ZNSktfajNiRDBLcEMzZjRQekMyczI?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The Hindu",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "TNCA president Srinivasaraj: A second stadium, either in Coimbatore or outskirts of Chennai, definitely on…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZFMzdXl5Zjl0R1Z3WVRpWGF5X2FXYVpSVXBtdUhieldGeF9za2p2T0xkd1ZFeVdhVzhYZVc1eG1Ba0lyUU85TF92ems0WTB3Q1FhaGg0UTB2bjB4TXlqc19aVmZiNUVpSy0zVkxuS1o5N0dzQmpMTWtkeTc3cUN6SWQyRDBuVzIwUmdWRlM0N0Z0MDU5YllmQV9QRUNna1NWSVJBalFGZDk1VXBRdzNwMGZDQjlJWUYyc3NfNC0zRGxIZktEVGFDN2ExMGZQSDE2NjAzZHgzeFJpVnNBVE5EMzB1RHQ3aG1FelZCWGxXX1dhamxoTENJOVJPUUpielgyT1HSAYgCQVVfeXFMTVRLZGk3Snh4Mnk2RTdURF8teFVhaFowSGdBLXR2UU9xYnJLZHNNakdua09JNUg1ZnM0a0JQQTZ0ajVzTGNUd3podXhQeTY3dFQ4SEQ0bTlYU0xpVGotWURERjkxQVdmU3dwbWJEejh3Y1RYbWhqeVFBWDBrbGVoamdiN1RsdWZhNkNFVFdTN29WZmRYc203ZUduZ3dMOEI4MmVUb1h2SVNpUjMxZVF0R2dLaHlXMnZTTGRrdWJ2R0VOaUhENTZhcEpGdC1nQ3hvNlRxTHI5S0tZZEpnVEhjTDJVRUFyVUxwX3Joc0x3TTkzNHhCU1RKdE90VGNkX09vRjA5NERsOUFp?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Sportstar",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "MLB commissioner Rob Manfred claims financial loss",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHI2R0JiSjlXSTJNU09KUWxBdkNSeUNUMHNsa2VmTnRocFE0QWtlOFhKQVRxdUJyZW5md2xubU1ERnR5RXY0ZFBrcFNQZ2dxRW1XdzJyTXpwb2d3OWsxMDFxbFN4TFBoX2FGeHNsc3YzS0RGcktJUzNGUVAwdmk3NzMtWE9OYk9wN1ZjM3VLTVhiU3R0dlc0X2F1elp6RG44Nmc?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "Yahoo Sports",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Claim $3,100 in Sportsbook Bonuses for NFL and NBA Christmas Day Games",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTB6RFdiQUo2a3FaRGRkcDFFSzcyTnh0RmlFanNLbXEzTEs1R202b3RmMlB3eTViMEltRTBHb01zblVUQ2RLLUR0TU5kRXd2NDNLZldGb1pORC1mMlNqOExwdkt3djFUWXdGT21PSjNDTHZkRFViLWpiTGJFWWc0Zi1YZWZmdExkXzhaNmxJcElwb1dMN0FzWTFEREFoa2YwTnQ4TzNhWlhfZ2VqZlZsMGt1a3pkNXVQMnl5WUZ5UWMxOHJTcTdzTkhGRQ?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "Yahoo Sports",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Cameron Green Auction Price & Team - IPL 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDd2hIN045Mjk1Ym5wcUFkODF3UEo0V29HZUtQWDlteVJhM1FqVWFXakc1X2xvZkZheUhrU0Q1bjFYTzlzNTZkZjNRcUZia2stbnF5MUtzV1JmaERmSU1ubGFXRVlzZVFfaXdmUDVJbnh1V2RYZE15Nkh3?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Cameron Green Auction Price & Team - IPL 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tR053UTlDaVpVRWdLNEV1XzNfdGFuTy01N2RyS0dKbFUwSzZvYUViRXVQYk5XaHlDVm43MGR4dTRBT2QyS2RYbGxxWVQyWG4ydHNOMzhXaWJvMFAzNHUxLWlNWVN6V3VyR2FpUzhIbGk1dGxfYVF1Z09R?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-25"
-  },
-  {
-   "title": "UEFA Champions League Quarterfinals: Real Madrid, Barcelona, PSG And Arsenal - Weather Forecast And Betting",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUJwUUttMUZUVGtwNnlwUUxLbTNTWGQ2d0ZGRDlyd0U1WUZySElWYUQxdExLZ0hMdG1wVUlxZFpSSjZJb21UMTAzTnBSMUR1YV9OVGFkTHZRS3p5R2tteDFWVFFWSEw4OEJhMjNwR09hWGJzb3lsc3NvWnhNLWZLRXFlMHR5Y1loRTBMN0Fva1Jxb0k?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-25"
   }
  ]
 }
