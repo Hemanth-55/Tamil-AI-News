@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-28T20:17:49+00:00",
+ "updated": "2026-12-29T03:09:45+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "At Vijay’s all-party meet, Tamil Nadu united against Mekedatu dam, divided over a Pongal guest",
+   "source": "The Indian Express",
+   "published": "2026-12-28T23:50:09+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu all-party meeting, chaired by CM Vijay, adopts resolution against Mekedatu",
@@ -10,33 +16,27 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Nine polluted river stretches identified in Tamil Nadu; Adyar, Cooum among most polluted",
-   "source": "The Hindu",
-   "published": "2026-12-28T13:59:14+00:00"
+   "title": "Parties seek more drought relief, object to DK Shivakumar invite to Vetri Tamil Nadu Thiruvizha in Madurai",
+   "source": "The New Indian Express",
+   "published": "2026-12-29T02:21:45+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Vergalai Thedi: 100 Tamils to embark on cultural tour",
+   "source": "The New Indian Express",
+   "published": "2026-12-29T02:26:01+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Only 23% of Tamil Nadu government employees file property details; may affect promotion, confirmation",
+   "source": "DT Next",
+   "published": "2026-12-29T01:42:38+00:00"
   },
   {
    "lane": "Tamil Nadu",
    "title": "Intense prep, teamwork and collective effort behind Tamil Nadu women basket ball triumph",
    "source": "The New Indian Express",
    "published": "2026-12-28T18:38:47+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "'Harms National Unity': Tamil Nadu Adopts Resolution Against Mekedatu Project",
-   "source": "NDTV",
-   "published": "2026-12-28T12:44:58+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu all-party meet unanimously opposes Mekedatu dam, to seek PM Modi’s intervention",
-   "source": "The New Indian Express",
-   "published": "2026-12-28T12:07:53+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2026-12-28T13:52:29+00:00"
   },
   {
    "lane": "Politics",
@@ -52,39 +52,21 @@
   },
   {
    "lane": "Politics",
-   "title": "Tamil Nadu: Violent Clashes Erupt Between DMK And Congress Workers In Thoothukudi | Videos",
-   "source": "Hindustan Times",
-   "published": "2026-12-28T15:12:09+00:00"
-  },
-  {
-   "lane": "Politics",
    "title": "DMK, Congress workers clash in Thoothukudi over alleged burning of Rahul effigy",
    "source": "The Federal",
    "published": "2026-12-28T15:15:47+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai inspector wins gold at All India Police Duty Meet",
-   "source": "The Hindu",
-   "published": "2026-12-28T14:01:36+00:00"
+   "title": "Gold Rate Today, December 29: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+   "source": "NDTV Profit",
+   "published": "2026-12-29T02:00:01+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai Struggles to Attract Young Professionals Amid Nightlife Gaps",
-   "source": "The Times of India",
-   "published": "2026-12-28T19:38:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Meet Pranav V, the newest World Rapid chess champion from Chennai",
+   "title": "No lift for months, Kargil Nagar unit residents in Chennai soldier on with a steep climb",
    "source": "The New Indian Express",
-   "published": "2026-12-28T18:44:49+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "SC orders extension of status quo in late actor Sridevi's Chennai property after mediation fails",
-   "source": "The New Indian Express",
-   "published": "2026-12-28T13:32:11+00:00"
+   "published": "2026-12-29T01:55:35+00:00"
   },
   {
    "lane": "Chennai",
@@ -94,21 +76,33 @@
   },
   {
    "lane": "Chennai",
-   "title": "Chennai: 938 cases booked, 958 arrested for smuggling ration goods, LPG cylinders in 2026",
+   "title": "Just 4 child labour cases registered in 14 months in Chennai; experts claim under-reporting",
    "source": "DT Next",
-   "published": "2026-12-28T16:31:33+00:00"
+   "published": "2026-12-29T01:45:36+00:00"
   },
   {
-   "lane": "Tamils worldwide",
-   "title": "SC Chandrahasan, OfERR’s founder, passes away at 84",
-   "source": "The New Indian Express",
-   "published": "2026-12-28T02:46:54+00:00"
+   "lane": "Chennai",
+   "title": "Check out petrol and diesel prices in Chennai on December 29, 2026",
+   "source": "DT Next",
+   "published": "2026-12-29T02:33:13+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai faces summer in December: Poondi storage plunges to 3.65% of capacity, 17% in Cholavaram",
+   "source": "DT Next",
+   "published": "2026-12-29T01:43:06+00:00"
   },
   {
    "lane": "Tamils worldwide",
    "title": "Vice-President reiterates India's commitment to the welfare of Sri Lankan Tamils",
    "source": "DT Next",
    "published": "2026-12-26T14:01:42+00:00"
+  },
+  {
+   "lane": "Tamils worldwide",
+   "title": "SC Chandrahasan, OfERR’s founder, passes away at 84",
+   "source": "The New Indian Express",
+   "published": "2026-12-28T02:46:54+00:00"
   }
  ]
 }
