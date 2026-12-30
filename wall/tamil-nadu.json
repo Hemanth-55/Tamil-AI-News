@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-30T15:53:17+00:00",
+ "updated": "2026-12-30T19:30:35+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu declares 30 districts severely drought-hit; eight moderately affected",
+   "source": "The New Indian Express",
+   "published": "2026-12-30T07:39:47+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+   "source": "The Hindu",
+   "published": "2026-12-30T19:11:06+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu govt releases GOs appointing Special Advisors to CM Vijay after seven months",
+   "source": "Deccan Herald",
+   "published": "2026-12-30T16:54:07+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
@@ -12,37 +30,19 @@
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts",
    "source": "The New Indian Express",
-   "published": "2026-12-30T12:18:27+00:00"
+   "published": "2026-12-30T13:49:28+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "All 38 Tamil Nadu Districts In Drought: Why Sadhguru Says Dams Aren't The Answer",
-   "source": "NDTV Profit",
-   "published": "2026-12-30T15:26:01+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities",
-   "source": "Deccan Herald",
-   "published": "2026-12-30T13:25:03+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
-   "source": "The New Indian Express",
-   "published": "2026-12-30T14:38:31+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Ballari baby-trafficking probe widens to Tamil Nadu, gynaecologist arrested",
+   "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
    "source": "The Hindu",
-   "published": "2026-12-30T14:45:37+00:00"
+   "published": "2026-12-30T18:40:00+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Congress and DMK Find Common Ground Over Justice Swaminathan",
-   "source": "Frontline Magazine",
-   "published": "2026-12-30T09:48:51+00:00"
+   "title": "Chief Minister Vijay allocates Municipal Administration portfolio to Aadhav Arjuna",
+   "source": "The Hindu",
+   "published": "2026-12-30T17:27:38+00:00"
   },
   {
    "lane": "Politics",
@@ -52,9 +52,9 @@
   },
   {
    "lane": "Politics",
-   "title": "DMK MP Veeraswamy Slams 'Vetri Tamil Nadu' Event Amid Drought",
-   "source": "Deccan Chronicle",
-   "published": "2026-12-30T07:54:41+00:00"
+   "title": "Political tensions rise over Congress DMK feud as Tamil Nadu faces drought and legal challenges - India Today",
+   "source": "India Today",
+   "published": "2026-12-30T19:11:04+00:00"
   },
   {
    "lane": "Politics",
@@ -64,27 +64,9 @@
   },
   {
    "lane": "Politics",
-   "title": "Tensions rise within Tamil Nadu's Super 6 alliance as Congress accuses DMK of BJP support in tiger authority election - India Today",
-   "source": "India Today",
-   "published": "2026-12-30T14:00:41+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
-   "source": "The Hindu",
-   "published": "2026-12-30T05:20:28+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai Police Commissioner Amalraj promoted as DGP; 10 IPS officers elevated in Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2026-12-30T15:11:26+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai Police Commissioner attends public grievance redressal camp at M.K.B. Nagar police station",
-   "source": "The Hindu",
-   "published": "2026-12-30T14:31:37+00:00"
+   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
+   "source": "The New Indian Express",
+   "published": "2026-12-30T14:38:31+00:00"
   },
   {
    "lane": "Chennai",
@@ -94,15 +76,33 @@
   },
   {
    "lane": "Chennai",
+   "title": "Tamil Nadu water crisis: Poondi shuts sluice gates at 3.59% as Chennai reservoir storage dips below 30%",
+   "source": "Deccan Herald",
+   "published": "2026-12-30T16:38:47+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai Police Commissioner Amalraj promoted as DGP; 10 IPS officers elevated in Tamil Nadu",
+   "source": "The Hindu",
+   "published": "2026-12-30T15:11:26+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Beyond Chennai, a new model of economic regions",
+   "source": "The Hindu",
+   "published": "2026-12-30T18:46:00+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "From Moroccan nights to open-air carnivals: New Year’s Eve celebrations in Chennai",
    "source": "The Hindu",
    "published": "2026-12-30T10:43:49+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "GCC signs MoU with Indo-Swiss consortium to develop sponge parks in Chennai",
+   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
    "source": "The Hindu",
-   "published": "2026-12-30T13:32:40+00:00"
+   "published": "2026-12-30T05:20:28+00:00"
   },
   {
    "lane": "Tamils worldwide",
