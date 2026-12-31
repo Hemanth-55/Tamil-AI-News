@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-30T19:30:35+00:00",
+ "updated": "2026-12-31T02:17:52+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "70K cops to ensure peaceful New Year in Tamil Nadu",
+   "source": "The New Indian Express",
+   "published": "2026-12-31T01:59:47+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
+   "source": "The New Indian Express",
+   "published": "2026-12-30T14:38:31+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "RTI effect: Tamil Nadu GOs on appointing CM’s special advisers released",
+   "source": "The New Indian Express",
+   "published": "2026-12-31T01:43:03+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu declares 30 districts severely drought-hit; eight moderately affected",
@@ -10,33 +28,21 @@
   },
   {
    "lane": "Tamil Nadu",
+   "title": "Cauvery panel directs Karnataka to maintain water flow to Tamil Nadu",
+   "source": "The New Indian Express",
+   "published": "2026-12-31T02:07:58+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
    "title": "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
    "source": "The Hindu",
    "published": "2026-12-30T19:11:06+00:00"
   },
   {
-   "lane": "Tamil Nadu",
+   "lane": "Politics",
    "title": "Tamil Nadu govt releases GOs appointing Special Advisors to CM Vijay after seven months",
    "source": "Deccan Herald",
    "published": "2026-12-30T16:54:07+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
-   "source": "The Hindu",
-   "published": "2026-12-30T05:49:04+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts",
-   "source": "The New Indian Express",
-   "published": "2026-12-30T13:49:28+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
-   "source": "The Hindu",
-   "published": "2026-12-30T18:40:00+00:00"
   },
   {
    "lane": "Politics",
@@ -46,27 +52,21 @@
   },
   {
    "lane": "Politics",
-   "title": "Orders appointing TN CM Vijay’s special advisers surface after seven months; Udhayanidhi hits out",
+   "title": "Editorial: Vijay's trial by drought",
    "source": "DT Next",
-   "published": "2026-12-30T10:44:16+00:00"
+   "published": "2026-12-31T01:30:00+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Political tensions rise over Congress DMK feud as Tamil Nadu faces drought and legal challenges - India Today",
+   "title": "tensions rise between congress and dmk in tamil nadu amid allegations and political fallout - India Today",
    "source": "India Today",
-   "published": "2026-12-30T19:11:04+00:00"
+   "published": "2026-12-30T18:47:59+00:00"
   },
   {
    "lane": "Politics",
    "title": "RTI reply reveals appointment of Tamil Nadu CM Vijay’s two special advisers, sparks a controversy",
    "source": "The Times of India",
    "published": "2026-12-30T15:18:00+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore rice ration cardholders",
-   "source": "The New Indian Express",
-   "published": "2026-12-30T14:38:31+00:00"
   },
   {
    "lane": "Chennai",
@@ -76,9 +76,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Tamil Nadu water crisis: Poondi shuts sluice gates at 3.59% as Chennai reservoir storage dips below 30%",
-   "source": "Deccan Herald",
-   "published": "2026-12-30T16:38:47+00:00"
+   "title": "Lectures to reflect on at Chennai Theosophical Society",
+   "source": "The New Indian Express",
+   "published": "2026-12-31T00:30:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Gold Rate Today, December 31: Check Gold Prices In Hyderabad, Bengaluru, Chennai, Vizag; City-Wise Rates In Telangana, Karnataka, Tamil Nadu, Andhra & Kerala",
+   "source": "NDTV Profit",
+   "published": "2026-12-31T01:06:14+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,27 +94,15 @@
   },
   {
    "lane": "Chennai",
+   "title": "From 1,293 in September, dengue cases in Chennai drop to 340 in December",
+   "source": "The New Indian Express",
+   "published": "2026-12-31T01:53:23+00:00"
+  },
+  {
+   "lane": "Chennai",
    "title": "Beyond Chennai, a new model of economic regions",
    "source": "The Hindu",
    "published": "2026-12-30T18:46:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "From Moroccan nights to open-air carnivals: New Year’s Eve celebrations in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-30T10:43:49+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
-   "source": "The Hindu",
-   "published": "2026-12-30T05:20:28+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "100 Tamil diaspora youth to begin ‘search for roots’ tour from December 29",
-   "source": "DT Next",
-   "published": "2026-12-30T02:32:11+00:00"
   }
  ]
 }
