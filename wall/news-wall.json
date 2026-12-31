@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:45:40+00:00",
+ "updated": "2026-12-31T17:45:32+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,114 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod…",
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "lane": "AI",
+   "tag": "Amazon",
+   "source": "",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "SpaceX accused of training AI model on Anthropic’s Claude",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRWNnplalF4Qzd4YjhnbDNMOUtzdVZZV3FoWUYtNkh6ZzFJcW5Td1phclRyTnZkaDhZNmNlbzgxbFVsOG1UdFZ5bWE5YXdkWUV6NGxJV0tDaWtROHRRNVdUUTJJRDA2ZlRKRG5GRGVOUjFNZjI0dVYwc0gxNi0zTE9taWZ3clhwaVdCM29xcVFHRko2YzVBZVhpZDk?oc=5",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Railways return to viral ‘Vijay celebration’: Inside Tamil Nadu’s historic women’s basketball gold",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY1dHdVl1YW1iSWp5Vi1zaGQ1ZTNTZy1WaUlHckg5R1otTnptZlRKZ1lCS2duV1VMNmxHRGVPYzZWWjcxOHJLUHRxcGxnZUw1MnUzS2lSVHZCcHFOTmNna3dWTHBCQmtYWUxqbko1bms2OGtheUR0dTNSeEJ5ekJhRjlSVnBUdW1CTDNmZFlLaWlWSmQ4ZXAzMldqWlJaS0R5Z0VYMHZKVVVnYUtadlhRRzV3TG1aaC0zTGlfT3h5R1R6WWF2TmfSAdMBQVVfeXFMUC1sM0F1d0lxZHhtS0J4X05EVFB6b0JfR3oyZHZmdTVKUUpENVpQcXlEaG11LXVHWUJEeUVGNGRPZUUzUE1PTkVaWnFhZVRoWmRmYXFVMTFQLWNNMFU0TExRYXNGMHNHR2FJaXF2cXo2QUx6NkpNeUhLRXB2cUdxc09XX1FZVnlrZlo2MjI1Qkt6TmN3bDR1Q1QzU0czQWdyMFpxRmlPRXZXMFNnX1IxRDFsTWRMY3E4Skd1VkQ4VEdWQzVCZE9YM2RsN2kwRjAxMTJsSQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "DT Next",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Indian sports wrap, December 31: Rajasthan clinches overall title at National Road Cycling Championships",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGY5d3EwRHZ0ZzFqUm5GQ2ZvVEUxU1Jxa3ppTEF5RFNESl9saVhiYkhVUERCa2t4T2ZqYkg4UGVfSTFsSTZwQ1FSWEw1NjNrSWoyN29RakZjem56ajhiWnNYUXNXUE1GbER3NU1NZHpZdGhtYjJYblgxYll4ay1uUDVVdjY3akEtcFN5cG84WjdCSEl5V3VaTnZmeEJVeU9VQV9QSkFsOTM4V3ZpZU9XREl4b0VlTTVud0tTdE84aEd3R3MxY05DRWRsYU92ak9YcDRHVjNB0gHcAUFVX3lxTE5NbXQzb2Jyd2RaLXRwTU9lck9vR3lpNU9TcFJjeThYcXBBTk1lVjV4V3JrbUdEZm1CYXdhSFVuQU1XeW96Ni1HanFlRWl4Ymx4eGs2eS1KZFNIX0hDSjQ1a1d5QUhZb1p3LXBPdVN0QUZ5OHRPMFp5cHk2Z2JzWGNTU0tnSlJUT29Ib3BKNFZ1R1BoVUxuNDZGeUJrdk9jWG43SGRCdm9wRWZ4azk4WkIwTFYzRHczTWg4dnpqUHFEYVFFdWxxN3ctRjNtdXpDNGY2WC1kWkkzeDVycEI?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Sportstar",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Knicks Land DeMar DeRozan News From NBA Insider as Veteran Eyes New Deal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDRUSEZCVzI2NU4zeHZiT0Zwdmp5WjFvckU1ZUpIbkRhTFh2eFpoV0pycnBoWTItSjlJUU9WVThZM2hYTjZPQXZ6OF9rdTREb3dUSHRvcVozUUpESnZxT2l3Wk02bDR5YTJJOGdrVDg1QmN0WE5FTnJ1aUk1MkplODg2MXpQVWlDTFhZ?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Yahoo Sports",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Jasprit Bumrah Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11aG5oWEpDTDdHNmRWazV2UnZSazQyWndhS3BlSVo4XzFtdmRzNVVwU0dMY2d4RC03TFNNdzlaQW9uRTlLaHc4b0JGVzd6bDZBb3h2TnNnX2V5ZmNGMU9Fb0hSS1pZNmNiTzNCZWlYYlFCcEF3TmM5dQ?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Rohit Sharma Auction Price & Team - IPL 2027",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DZmQ0OG1wa01RZDRuazFXRkN6M05ibVJ3WHVOSW5FYUxDVVYzeV9HOUF3YjYyMVZzZm55cWF5NXVaeW9fR3NFaUxvUXpLUXNCUmp0c2ZncnRqMnB4djJVN2NEZ1JnZmU1LU5TRUhRN2xwdEkxdDRj?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Premier League plans club summit amid hope of financial agreement with EFL",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORS1DcXJZSVNTUzNld08wbTFoWDd6Z3B0QWRWWWZyblItb2ZmMVFka2JNeWhNTjlUX1g3MTZGQWdTaUEtdE5EYkRCZnFNVXg1bUpRZG9PVW1sbmdvbnN0ZDA3aEJyXzI2dzc5SExOclQ3MFpjbWtUZDJBaDNmV1RFRzhPeFdPWHJweVE1QXBrV2RlLXkybUFkbEdZME5RYTZtRHRWWW9Xc3V2bEY0amt6MnBKanF0ZlZwdUlacjNQRFBoNUFzTDIxRGs3cG5pQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Sports Business Journal",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Leoni finally earns Premier League debut 16 months on from €35m Parma transfer",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckVrbmlIX3VKVHc4SlZlV1U5em1tVWxOWmkxNHJyYzNzNHZMQWhrVkd0aWJEem9GMkxabjg5QTBpM0pLMW9CQXpTWDFYWDM4OW44QXNxd3VCVDNEQWxzUnAxd09DWVg5TDJmWWxFa0tmeUYzc01aWFJKd29mSW9UTFc2S1ZwcUtMZlh5WHVIZHFtNmZi?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Jarvis — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "sand-ai/MAGI-2 — trending text to video on Hugging Face (672 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "inclusionAI/Ling-3.3-flash — trending image text to text on Hugging Face (658 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2026-12-31"
+  },
   {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
@@ -258,114 +366,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
    "lane": "AI",
    "tag": "NVIDIA",
-   "source": "",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running…",
-   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy…",
-   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy.",
-   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
-   "lane": "AI",
-   "tag": "OpenAI",
-   "source": "",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Cricket match squads | CSG vs SLST, 14th Match, Tamil Nadu Premier League 2026",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVBIYmlzaVZxMXlDYVZsa3NIeGJIdWYwbXNfbXZyMVZDbFY0STV6S3REN1pydTE2NG5BOW5fS01VcVRpME02RWp6SE54bDdKLURzLXVSeGVDb0g0RWhFalM5UXV4eU5JLWcxejJuZjJDTkdJd0xUcVJsTHR1bExvVDV2Z3VCNHI5UEFKbjNTTVpFSnFka0liazNQM21xNzBNSEFJV2p0bXZGZw?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "Cricbuzz",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Tamil Nadu cagers script history to clean sweep senior national basketball championships",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUDVHcGdJTFZScEdJSGRCaG1LRkpnaG5WWDZJTmY2TmhHNW8yVG8xdm9rWGVlSk0xZ3V3V1RWUlpGa0hjQ1ZyckxSYnlTMW9nRFNtdFFCUjI0ZUxxYUQzUDc4WHFGd21DODB1TUZpNk1EaE1RckJqaURxTGdGMFR4ekh2Snd5amQzNU1tWnBCdVlobHFlX19EdXM0ZkdCR3p0TWQxd2dOaEhHWXJqUFJGZDJ1MWJFVmZ2QUxOWXRoZVpPdDRSeGJiczJIMTBqNWpBNUVmXzZNRzluUWVXXzV6cWRPQUFUd9IB8wFBVV95cUxNUE5sbHFFUlhnRE0zbXIzeVFTTWtQYjU4MFV5N2FIWXM1THJEM2t5Y0M0T3VNNkhxTG5oRVAtWHV1XzdnMThKSmw3aG5zNTBscmpmZW0yR1Y2THVqWllSNlNkNjFCbHVnYlNiRGhCa0Y3ckM5RzVVY3VyWmYybFJITDJHSTc1c24zUHNQYkZ2VEJCdGp2VW1UdzJRRXIxYklBdG1ZdUhkVXhIX25NVDRzU1lINFJfbEhMWlRocjEzTkVKejhOYUNBTnp6aVZMOVVQSVFCMlVCd0pjSGpoWmN0SzlOZ3RGV0YyXzhoS211cElTWTA?oc=5",
-   "lane": "Sports business",
-   "tag": "Sports business",
-   "source": "The New Indian Express",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "MLB rumors: Yankees fielded plenty of trade calls, plus Cubs' post-lockout targets and a Cardinals priority",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVURVak5NekI0YzhKSU90N0lfam9uZGFMa0JmZXlzWnlDU0RKa0lFZHNYT0tqT05lS0NaUjVCZnJMbDh2Q0hWb3JOTTBqVWZnb3JnZ21GN1Y5eUU1bUY5QlRibEVwUHVISjF6MXZhczdHbmNxdWplUVZ0QzNDbkQyUS1CUGFqMDlJNm9YRWpoOGdwZGpFYTFYSUxHVQ?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "CBS Sports",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
-   "lane": "Sports business",
-   "tag": "US",
-   "source": "CBS Sports",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Will Vaibhav Sooryavanshi part ways with Rajasthan Royals after IPL 2027? Report predicts ₹30 crore mega…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjg2a3U4UkNXelYyYXNBbjV0NXEwMVdlYWhtQnc5azV0X3dSbU5DRnRaT3dMa2NDLXFpQ0JIbU9LQVdPQk90ckpLbWpQZW84RkxXem5TVjlEWmJTTjVkZm13NTBSbTBmU0FhWTZGSjN3SEpPa2F2alB4OFR5Tm5nUGV6aU9oSXFQQnpuSHByYXhPdUEwaURud24zcmZQdw?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Yahoo Sports",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "David Miller Auction Price & Team - IPL 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGLW5EWXI5dDlGLWQzb0tFUktXOGRybWd1YXBRTkxVN0V6eTE2NWRXMEprdURIOFJxbGR2Q2xLVTZ5Y0NrT2RHOC1EZmplOGxhTjRIZ3dTS1BtWloxRUhvZlBhQnUwZWFaelVqMDZReFBtSXNzMnRVSw?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0ei1kcTZHQUlLLTNQaHoyWW81RlRudE9OWXBEeUpRYTd0UXRvb3lUTXhneGUxSm9IbFBMQWEtR1hPbHFscFFDUjNsTmxnaGFGaW1wTHpTdTFtVjN5bkZHN3B5eDl4allR?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "BBC",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "TelegramMessenger/TinyASR — trending automatic speech recognition on Hugging Face (1,030 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-   "lane": "Tools",
-   "tag": "Tools",
    "source": "",
    "date": "2026-12-28"
   }
