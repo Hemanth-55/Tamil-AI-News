@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-31T17:45:34+00:00",
+ "updated": "2026-12-31T23:16:19+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari",
+   "source": "The Hindu",
+   "published": "2026-12-31T17:56:19+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Cauvery Authority’s latest direction and the responses of Tamil Nadu and Karnataka | Explained",
@@ -10,15 +16,15 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "59 Tamil Nadu fishermen arrested by Sri Lanka in December: CM Vijay to Centre",
-   "source": "Deccan Herald",
-   "published": "2026-12-31T15:32:44+00:00"
+   "title": "CM Vijay writes to Jaishankar seeking early release of 26 Tamil Nadu fishermen arrested by Sri Lankan Navy",
+   "source": "The Hindu",
+   "published": "2026-12-31T10:26:24+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Northeast monsoon not done yet in Tamil Nadu, may stay till mid-Jan, says weather department",
-   "source": "DT Next",
-   "published": "2026-12-31T14:31:11+00:00"
+   "title": "Tamil Nadu CM Vijay flags off new vehicles for police, forensic sciences departments",
+   "source": "The Hindu",
+   "published": "2026-12-31T09:59:56+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -28,15 +34,9 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu announces 12-month farm loan moratorium after declaring entire state drought-hit",
+   "title": "59 Tamil Nadu fishermen arrested by Sri Lanka in December: CM Vijay to Centre",
    "source": "Deccan Herald",
-   "published": "2026-12-31T13:53:40+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu CM Vijay flags off new vehicles for police, forensic sciences departments",
-   "source": "The Hindu",
-   "published": "2026-12-31T09:59:56+00:00"
+   "published": "2026-12-31T15:32:44+00:00"
   },
   {
    "lane": "Politics",
@@ -70,15 +70,9 @@
   },
   {
    "lane": "Politics",
-   "title": "Tamil Nadu CM Vijay gave up water supply portfolio to avoid blame, alleges Stalin",
-   "source": "The Hindu",
-   "published": "2026-12-31T08:55:04+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "TIDCO seeks consultant for six-lane elevated road to Chennai Airport's proposed fifth terminal",
+   "title": "BJP keen to field Nainar Nagenthran in Ambasamudram bypoll",
    "source": "The New Indian Express",
-   "published": "2026-12-31T05:59:20+00:00"
+   "published": "2026-12-31T06:55:14+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,27 +82,33 @@
   },
   {
    "lane": "Chennai",
-   "title": "New Year 2027: Chennai, Bengaluru on high alert | Beach bans, road closures, flyover shutdowns",
+   "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+   "source": "The Hindu",
+   "published": "2026-12-31T19:27:30+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "TIDCO seeks consultant for six-lane elevated road to Chennai Airport's proposed fifth terminal",
    "source": "The New Indian Express",
-   "published": "2026-12-31T11:42:43+00:00"
+   "published": "2026-12-31T05:59:20+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Driver suffers seizure behind wheel, MTC bus runs amok on Chennai's Radial Road, kills 2 pedestrians and",
+   "source": "The Times of India",
+   "published": "2026-12-31T17:31:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "2 killed, 3 injured as MTC bus crashes into multiple vehicles",
+   "source": "The Hindu",
+   "published": "2026-12-31T18:43:10+00:00"
   },
   {
    "lane": "Chennai",
    "title": "Greater Chennai Police reports decline in murders in 2026; drug seizures and criminal case convictions rise",
    "source": "The Hindu",
    "published": "2026-12-31T10:48:49+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Police arrest five persons for possessing cocaine, LSD stamps in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-31T14:05:19+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "International convention of Theosophical Society begins in Chennai",
-   "source": "The Hindu",
-   "published": "2026-12-31T11:06:55+00:00"
   }
  ]
 }
