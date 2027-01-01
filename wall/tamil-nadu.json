@@ -1,7 +1,31 @@
 {
- "updated": "2027-01-01T12:24:59+00:00",
+ "updated": "2027-01-01T19:51:42+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+   "source": "The Hindu",
+   "published": "2027-01-01T19:17:13+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu Police Academy signs MoUs with nine institutions to modernise police training",
+   "source": "The Hindu",
+   "published": "2027-01-01T19:27:54+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Girl Found \"Wandering\" In Tamil Nadu's Theni. Police Rescue Reveals Rape Horror",
+   "source": "NDTV",
+   "published": "2027-01-01T18:02:01+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "As Tamil Nadu faces drought, Vijay gives up water supply portfolio, earning rebuke from Stalin",
+   "source": "The Indian Express",
+   "published": "2027-01-01T07:02:34+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu government announces Pongal bonus for employees, teachers, and pensioners",
@@ -15,28 +39,10 @@
    "published": "2027-01-01T08:37:54+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu’s Vettri Thiruvizha festival a diplomatic move to defuse bitterness with Karnataka: Durai Vaiko",
+   "lane": "Politics",
+   "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
    "source": "The Hindu",
-   "published": "2027-01-01T09:37:07+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2027-01-01T11:53:48+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "As Tamil Nadu faces drought, Vijay gives up water supply portfolio, earning rebuke from Stalin",
-   "source": "The Indian Express",
-   "published": "2027-01-01T07:02:34+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Pilgrim from Tamil Nadu dies as heavy rush continues at Sabarimala",
-   "source": "The Hindu",
-   "published": "2027-01-01T10:16:34+00:00"
+   "published": "2027-01-01T18:59:49+00:00"
   },
   {
    "lane": "Politics",
@@ -46,39 +52,33 @@
   },
   {
    "lane": "Politics",
-   "title": "'Clown government': Udhayanidhi slams Vijay over alleged sexual assault of minor girl",
+   "title": "CM Joseph Vijay seeks over Rs 8,000 crore in Central aid to tackle drought across Tamil Nadu",
    "source": "The New Indian Express",
-   "published": "2027-01-01T10:11:18+00:00"
+   "published": "2027-01-01T06:01:11+00:00"
   },
   {
    "lane": "Politics",
-   "title": "Udhayanidhi slams TVK govt over alleged gang rape of minor girl in Thanjavur",
-   "source": "ThePrint",
-   "published": "2027-01-01T09:45:04+00:00"
+   "title": "Ex-Minister Sellur K. Raju questions need for Vettri Tamil Nadu Thiruvizha in Madurai",
+   "source": "The Hindu",
+   "published": "2027-01-01T14:33:13+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Margazhi Unsung by Sahanas promotes a diverse, inclusive stage in Chennai",
+   "title": "Three killed in separate motorcycle accidents during New Year celebrations in Chennai",
    "source": "The Hindu",
-   "published": "2027-01-01T11:42:27+00:00"
+   "published": "2027-01-01T13:05:50+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai Margazhi Season (2026-2027) report card: The highs, the lows and the way ahead",
-   "source": "The Hindu",
-   "published": "2027-01-01T09:14:33+00:00"
+   "title": "India vs Australia Chennai Test: How To Book Tickets, Prices And Stadium Entry Rules",
+   "source": "NDTV Profit",
+   "published": "2027-01-01T15:16:57+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Chennai Corporation to implement comprehensive traffic management initiative to ease congestion",
-   "source": "The Hindu",
-   "published": "2027-01-01T01:30:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai Drum Fest 2026 goes beyond the beat",
-   "source": "The Hindu",
-   "published": "2027-01-01T11:03:07+00:00"
+   "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas",
+   "source": "DT Next",
+   "published": "2027-01-01T16:48:01+00:00"
   },
   {
    "lane": "Chennai",
@@ -88,9 +88,15 @@
   },
   {
    "lane": "Chennai",
-   "title": "Woman arrested for cheating 100 people of Rs 3.21 crore in Chennai housing scam",
+   "title": "937 emergencies handled by 108 ambulance network in Chennai region",
+   "source": "The Hindu",
+   "published": "2027-01-01T13:59:35+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Two killed in separate motorcycle accidents during New Year celebrations in Chennai",
    "source": "DT Next",
-   "published": "2027-01-01T06:27:09+00:00"
+   "published": "2027-01-01T05:07:57+00:00"
   },
   {
    "lane": "Tamils worldwide",
