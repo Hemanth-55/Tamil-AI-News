@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:22:20+00:00",
+ "updated": "2027-01-02T15:40:47+00:00",
  "about": "Verified AI, sports-business and AI-in-sport headlines from The Tamil Journal (Tamil AI News). Each story was confirmed by the company itself or by trusted newsrooms.",
  "lanes": [
   "AI",
@@ -9,6 +9,96 @@
   "Tools"
  ],
  "items": [
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "lane": "AI",
+   "tag": "Anthropic",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Cricket match squads | SAL vs TRI, 8th Match, Tamil Nadu Premier League 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXp1c3dGeGxmUUNYM2lPcjQ2bHJkQWdHNnZoaUFWTGJvZHlmanpJUVZLN2N0RWYwQ1psNGRCVlZnZ0RYaUYwUzlKU2FfLUhScGtGTFJlckczd3pHZ1VBSmRwWUt3SDZrR2xoLUVOTGJ6dE1HSVhVaTVwNnVBNVpUUUtrRktHeDRvaVNBT185QXpuazMyNXlzYjF6Z0VRRlAwUXVyLTRfOA?oc=5",
+   "lane": "Sports business",
+   "tag": "Sports business",
+   "source": "Cricbuzz",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "NFL players chasing millions in incentives over next 2 weeks",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVE00akJ6RjRHYjRyMDRuVjNPQlJMekhxYlBPQmE0aGFJdUlLQXNURHBjVGdjMjl6ZUVtTDJrdFdNWmpPYVRDb3ZzZHY3UGtLOXBSVmQ2OWN2M1FQN21GOXZOQ0M1WG9ObU9KM1BTc3JIU0hyaEM2VTlkUTlsYmJsNlBpdFZvSzc4M1Y4ZzJJRE9OT0RTTFNGUVQwY3ptQQ?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "ESPN",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "“Kevin Durant About to Request a Trade Again” – NBA World Reacts as Rockets’ Woes Worsen With Loss to…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWi1IVnBLR0VqN1NqczBqTG9wLU50c25xLWdoWjRneEZHMVFaLXBMOEZLLWFya0tRRENDQnlaenNfVjBDTWJQWGdGNFVWNEplbWJZZmNmZ2pLSHRiOGxYWnJ3b2VwaUw3MjhQUnR4VHcxR2tjWEstUkViNnV5b1FYOWFvYjBPYTBoWE9rNlJn?oc=5",
+   "lane": "Sports business",
+   "tag": "US",
+   "source": "Yahoo Sports",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "'Not ideal if they don't feel important': BCCI wants Rohit Sharma & Virat Kohli to play bigger leadership…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONmxyQjFCbnljRF84REh3M1o5V2NsczNudDcxTEJ4OTVwTlNFOUNrWGtKUXRrNXBrUlFhQ1JiWkJKaklHOXFiT1QzaWtialhmNE10WHVleEdwUzloMmJYR2tSQnd3ZzRkVnRESGlNVjZfSXY4ZVp5WndRbzFqelpLR1VPR1VQNFVjbmZsYlM5OA?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Yahoo Sports",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Donovan Ferreira Auction Price & Team - IPL 2026",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kSkxhX3VZSUV3RTdFLUozNENsNm01MjhIaVd0a3hRYnRVY3dLaXktQmxyYi1iUlpDeUlNcGZMSmNNZ0g2d0dUbW9FTEJQRTNQZzV6MmpjLWdmVWtqdjgyV2gxRGdaNXF6dERqWTI0QW52dHlkMEEzZEl3?oc=5",
+   "lane": "Sports business",
+   "tag": "India",
+   "source": "Cricbuzz",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Man United dealt huge blow in pursuit of Bundesliga defender",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTElGVjlVQUFrTWRqdllHdnVXV1JJYnNPWFFPWUZMYmhiWG9oNVBaMUxHSzFVbEZwRUNYQ2MySHlTYWJfcWJVWTZOS2xQYkEyV1B0Tkk3Q3p4NU44d3F3RnFMRlFyNGhVM2hnNnhEdGUyQlduR1dLcFM5cHhjeloxVFRkckwyaWU5LXc?oc=5",
+   "lane": "Sports business",
+   "tag": "Europe",
+   "source": "Yahoo Sports",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop — Simon Willison",
+   "summary": "",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "lane": "Learn",
+   "tag": "Learn",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "unsloth/Qwen4-35B-A3B-GGUF — trending image text to text on Hugging Face (5,602 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "riverai-org/River-1-Base — trending text generation on Hugging Face (475 likes)",
+   "summary": "",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "lane": "Tools",
+   "tag": "Tools",
+   "source": "",
+   "date": "2027-01-02"
+  },
   {
    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
    "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts.",
@@ -278,96 +368,6 @@
    "tag": "US",
    "source": "The New York Times",
    "date": "2026-12-30"
-  },
-  {
-   "title": "Auction Tracker IPL 2027: All Teams & Purse Details",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUXpNMFA5SmthT2lnYnNoYXNjMm1fWlY3UjBXNU52YXZSTGo0eG9NbW9id0d6MnQ3OTFheHFoYi1UZnk5cWZKNFI5cU1lM1JxLXpjeGdHYmRzaXBvbmYtcG9aSDVkN1dBaGFUZUhFUQ?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Mohammed Shami Auction Price & Team - IPL 2027",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pOE0yOWlEdjlaWHNKSDBmMm1xS3cwV0R2T1hKdVRJV1pSMmVTMlprUENWR0N3VGd5UW9rNlVsUDdDUkhwS25fUk00d0pFY2c4ZXZfYnNTRnhDMFQwVHZESVh4YVZtdTJQRnRWYXdsMUttYV9yaHg1MQ?oc=5",
-   "lane": "Sports business",
-   "tag": "India",
-   "source": "Cricbuzz",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Chelsea BAN players and staff from playing Fantasy Premier League! Xabi Alonso's Blues order immediate…",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWQ3Ul9JNUNXVHdCV1gzWlhyMjZWRXBPVnZtUGxIcnlFX2JXQjR4MVZpekNGQ0xVMlQ5NmpZM3d6dEhfOUJ1MlRuQUxwb2ZXWThnOHByMkcxUFJJRmRLRU5QVzhWWEFlZEMzS0p1NnQ3eHE3dlgwbi1OZHhuaTlCNm52MklPXzEwTE1QVmEzclJLMFlu?oc=5",
-   "lane": "Sports business",
-   "tag": "Europe",
-   "source": "Yahoo Sports",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Quoting Helen Toner — Simon Willison",
-   "summary": "",
-   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-   "lane": "Learn",
-   "tag": "Learn",
-   "source": "",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "openbmb/MiniCPM-o-55 — trending any to any on Hugging Face (614 likes)",
-   "summary": "",
-   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-   "lane": "Tools",
-   "tag": "Tools",
-   "source": "",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Hacker steals code from two of Google's Gemini AI models",
-   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code…",
-   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-   "lane": "AI",
-   "tag": "Google",
-   "source": "",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-   "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard…",
-   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
-   "lane": "AI",
-   "tag": "Meta",
-   "source": "",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
-   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-   "lane": "AI",
-   "tag": "Amazon",
-   "source": "",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-   "lane": "AI",
-   "tag": "Anthropic",
-   "source": "",
-   "date": "2026-12-29"
   }
  ]
 }

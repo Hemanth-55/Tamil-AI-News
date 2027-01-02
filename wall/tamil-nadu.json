@@ -1,96 +1,78 @@
 {
- "updated": "2027-01-02T08:22:22+00:00",
+ "updated": "2027-01-02T15:40:48+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
    "lane": "Tamil Nadu",
+   "title": "Enrolment in Tamil Nadu govt. schools dropped over four years as private institutions saw a rise",
+   "source": "The Hindu",
+   "published": "2027-01-02T11:43:25+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Mekedatu row: Tamil Nadu condemns Centre’s nod to Karnataka for borewell drilling",
+   "source": "Deccan Herald",
+   "published": "2027-01-02T14:34:00+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu will not compromise on Cauvery rights, says TVK | India News",
+   "source": "Hindustan Times",
+   "published": "2027-01-02T12:39:39+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu govt seeks Centre’s nod for excavations at eight sites, 4th phase of Poompuhar survey",
+   "source": "Deccan Herald",
+   "published": "2027-01-02T14:49:27+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "TN condemns approval for 20 borewells in Karnataka, accuses Centre of disregarding state's interests",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T12:35:02+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "TVK says Tamil Nadu will fight Karnataka's Mekedatu dam plan",
+   "source": "The Economic Times",
+   "published": "2027-01-02T13:07:15+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Mekedatu dam row: Stalin flays TVK government over delayed response; Palaniswami questions its inaction",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T13:13:43+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "Analysis: Seven months in, multiple governance and political tests await Tamil Nadu CM Vijay in 2027",
    "source": "Deccan Herald",
    "published": "2027-01-02T04:25:15+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu fishermen's Palk Strait ordeal: Another year, no lasting solution",
-   "source": "The New Indian Express",
-   "published": "2027-01-02T07:53:09+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+   "lane": "Politics",
+   "title": "Mekedatu issue: Palaniswami pulls up TVK-led regime for not opposing project strongly",
    "source": "The Hindu",
-   "published": "2027-01-01T19:17:13+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Clears Formation of Four Regional Directorates of Medical Education",
-   "source": "Deccan Chronicle",
-   "published": "2027-01-02T08:12:19+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Tamil Nadu’s GST collections lose momentum, lag other states",
-   "source": "DT Next",
-   "published": "2027-01-02T02:02:50+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "2,296 tanks in Tamil Nadu fully dry; 7,000 have water below 25 percent mark",
-   "source": "The New Indian Express",
-   "published": "2027-01-02T02:10:48+00:00"
+   "published": "2027-01-02T14:00:21+00:00"
   },
   {
    "lane": "Politics",
-   "title": "CM Vijay should resign: Ex-minister L Murugan on portfolio shift",
-   "source": "The New Indian Express",
-   "published": "2027-01-02T02:05:45+00:00"
+   "title": "Tamil Nadu will not compromise on Cauvery rights, says TVK",
+   "source": "Press Trust of India",
+   "published": "2027-01-02T12:40:01+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Ex-Minister Sellur K. Raju questions need for Vettri Tamil Nadu Thiruvizha in Madurai",
+   "lane": "Chennai",
+   "title": "RTRWL commences production at Chennai facility",
    "source": "The Hindu",
-   "published": "2027-01-01T14:33:13+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "L Murugan Slams TN Government, Demands CM Vijay’s Resignation",
-   "source": "Deccan Chronicle",
-   "published": "2027-01-02T02:22:04+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Vijay Gives Up Water Ministry Amid Drought, MK Stalin Mocks Move",
-   "source": "NDTV",
-   "published": "2027-01-01T08:37:54+00:00"
-  },
-  {
-   "lane": "Politics",
-   "title": "Tamil Nadu drought relief: Vijay asks Modi to release Rs 8,000 crore financial assistance",
-   "source": "The News Minute",
-   "published": "2027-01-01T09:06:09+00:00"
+   "published": "2027-01-02T14:25:40+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Two killed in bike crashes during New Year revelry in Chennai",
+   "title": "Chennai marathon to begin on Sunday morning",
    "source": "The New Indian Express",
-   "published": "2027-01-02T03:52:05+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Traffic Chaos Mars Chennai New Year’s Eve Celebrations",
-   "source": "Deccan Chronicle",
-   "published": "2027-01-02T02:32:04+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Chennai gold price rises by Rs 120 per sovereign on January 2, 2027; check today's gold, silver rate",
-   "source": "DT Next",
-   "published": "2027-01-02T04:26:40+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Gold Rate Today: Check 22K, 24K, 18K Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi, Other Cities",
-   "source": "NDTV Profit",
-   "published": "2027-01-02T02:35:56+00:00"
+   "published": "2027-01-02T14:27:17+00:00"
   },
   {
    "lane": "Chennai",
@@ -100,9 +82,21 @@
   },
   {
    "lane": "Chennai",
-   "title": "Three killed in separate motorcycle accidents during New Year celebrations in Chennai",
-   "source": "The Hindu",
-   "published": "2027-01-01T13:05:50+00:00"
+   "title": "Chennai: Tipper lorry rams two-wheeler, kills woman, injures husband",
+   "source": "DT Next",
+   "published": "2027-01-02T14:58:53+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai Marathon: Traffic diversions announced in city; you can’t drive on these roads on Sunday morning",
+   "source": "The Times of India",
+   "published": "2027-01-02T10:57:00+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Two killed in bike crashes during New Year revelry in Chennai",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T03:52:05+00:00"
   },
   {
    "lane": "Tamils worldwide",
