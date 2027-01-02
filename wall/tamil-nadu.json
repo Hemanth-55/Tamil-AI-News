@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:51:42+00:00",
+ "updated": "2027-01-02T01:28:39+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
   {
@@ -13,12 +13,6 @@
    "title": "Tamil Nadu Police Academy signs MoUs with nine institutions to modernise police training",
    "source": "The Hindu",
    "published": "2027-01-01T19:27:54+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "Girl Found \"Wandering\" In Tamil Nadu's Theni. Police Rescue Reveals Rape Horror",
-   "source": "NDTV",
-   "published": "2027-01-01T18:02:01+00:00"
   },
   {
    "lane": "Tamil Nadu",
@@ -39,10 +33,16 @@
    "published": "2027-01-01T08:37:54+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
+   "lane": "Tamil Nadu",
+   "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
    "source": "The Hindu",
-   "published": "2027-01-01T18:59:49+00:00"
+   "published": "2027-01-01T17:41:23+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Ex-Minister Sellur K. Raju questions need for Vettri Tamil Nadu Thiruvizha in Madurai",
+   "source": "The Hindu",
+   "published": "2027-01-01T14:33:13+00:00"
   },
   {
    "lane": "Politics",
@@ -58,9 +58,9 @@
   },
   {
    "lane": "Politics",
-   "title": "Ex-Minister Sellur K. Raju questions need for Vettri Tamil Nadu Thiruvizha in Madurai",
+   "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
    "source": "The Hindu",
-   "published": "2027-01-01T14:33:13+00:00"
+   "published": "2027-01-01T13:43:17+00:00"
   },
   {
    "lane": "Chennai",
@@ -70,27 +70,27 @@
   },
   {
    "lane": "Chennai",
-   "title": "India vs Australia Chennai Test: How To Book Tickets, Prices And Stadium Entry Rules",
-   "source": "NDTV Profit",
-   "published": "2027-01-01T15:16:57+00:00"
-  },
-  {
-   "lane": "Chennai",
    "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas",
    "source": "DT Next",
    "published": "2027-01-01T16:48:01+00:00"
   },
   {
    "lane": "Chennai",
-   "title": "Road fatalities in Chennai up, murders decline in 2026",
-   "source": "The New Indian Express",
-   "published": "2027-01-01T04:06:34+00:00"
+   "title": "India vs Australia Chennai Test: How To Book Tickets, Prices And Stadium Entry Rules",
+   "source": "NDTV Profit",
+   "published": "2027-01-01T15:16:57+00:00"
   },
   {
    "lane": "Chennai",
    "title": "937 emergencies handled by 108 ambulance network in Chennai region",
    "source": "The Hindu",
    "published": "2027-01-01T13:59:35+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "10 govt model schools to get ‘excellent’ upgrade",
+   "source": "The Times of India",
+   "published": "2027-01-02T00:21:00+00:00"
   },
   {
    "lane": "Chennai",
