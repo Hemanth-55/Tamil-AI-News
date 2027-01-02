@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-02T01:28:39+00:00",
+ "updated": "2027-01-02T08:22:22+00:00",
  "about": "Today's Tamil Nadu, Chennai and Tamil-world headlines from trusted newsrooms (via Google News). Headlines only, each credited to its newsroom.",
  "items": [
+  {
+   "lane": "Tamil Nadu",
+   "title": "Analysis: Seven months in, multiple governance and political tests await Tamil Nadu CM Vijay in 2027",
+   "source": "Deccan Herald",
+   "published": "2027-01-02T04:25:15+00:00"
+  },
+  {
+   "lane": "Tamil Nadu",
+   "title": "Tamil Nadu fishermen's Palk Strait ordeal: Another year, no lasting solution",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T07:53:09+00:00"
+  },
   {
    "lane": "Tamil Nadu",
    "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
@@ -10,33 +22,27 @@
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu Police Academy signs MoUs with nine institutions to modernise police training",
-   "source": "The Hindu",
-   "published": "2027-01-01T19:27:54+00:00"
+   "title": "Tamil Nadu Clears Formation of Four Regional Directorates of Medical Education",
+   "source": "Deccan Chronicle",
+   "published": "2027-01-02T08:12:19+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "As Tamil Nadu faces drought, Vijay gives up water supply portfolio, earning rebuke from Stalin",
-   "source": "The Indian Express",
-   "published": "2027-01-01T07:02:34+00:00"
+   "title": "Tamil Nadu’s GST collections lose momentum, lag other states",
+   "source": "DT Next",
+   "published": "2027-01-02T02:02:50+00:00"
   },
   {
    "lane": "Tamil Nadu",
-   "title": "Tamil Nadu government announces Pongal bonus for employees, teachers, and pensioners",
-   "source": "The Hindu",
-   "published": "2027-01-01T09:45:03+00:00"
+   "title": "2,296 tanks in Tamil Nadu fully dry; 7,000 have water below 25 percent mark",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T02:10:48+00:00"
   },
   {
-   "lane": "Tamil Nadu",
-   "title": "Vijay Gives Up Water Ministry Amid Drought, MK Stalin Mocks Move",
-   "source": "NDTV",
-   "published": "2027-01-01T08:37:54+00:00"
-  },
-  {
-   "lane": "Tamil Nadu",
-   "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
-   "source": "The Hindu",
-   "published": "2027-01-01T17:41:23+00:00"
+   "lane": "Politics",
+   "title": "CM Vijay should resign: Ex-minister L Murugan on portfolio shift",
+   "source": "The New Indian Express",
+   "published": "2027-01-02T02:05:45+00:00"
   },
   {
    "lane": "Politics",
@@ -46,21 +52,51 @@
   },
   {
    "lane": "Politics",
+   "title": "L Murugan Slams TN Government, Demands CM Vijay’s Resignation",
+   "source": "Deccan Chronicle",
+   "published": "2027-01-02T02:22:04+00:00"
+  },
+  {
+   "lane": "Politics",
+   "title": "Vijay Gives Up Water Ministry Amid Drought, MK Stalin Mocks Move",
+   "source": "NDTV",
+   "published": "2027-01-01T08:37:54+00:00"
+  },
+  {
+   "lane": "Politics",
    "title": "Tamil Nadu drought relief: Vijay asks Modi to release Rs 8,000 crore financial assistance",
    "source": "The News Minute",
    "published": "2027-01-01T09:06:09+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "CM Joseph Vijay seeks over Rs 8,000 crore in Central aid to tackle drought across Tamil Nadu",
+   "lane": "Chennai",
+   "title": "Two killed in bike crashes during New Year revelry in Chennai",
    "source": "The New Indian Express",
-   "published": "2027-01-01T06:01:11+00:00"
+   "published": "2027-01-02T03:52:05+00:00"
   },
   {
-   "lane": "Politics",
-   "title": "Murugan criticises TVK-led government over administrative failures, accuses it of wasting taxpayers’ money",
-   "source": "The Hindu",
-   "published": "2027-01-01T13:43:17+00:00"
+   "lane": "Chennai",
+   "title": "Traffic Chaos Mars Chennai New Year’s Eve Celebrations",
+   "source": "Deccan Chronicle",
+   "published": "2027-01-02T02:32:04+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai gold price rises by Rs 120 per sovereign on January 2, 2027; check today's gold, silver rate",
+   "source": "DT Next",
+   "published": "2027-01-02T04:26:40+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Gold Rate Today: Check 22K, 24K, 18K Prices In Hyderabad, Bengaluru, Chennai, Mumbai, Kochi, Other Cities",
+   "source": "NDTV Profit",
+   "published": "2027-01-02T02:35:56+00:00"
+  },
+  {
+   "lane": "Chennai",
+   "title": "Chennai flights to Dubai, Abu Dhabi, Doha, Kuwait, Sharjah delayed or cancelled amid Middle East airspace",
+   "source": "The Times of India",
+   "published": "2027-01-02T07:12:00+00:00"
   },
   {
    "lane": "Chennai",
@@ -69,46 +105,10 @@
    "published": "2027-01-01T13:05:50+00:00"
   },
   {
-   "lane": "Chennai",
-   "title": "Chennai Marathon on Jan 3: Traffic diversions across key areas",
-   "source": "DT Next",
-   "published": "2027-01-01T16:48:01+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "India vs Australia Chennai Test: How To Book Tickets, Prices And Stadium Entry Rules",
-   "source": "NDTV Profit",
-   "published": "2027-01-01T15:16:57+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "937 emergencies handled by 108 ambulance network in Chennai region",
-   "source": "The Hindu",
-   "published": "2027-01-01T13:59:35+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "10 govt model schools to get ‘excellent’ upgrade",
-   "source": "The Times of India",
-   "published": "2027-01-02T00:21:00+00:00"
-  },
-  {
-   "lane": "Chennai",
-   "title": "Two killed in separate motorcycle accidents during New Year celebrations in Chennai",
-   "source": "DT Next",
-   "published": "2027-01-01T05:07:57+00:00"
-  },
-  {
    "lane": "Tamils worldwide",
-   "title": "100 Tamil diaspora youth to begin ‘search for roots’ tour from December 29",
-   "source": "DT Next",
-   "published": "2026-12-30T02:32:11+00:00"
-  },
-  {
-   "lane": "Tamils worldwide",
-   "title": "S.C. Chandrahasan: The Man Who Built a Refugee Lifeline",
-   "source": "Frontline Magazine",
-   "published": "2026-12-30T05:59:29+00:00"
+   "title": "100 Tamil Youth From Abroad Visit Mahabs Under TN Scheme",
+   "source": "Deccan Chronicle",
+   "published": "2026-12-31T19:14:35+00:00"
   }
  ]
 }
